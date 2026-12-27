@@ -5,7 +5,7 @@ import { Reiniciar } from '../componentes/Reiniciar'
 import { preguntaPorId } from '../datos/contenido'
 import { cuenta, pedir } from '../datos/cuenta'
 import { aplicar, db, guardarAjustes, leerAjustes, reiniciarBloque, TABLAS, todosLosRegistros } from '../datos/db'
-import { guardarClave, guardarModelo, leerClave, leerModelo, preguntarAGemini } from '../datos/gemini'
+import { guardarModelo, leerModelo, preguntarAGemini } from '../datos/gemini'
 import { pendientes, sincronizarYa } from '../datos/sincronizar'
 import { MODELOS } from '../dominio/consulta'
 import type { Registro } from '../dominio/reinicio'
@@ -13,43 +13,32 @@ import { aFecha } from '../dominio/plan'
 
 const TEMAS = [['sistema', 'Como el dispositivo'], ['claro', 'Claro'], ['oscuro', 'Oscuro']] as const
 
-function ClaveGemini() {
-  const [clave, setClave] = useState(leerClave)
-  const [guardada, setGuardada] = useState(clave)
+function Gemini() {
   const [modelo, setModelo] = useState(leerModelo)
   const [prueba, setPrueba] = useState<{ bien: boolean; texto: string } | null>(null)
   const [ocupado, setOcupado] = useState(false)
-  const probar = async (c: string, m: string) => {
+  const probar = async () => {
     setOcupado(true)
     setPrueba(null)
     try {
-      await preguntarAGemini('Contesta solo con la palabra «listo».', c, m)
-      setPrueba({ bien: true, texto: 'La clave funciona.' })
+      await preguntarAGemini('Contesta solo con la palabra «listo».', modelo)
+      setPrueba({ bien: true, texto: 'Gemini funciona.' })
     } catch (e) {
       setPrueba({ bien: false, texto: (e as Error).message })
     }
     setOcupado(false)
   }
-  const guardar = (c: string) => {
-    guardarClave(c)
-    setClave(c.trim())
-    setGuardada(c.trim())
-    setPrueba(null)
-    if (c.trim()) void probar(c.trim(), modelo)
-  }
   return (
     <section>
       <h2 className="text-xl font-semibold">Gemini</h2>
-      <p className="mt-2 max-w-[68ch] text-suave">Para preguntar dudas sobre una pregunta o un tema. La clave gratuita se crea en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer" className="text-petroleo underline underline-offset-4">Google AI Studio</a>. Se guarda solo en este dispositivo, así que hay que ponerla en cada uno.</p>
+      <p className="mt-2 max-w-[68ch] text-suave">Para preguntar dudas sobre una pregunta o un tema. La clave está guardada en el servidor y sirve para todos los dispositivos.</p>
       <p className="mt-2 max-w-[68ch] text-suave">En el nivel gratuito, Google puede usar lo que escribas y puede leerlo una persona. No pongas datos personales.</p>
-      <form className="mt-4 flex flex-wrap items-end gap-3" onSubmit={(e) => { e.preventDefault(); guardar(clave) }}>
-        <label className="grid min-w-64 flex-1 gap-1 text-sm">Clave<input type="password" autoComplete="off" value={clave} onChange={(e) => setClave(e.target.value)} className="rounded-lg border border-linea bg-panel px-3 py-2.5 text-base" /></label>
+      <div className="mt-4 flex flex-wrap items-end gap-3">
         <label className="grid gap-1 text-sm">Modelo
-          <select value={modelo} onChange={(e) => { setModelo(e.target.value); guardarModelo(e.target.value) }} className="rounded-lg border border-linea bg-panel px-3 py-2.5 text-base">{MODELOS.map((m) => <option key={m.id} value={m.id}>{m.nombre}</option>)}</select>
+          <select value={modelo} onChange={(e) => { setModelo(e.target.value); guardarModelo(e.target.value); setPrueba(null) }} className="rounded-lg border border-linea bg-panel px-3 py-2.5 text-base">{MODELOS.map((m) => <option key={m.id} value={m.id}>{m.nombre}</option>)}</select>
         </label>
-        <Boton type="submit" disabled={ocupado || !clave.trim()}>Guardar y probar</Boton>
-        {guardada && <Boton variante="texto" onClick={() => guardar('')}>Quitar la clave</Boton>}
-      </form>
+        <Boton disabled={ocupado} onClick={() => void probar()}>Probar</Boton>
+      </div>
       <div role="status" className="mt-3">{ocupado && <p className="text-suave">Probando…</p>}{prueba && (prueba.bien ? <p className="text-bien">{prueba.texto}</p> : <Aviso>{prueba.texto}</Aviso>)}</div>
     </section>
   )
@@ -80,7 +69,6 @@ function Datos() {
     await sincronizarYa()
     if ((!(await sincronizarYa()) || (await pendientes()).length) && !confirm('No se ha podido guardar todo en el servidor. Si sales ahora, lo pendiente de este dispositivo se pierde. ¿Salir?')) return
     await pedir('salir', {}).catch(() => {})
-    guardarClave('')
     localStorage.removeItem('cuenta')
     await db.delete()
     location.reload()
@@ -137,7 +125,7 @@ export function Ajustes() {
             </ul>
           ) : <p className="mt-2 text-suave">Ninguna. Puedes reportar una desde su explicación.</p>}
         </section>
-        <ClaveGemini />
+        {cuenta && <Gemini />}
         <section>
           <h2 className="mb-2 text-xl font-semibold">Reiniciar un bloque</h2>
           <Reiniciar hacer={reiniciarBloque} />
