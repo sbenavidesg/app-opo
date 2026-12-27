@@ -1,0 +1,2845 @@
+[
+ {
+  "id": "of-2026-05-001",
+  "tema": "I-01",
+  "enunciado": "El Título I de la Constitución Española de 1978 se denomina:",
+  "opciones": [
+   "De los derechos y deberes fundamentales.",
+   "De los derechos y deberes de los ciudadanos.",
+   "De los españoles y los extranjeros.",
+   "Derechos y libertades."
+  ],
+  "respuesta": "a",
+  "explicacion": "La Constitución está dividida en grandes apartados llamados títulos, y el Título I lleva como rótulo exacto «De los derechos y deberes fundamentales». Dos de las otras opciones suenan bien porque existen, pero son rótulos de partes más pequeñas situadas dentro de ese mismo título: «De los españoles y los extranjeros» es el nombre de su capítulo primero, y «De los derechos y deberes de los ciudadanos», el de una sección. La clave está en distinguir el nombre del conjunto del nombre de sus piezas. «Derechos y libertades», a secas, no es el rótulo del Título I.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Título I (rótulo)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti",
+    "extracto": "De los derechos y deberes fundamentales"
+   },
+   {
+    "norma": "CE",
+    "articulo": "Título I, capítulo primero (rótulo)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cprimero",
+    "extracto": "De los españoles y los extranjeros"
+   },
+   {
+    "norma": "CE",
+    "articulo": "Título I, capítulo segundo, sección 2.ª (rótulo)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s2",
+    "extracto": "De los derechos y deberes de los ciudadanos"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-002",
+  "tema": "I-02",
+  "enunciado": "Según el artículo 2 de la Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo, si en el procedimiento inicial no se alcanzan las mayorías exigidas para la elección del Defensor del Pueblo:",
+  "opciones": [
+   "Se convoca directamente un nuevo Pleno conjunto de las Cortes Generales, y el candidato será designado por mayoría absoluta de ambas Cámaras.",
+   "Se convoca directamente un nuevo Pleno conjunto de las Cortes Generales, y el candidato será designado por mayoría simple de ambas Cámaras.",
+   "Se procede a una nueva sesión de la Comisión Mixta Congreso-Senado y, en el plazo máximo de un mes, se formulan sucesivas propuestas; una vez obtenidos tres quintos en el Congreso, la designación queda realizada al alcanzarse mayoría absoluta en el Senado.",
+   "Se procede a una nueva sesión de la Comisión Mixta Congreso-Senado y, en el plazo máximo de quince días, se formulan sucesivas propuestas; una vez obtenidos tres quintos en el Congreso, la designación queda realizada al alcanzarse mayoría simple en el Senado."
+  ],
+  "respuesta": "c",
+  "explicacion": "El Defensor del Pueblo necesita, en primera vuelta, tres quintos de los miembros del Congreso y después tres quintos del Senado. Si no se logra, la Comisión Mixta (formada por miembros de ambas Cámaras) vuelve a reunirse y presenta nuevas propuestas en el plazo máximo de un mes. En esa segunda ronda se mantiene la exigencia de tres quintos en el Congreso, pero en el Senado basta la mayoría absoluta, es decir, más de la mitad de sus miembros. La opción parecida falla en dos datos: habla de quince días y de mayoría simple en el Senado. Tampoco se convoca un Pleno conjunto de las dos Cámaras.",
+  "referencias": [
+   {
+    "norma": "DP",
+    "articulo": "Art. 2.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo",
+    "extracto": "se procederá en nueva sesión de la Comisión, y en el plazo máximo de un mes, a formular sucesivas propuestas. En tales casos, una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-003",
+  "tema": "I-03",
+  "enunciado": "¿Quién propone a los Magistrados del Tribunal Constitucional, de acuerdo con el artículo 159 de la Constitución Española de 1978?",
+  "opciones": [
+   "4 el Congreso, 4 el Senado, 2 el Gobierno y 2 el Consejo General del Poder Judicial.",
+   "6 el Congreso y 6 el Senado.",
+   "4 el Congreso, 4 el Senado y 4 el Gobierno.",
+   "6 el Congreso, 2 el Senado, 2 el Gobierno y 2 el Presidente del Tribunal Supremo."
+  ],
+  "respuesta": "a",
+  "explicacion": "El Tribunal Constitucional tiene doce miembros. Los nombra el Rey, pero otros los proponen: cuatro el Congreso, cuatro el Senado, dos el Gobierno y dos el Consejo General del Poder Judicial, que es el órgano de gobierno de los jueces. Puedes retenerlo como 4+4+2+2. La opción que reparte cuatro, cuatro y cuatro da demasiados al Gobierno y olvida al Consejo General del Poder Judicial. Las que atribuyen seis al Congreso tampoco cuadran con el reparto, y el Presidente del Tribunal Supremo no figura entre quienes proponen.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 159.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159",
+    "extracto": "cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros; cuatro a propuesta del Senado, con idéntica mayoría; dos a propuesta del Gobierno, y dos a propuesta del Consejo General del Poder Judicial."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-004",
+  "tema": "I-06",
+  "enunciado": "Según el artículo 99 de la Constitución Española de 1978, el Rey propone candidato a la Presidencia del Gobierno:",
+  "opciones": [
+   "Libremente y sin consulta previa.",
+   "Tras consultar a los Grupos Parlamentarios del Congreso y el Senado.",
+   "Tras consultar a los representantes designados por los grupos políticos con representación parlamentaria.",
+   "A propuesta del Presidente del Congreso."
+  ],
+  "respuesta": "c",
+  "explicacion": "Antes de proponer a alguien para presidir el Gobierno, el Rey debe consultar a los representantes que designen los grupos políticos con representación parlamentaria, o sea, con presencia en las Cortes. Por eso no actúa libremente ni sin consulta previa. La opción sobre los «Grupos Parlamentarios del Congreso y el Senado» se parece mucho, pero no es lo que dice el texto: se consulta a representantes designados por los grupos políticos. El Presidente del Congreso interviene como cauce, ya que la propuesta se hace «a través» de él, pero no es quien elige al candidato.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 99.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+    "extracto": "el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-005",
+  "tema": "I-04",
+  "enunciado": "Según el artículo 62 de la Constitución Española de 1978, ¿cuál de las siguientes funciones corresponde al Rey en los términos expresamente previstos por dicho precepto?",
+  "opciones": [
+   "Autorizar indultos generales mediante Real Decreto, a propuesta del Gobierno.",
+   "Ser informado de los asuntos de Estado y presidir las sesiones de las Cortes Generales.",
+   "El Alto Patronazgo de las Fuerzas Armadas.",
+   "Ejercer el derecho de gracia con arreglo a la ley, sin que esta pueda autorizar indultos generales."
+  ],
+  "respuesta": "d",
+  "explicacion": "El derecho de gracia es la facultad de perdonar penas, por ejemplo mediante un indulto. El Rey lo ejerce conforme a la ley, y esa ley no puede autorizar indultos generales, es decir, perdones colectivos. Por eso es falsa la opción que le permite autorizarlos mediante Real Decreto. Las otras dos mezclan funciones reales con datos cambiados: el Rey preside sesiones del Consejo de Ministros, no de las Cortes Generales; y tiene el mando supremo de las Fuerzas Armadas, mientras que el Alto Patronazgo se refiere a las Reales Academias.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 62.i)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+    "extracto": "Ejercer el derecho de gracia con arreglo a la ley, que no podrá autorizar indultos generales."
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 62.g), h) y j)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+    "extracto": "presidir, a estos efectos, las sesiones del Consejo de Ministros […] El mando supremo de las Fuerzas Armadas. […] El Alto Patronazgo de las Reales Academias."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-006",
+  "tema": "I-04",
+  "enunciado": "De acuerdo con el artículo 56.1 de la Constitución Española de 1978, ¿qué arbitra y modera el Rey?",
+  "opciones": [
+   "Las relaciones diplomáticas.",
+   "El funcionamiento regular de las instituciones.",
+   "La unidad y permanencia del Estado Español.",
+   "Las relaciones entre las naciones de su comunidad histórica."
+  ],
+  "respuesta": "b",
+  "explicacion": "La Constitución dice que el Rey «arbitra y modera el funcionamiento regular de las instituciones»: su papel es ayudar a que los órganos del Estado funcionen con normalidad, no gobernar. Las demás opciones toman palabras del mismo artículo y las cambian de sitio. De la unidad y permanencia del Estado, el Rey es símbolo, no árbitro. En las relaciones internacionales, especialmente con las naciones de su comunidad histórica, asume la más alta representación del Estado. Fíjate en el verbo: simboliza la unidad, representa hacia fuera, y arbitra y modera las instituciones.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 56.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56",
+    "extracto": "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia, arbitra y modera el funcionamiento regular de las instituciones, asume la más alta representación del Estado español en las relaciones internacionales"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-007",
+  "tema": "I-05",
+  "enunciado": "Según el artículo 75 de la Constitución Española de 1978, ¿cuál de las siguientes materias NO puede ser objeto de delegación en las Comisiones Legislativas Permanentes para la aprobación de proyectos o proposiciones de ley?",
+  "opciones": [
+   "Una ley orgánica.",
+   "Una ley ordinaria que regule aspectos sectoriales de una política pública.",
+   "Una proposición de ley ordinaria presentada por un grupo parlamentario.",
+   "Un proyecto de ley ordinaria cuya tramitación haya sido delegada, aunque el Pleno pueda recabar en cualquier momento el debate y votación."
+  ],
+  "respuesta": "a",
+  "explicacion": "Congreso y Senado pueden dejar que una comisión (un grupo reducido de parlamentarios) apruebe directamente una ley, sin votarla en el Pleno, donde están todos. Pero hay materias excluidas: la reforma constitucional, las cuestiones internacionales, las leyes orgánicas, las leyes de bases y los Presupuestos Generales del Estado. Por eso una ley orgánica no puede delegarse. Las leyes ordinarias citadas en las otras opciones no aparecen en esa lista. Que el Pleno pueda recuperar en cualquier momento el debate y la votación no impide delegar: es una garantía prevista para los textos ya delegados.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 75.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75",
+    "extracto": "Quedan exceptuados de lo dispuesto en el apartado anterior la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 75.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75",
+    "extracto": "Las Cámaras podrán delegar en las Comisiones Legislativas Permanentes la aprobación de proyectos o proposiciones de ley."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-008",
+  "tema": "I-06",
+  "enunciado": "De conformidad con lo establecido en la Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado, el Pleno estará compuesto por, entre otros:",
+  "opciones": [
+   "El vicepresidente.",
+   "Los consejeros electivos, en número de doce, nombrados entre quienes hayan desempeñado el cargo de Fiscal General del Estado.",
+   "Los consejeros natos, entre los que figurarán los ex gobernadores del Banco de España.",
+   "Los consejeros permanentes, en numero igual al de las Secciones del Consejo, que son nombrados, sin límite de tiempo, por Real Decreto."
+  ],
+  "respuesta": "d",
+  "explicacion": "El Consejo de Estado reúne en Pleno a su Presidente, a los consejeros permanentes, natos y electivos, y al Secretario general. Los permanentes son tantos como secciones tiene el Consejo y se nombran por Real Decreto sin límite de tiempo. La ley no menciona un vicepresidente entre los miembros del Pleno. Los electivos son diez, no doce, y haber sido Fiscal General del Estado no figura entre los cargos que permiten acceder a esa categoría. Los natos lo son por el cargo que ocupan: entre ellos está el Gobernador del Banco de España, no los antiguos gobernadores, que sí pueden ser consejeros permanentes.",
+  "referencias": [
+   {
+    "norma": "CEst",
+    "articulo": "Art. 7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aseptimo",
+    "extracto": "Los Consejeros Permanentes, en numero igual al de las Secciones del Consejo, son nombrados, sin límite de tiempo, por Real Decreto"
+   },
+   {
+    "norma": "CEst",
+    "articulo": "Art. 4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#acuarto",
+    "extracto": "Integran el Consejo de Estado en Pleno: a) El Presidente. b) Los Consejeros permanentes. c) Los Consejeros natos. d) Los Consejeros electivos. e) El Secretario general."
+   },
+   {
+    "norma": "CEst",
+    "articulo": "Art. 9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#anoveno",
+    "extracto": "Los Consejeros electivos de Estado, en número de diez, serán nombrados por Real Decreto, por un período de cuatro años"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-009",
+  "tema": "I-07",
+  "enunciado": "Según el artículo 124.4 de la Constitución Española de 1978, el Fiscal General del Estado es nombrado por:",
+  "opciones": [
+   "El Congreso de los Diputados, a propuesta del Gobierno, previo informe vinculante del Consejo General del Poder Judicial.",
+   "El Rey, a propuesta del Consejo General del Poder Judicial, oído el Gobierno.",
+   "El Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial.",
+   "El Rey, a propuesta del Gobierno, previa autorización del Senado."
+  ],
+  "respuesta": "c",
+  "explicacion": "El Fiscal General del Estado dirige el Ministerio Fiscal, la institución que promueve la acción de la justicia en defensa de la legalidad. Su nombramiento tiene tres pasos: propone el Gobierno, se oye al Consejo General del Poder Judicial (el órgano de gobierno de los jueces) y nombra el Rey. «Oído» significa que se pide su opinión; el artículo no dice que sea vinculante. La opción más tramposa intercambia los papeles y hace que proponga el Consejo y se oiga al Gobierno. En este artículo no aparecen ni un nombramiento por el Congreso ni una autorización del Senado.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 124.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a124",
+    "extracto": "El Fiscal General del Estado será nombrado por el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-010",
+  "tema": "I-07",
+  "enunciado": "Según el artículo 3.2 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, ¿en qué ámbito administran Justicia los órganos de la jurisdicción militar?",
+  "opciones": [
+   "En cualquiera en el que estén implicados los miembros de las Fuerzas Armadas, con independencia de su naturaleza.",
+   "En el estrictamente castrense y, en su caso, en las materias que establezca la declaración del estado de sitio.",
+   "Únicamente en el disciplinario militar, con exclusión de las materias penales y procesales.",
+   "Exclusivamente en el del estado de sitio."
+  ],
+  "respuesta": "b",
+  "explicacion": "La jurisdicción militar son los tribunales que juzgan asuntos propios del ámbito castrense, es decir, militar. La ley les reconoce ese ámbito «estrictamente castrense» y, además, las materias que fije la declaración del estado de sitio, si llega a declararse. No basta con que haya un militar implicado: cuenta la materia, no solo la persona. Tampoco se limita a lo disciplinario, porque el propio artículo remite a las leyes penales, procesales y disciplinarias militares. Y la opción «exclusivamente en el del estado de sitio» olvida la parte principal, la castrense.",
+  "referencias": [
+   {
+    "norma": "LOPJ",
+    "articulo": "Art. 3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#atercero",
+    "extracto": "administran Justicia en el ámbito estrictamente castrense y, en su caso, en las materias que establezca la declaración del estado de sitio, de acuerdo con la Constitución y lo dispuesto en las leyes penales, procesales y disciplinarias militares."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-011",
+  "tema": "I-08",
+  "enunciado": "Según el artículo 55 bis de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, ¿qué criterio debe observarse en el nombramiento de las personas titulares de las Secretarías de Estado y de los órganos directivos?",
+  "opciones": [
+   "Debe asegurarse que, en cada departamento ministerial, las personas de cada sexo no superen el 60% ni sean menos del 40 %.",
+   "Debe asegurarse que, en el conjunto de la Administración General del Estado, las personas de cada sexo no superen el 70% ni sean menos del 30 %.",
+   "Debe asegurarse que, en el conjunto de la Administración General del Estado, las personas de cada sexo no superen el 60% ni sean menos del 40 %.",
+   "En las Secretarías de Estado se aplica el principio de presencia equilibrada de hombres y mujeres, y en el resto de los órganos directivos de cada departamento ministerial, el de paridad."
+  ],
+  "respuesta": "a",
+  "explicacion": "La regla busca una presencia equilibrada de mujeres y hombres: ningún sexo puede superar el 60 % ni bajar del 40 %. El detalle decisivo es dónde se mide: en cada ministerio por separado. Por eso falla la opción que da los mismos porcentajes pero los calcula «en el conjunto de la Administración General del Estado», ya que un ministerio podría compensar a otro. El 70-30 no aparece en el artículo. Tampoco hay dos reglas distintas: las Secretarías de Estado y los órganos directivos siguen el mismo principio.",
+  "referencias": [
+   {
+    "norma": "L40",
+    "articulo": "Art. 55 bis",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5-2",
+    "extracto": "de tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-012",
+  "tema": "I-09",
+  "enunciado": "Según el artículo 82.1 de la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público, el Inventario de Entidades del Sector Público Estatal, Autonómico y Local:",
+  "opciones": [
+   "Es un registro público administrativo que garantiza la información pública y la ordenación de todas las entidades del sector público institucional, y su integración, gestión y publicación dependen de la Intervención General de la Administración del Estado.",
+   "Es un registro público administrativo que garantiza la información pública y la ordenación de todas las entidades del sector público institucional, y su integración, gestión y publicación dependen de la Autoridad Independiente de Responsabilidad Fiscal.",
+   "Es un registro administrativo interno, que recoge la clasificación de todas las entidades del sector público institucional y su gestión depende del Tribunal de Cuentas.",
+   "Es un registro administrativo interno, que recoge la clasificación de todas las entidades del sector público institucional y su gestión depende de la Subdirección General de Datos del Empleo Público."
+  ],
+  "respuesta": "a",
+  "explicacion": "Este inventario es una lista oficial de las entidades del sector público institucional, por ejemplo organismos y otras entidades vinculadas a las Administraciones. La ley lo define como registro público administrativo, de modo que son erróneas las opciones que lo presentan como «registro administrativo interno»: una de sus funciones es precisamente garantizar la información pública. De su integración, gestión y publicación se encarga la Intervención General de la Administración del Estado. Ahí falla la opción casi idéntica, que atribuye la tarea a la Autoridad Independiente de Responsabilidad Fiscal.",
+  "referencias": [
+   {
+    "norma": "L40",
+    "articulo": "Art. 82.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a82",
+    "extracto": "se configura como un registro público administrativo que garantiza la información pública y la ordenación de todas las entidades integrantes del sector público institucional cualquiera que sea su naturaleza jurídica. La integración y gestión de dicho Inventario y su publicación dependerá de la Intervención General de la Administración del Estado."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-013",
+  "tema": "I-10",
+  "enunciado": "¿Sobre cuál de las siguientes materias tiene competencia exclusiva el Estado, de acuerdo con el artículo 149.1 de la Constitución de 1978?",
+  "opciones": [
+   "Ordenación del territorio, urbanismo y vivienda.",
+   "Asistencia social.",
+   "Marina mercante.",
+   "Pesca fluvial."
+  ],
+  "respuesta": "c",
+  "explicacion": "La marina mercante aparece en el artículo 149.1, que enumera las materias de competencia exclusiva del Estado. Las otras tres opciones están en la lista del artículo 148, que recoge las materias que pueden asumir las Comunidades Autónomas: ordenación del territorio, urbanismo y vivienda; asistencia social; y pesca fluvial. Cuidado con la pesca, porque está repartida: la marítima figura en la lista estatal, mientras que la fluvial, la de los ríos, está en la autonómica.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 149.1.20.ª",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+    "extracto": "Marina mercante y abanderamiento de buques"
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 148.1.3.ª, 11.ª y 20.ª",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+    "extracto": "Ordenación del territorio, urbanismo y vivienda. […] la caza y la pesca fluvial. […] Asistencia social."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-014",
+  "tema": "I-10",
+  "enunciado": "¿Cuál de las siguientes afirmaciones es correcta?",
+  "opciones": [
+   "La Constitución prohíbe expresamente la federación de Comunidades Autónomas.",
+   "La Constitución permite la federación de Comunidades Autónomas siempre que se autorice mediante ley orgánica.",
+   "La Constitución permite la federación de Comunidades Autónomas si lo aprueban por mayoría absoluta las Asambleas Legislativas de las Comunidades afectadas.",
+   "La Constitución no regula la federación de Comunidades Autónomas, y se limita a lo que dispongan los Estatutos de Autonomía."
+  ],
+  "respuesta": "a",
+  "explicacion": "Una federación de Comunidades Autónomas sería una unión política de varias de ellas. La Constitución la prohíbe de forma tajante: «en ningún caso». Por eso no sirven ni una ley orgánica ni el voto por mayoría absoluta de los parlamentos autonómicos, y tampoco es cierto que la Constitución guarde silencio. Lo que sí permite es colaborar: las Comunidades pueden firmar convenios para gestionar y prestar servicios propios, y otros acuerdos de cooperación con autorización de las Cortes Generales. Cooperar está permitido; federarse, no.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 145.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145",
+    "extracto": "En ningún caso se admitirá la federación de Comunidades Autónomas."
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 145.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145",
+    "extracto": "los acuerdos de cooperación entre las Comunidades Autónomas necesitarán la autorización de las Cortes Generales."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-015",
+  "tema": "I-11",
+  "enunciado": "Según el artículo 141.4 de la Constitución Española de 1978, ¿cómo se articula la administración propia de las islas en los archipiélagos?",
+  "opciones": [
+   "Mediante Diputaciones Provinciales insulares.",
+   "Mediante Mancomunidades insulares, creadas mediante acuerdo de los municipios que las integran.",
+   "Mediante Cabildos o Consejos.",
+   "Mediante Delegaciones del Gobierno en cada isla."
+  ],
+  "respuesta": "c",
+  "explicacion": "En los archipiélagos, cada isla tiene su propia administración, además de la provincial. La Constitución le da dos nombres posibles: Cabildos o Consejos. La opción de las «Diputaciones Provinciales insulares» confunde porque las Diputaciones sí aparecen en el mismo artículo, pero como órganos de gobierno de las provincias. Las mancomunidades insulares creadas por municipios y las delegaciones del Gobierno en cada isla no son la fórmula que prevé este precepto.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 141.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141",
+    "extracto": "En los archipiélagos, las islas tendrán además su administración propia en forma de Cabildos o Consejos."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-016",
+  "tema": "I-11",
+  "enunciado": "Indique la respuesta correcta en relación con los municipios, de conformidad con lo establecido en la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+  "opciones": [
+   "El Alcalde, los Tenientes de Alcalde, el Pleno y la Junta de Gobierno Local existen en todos los ayuntamientos.",
+   "Los Tenientes de Alcalde sustituyen, por el orden de su nombramiento y en los casos de vacante, ausencia o enfermedad, al Alcalde, siendo libremente designados y removidos por los miembros del Pleno municipal.",
+   "El Alcalde es el Presidente de la Corporación y ostenta el control y la fiscalización de los órganos de gobierno.",
+   "Corresponde al Pleno municipal en los Ayuntamientos y a la Asamblea vecinal en el régimen de Concejo Abierto la declaración de lesividad de los actos del Ayuntamiento."
+  ],
+  "respuesta": "d",
+  "explicacion": "Declarar la lesividad es reconocer oficialmente que un acto propio, favorable a alguien, perjudica el interés público; es el paso previo para impugnarlo ante los tribunales. En el municipio corresponde al Pleno o, en Concejo Abierto, a la asamblea de vecinos. Las otras opciones cambian un dato. La Junta de Gobierno Local no existe en todos los ayuntamientos: es obligada en municipios de más de 5.000 habitantes. A los Tenientes de Alcalde los nombra y cesa el Alcalde, no el Pleno. Y controlar y fiscalizar los órganos de gobierno es tarea del Pleno, no del Alcalde.",
+  "referencias": [
+   {
+    "norma": "LBRL",
+    "articulo": "Art. 22.2.k)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a22",
+    "extracto": "Corresponden, en todo caso, al Pleno municipal en los Ayuntamientos, y a la Asamblea vecinal en el régimen de Concejo Abierto, las siguientes atribuciones: […] La declaración de lesividad de los actos del Ayuntamiento."
+   },
+   {
+    "norma": "LBRL",
+    "articulo": "Art. 20.1.a) y b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20",
+    "extracto": "El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos. b) La Junta de Gobierno Local existe en todos los municipios con población superior a 5.000 habitantes"
+   },
+   {
+    "norma": "L39",
+    "articulo": "Art. 107.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a107",
+    "extracto": "previa su declaración de lesividad para el interés público."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-017",
+  "tema": "II-06",
+  "enunciado": "Indique qué país de los siguientes NO forma parte de la eurozona:",
+  "opciones": [
+   "Dinamarca.",
+   "Letonia.",
+   "Eslovenia.",
+   "Malta."
+  ],
+  "respuesta": "a",
+  "explicacion": "La eurozona es el grupo de países de la Unión Europea que usan el euro. Dinamarca no está en él: comunicó que no participaría en la tercera fase de la unión económica y monetaria, y un protocolo anexo a los Tratados le reconoce una excepción. Esa excepción solo puede empezar a retirarse si la propia Dinamarca lo pide. Las otras tres opciones sí son países del euro: Eslovenia y Malta aparecen como Estados de la zona del euro en el tratado del Mecanismo Europeo de Estabilidad, y la excepción de Letonia se suprimió desde el 1 de enero de 2014.",
+  "referencias": [
+   {
+    "norma": "12016E/PRO/16",
+    "articulo": "Protocolo n.º 16 anexo al TUE y al TFUE, apdo. 1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/PRO/16",
+    "extracto": "Dinamarca disfrutará de una excepción habida cuenta de la notificación hecha por el Gobierno danés al Consejo el 3 de noviembre de 1993."
+   },
+   {
+    "norma": "32013D0387",
+    "articulo": "Decisión 2013/387/UE, art. 1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32013D0387",
+    "extracto": "Letonia cumple las condiciones necesarias para la adopción del euro."
+   },
+   {
+    "norma": "BOE-A-2012-12378",
+    "articulo": "Tratado del Mecanismo Europeo de Estabilidad, preámbulo",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-12378",
+    "extracto": "Malta, el Reino de los Países Bajos, la República de Austria, la República Portuguesa, la República de Eslovenia, la República Eslovaca y la República de Finlandia (en lo sucesivo, los «Estados miembros de la zona del euro» o «miembros del MEDE»)"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-018",
+  "tema": "II-01",
+  "enunciado": "El Día de Europa se celebra cada 9 de mayo. ¿Qué conmemora?",
+  "opciones": [
+   "La firma del Tratado de Roma.",
+   "Celebra el aniversario de la Declaración Schuman.",
+   "La primera ampliación de la Unión Europea.",
+   "La entrada en vigor del Acuerdo de Schengen."
+  ],
+  "respuesta": "b",
+  "explicacion": "El 9 de mayo recuerda la declaración de Robert Schuman, ministro francés de Asuntos Exteriores, que en 1950 propuso a Alemania Federal y a los demás países europeos que quisieran sumarse crear una comunidad de intereses pacíficos. Esa iniciativa marcó el nacimiento de la Europa comunitaria. El día no celebra la firma de un tratado, una ampliación ni el Acuerdo de Schengen. Un truco para no confundirse: el Día de Europa conmemora la propuesta, la idea inicial, no un acuerdo ya firmado.",
+  "referencias": [
+   {
+    "norma": "BOE-A-1994-20935",
+    "articulo": "Resolución de 7 de septiembre de 1994, calendario de conmemoraciones",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-20935",
+    "extracto": "9 de mayo: Día de Europa. Aniversario de la declaración de Robert Schuman, entonces ministro de Asuntos Exteriores de Francia"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-019",
+  "tema": "II-02",
+  "enunciado": "En relación con el mandato del Presidente del Consejo Europeo indique la respuesta correcta de acuerdo con el artículo 15 del Tratado de la Unión Europea:",
+  "opciones": [
+   "Se elige para un mandato de cinco años, renovable una vez.",
+   "Se elige para un mandato de dos años, no renovable.",
+   "Se elige para un mandato de dos años y medio, renovable una vez.",
+   "Se elige para un mandato de cuatro años, renovable una vez."
+  ],
+  "respuesta": "c",
+  "explicacion": "El Consejo Europeo reúne a los líderes de los países de la Unión y elige a su propio Presidente por mayoría cualificada, una mayoría reforzada. El mandato dura dos años y medio y puede renovarse una sola vez. La opción de cinco años puede atraer porque dos mandatos seguidos suman justo ese tiempo, pero cada mandato es de dos años y medio. Las de dos y cuatro años no se corresponden con el Tratado, y decir que no es renovable también es falso.",
+  "referencias": [
+   {
+    "norma": "TUE",
+    "articulo": "Art. 15.5",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M015",
+    "extracto": "El Consejo Europeo elegirá a su Presidente por mayoría cualificada para un mandato de dos años y medio, que podrá renovarse una sola vez."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-020",
+  "tema": "II-02",
+  "enunciado": "¿Quién se encargará de preparar los trabajos del Consejo, de acuerdo con el artículo 16 del Tratado de la Unión Europea?",
+  "opciones": [
+   "Un Comité de Representantes Permanentes de los Gobiernos de los estados miembros.",
+   "Un Comité de Representantes Especiales de los Gobiernos de los estados miembros.",
+   "Un Comité de Representantes Expertos de los Gobiernos de los estados miembros.",
+   "Un Comité de Representantes Profesionales de los Gobiernos de los estados miembros."
+  ],
+  "respuesta": "a",
+  "explicacion": "El Consejo es la institución donde se reúnen los ministros de los Estados miembros. Para que lleguen con el trabajo avanzado, un Comité de Representantes Permanentes de los Gobiernos prepara antes los asuntos. La palabra que decide la pregunta es «Permanentes»: las demás opciones repiten la misma frase cambiándola por «Especiales», «Expertos» o «Profesionales», términos que el Tratado no usa para este comité. Tiene sentido: son representantes que cada Gobierno mantiene de forma estable, no personas enviadas para una ocasión concreta.",
+  "referencias": [
+   {
+    "norma": "TUE",
+    "articulo": "Art. 16.7",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M016",
+    "extracto": "Un Comité de Representantes Permanentes de los Gobiernos de los Estados miembros se encargará de preparar los trabajos del Consejo."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-021",
+  "tema": "II-02",
+  "enunciado": "De acuerdo con el artículo 249 del Tratado de Funcionamiento de la Unión Europea, ¿en qué plazo la Comisión publicará todos los años, con carácter previo a la apertura del período de sesiones del Parlamento Europeo, un informe general sobre las actividades de la Unión?",
+  "opciones": [
+   "Al menos tres meses antes.",
+   "Al menos seis meses antes.",
+   "Al menos un mes antes.",
+   "Al menos cuatro meses antes."
+  ],
+  "respuesta": "c",
+  "explicacion": "Cada año la Comisión Europea debe publicar un informe general sobre lo que ha hecho la Unión. El plazo se cuenta hacia atrás desde la apertura del período de sesiones del Parlamento Europeo, es decir, desde que comienza su curso de reuniones: tiene que estar publicado al menos un mes antes. Así el Parlamento puede disponer del informe al empezar. Los plazos de tres, cuatro y seis meses de las otras opciones no aparecen en el artículo.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 249.2",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E249",
+    "extracto": "La Comisión publicará todos los años, al menos un mes antes de la apertura del período de sesiones del Parlamento Europeo, un informe general sobre las actividades de la Unión."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-022",
+  "tema": "II-03",
+  "enunciado": "Según el artículo 14 del Tratado de la Unión Europea, señale la respuesta correcta:",
+  "opciones": [
+   "El Parlamento Europeo elegirá a su Presidente y a la Mesa de entre sus diputados.",
+   "La función presupuestaria es ejercida en exclusiva por el Parlamento.",
+   "El Consejo de Asuntos Exteriores velará por la coherencia de los trabajos de las diferentes formaciones del Consejo.",
+   "El mandato de la Comisión será de cuatro años."
+  ],
+  "respuesta": "a",
+  "explicacion": "El Parlamento Europeo se organiza a sí mismo: elige entre sus diputados a su Presidente y a la Mesa, que es su órgano de dirección. La función presupuestaria no es exclusiva suya, porque la ejerce junto con el Consejo. Quien vela por la coherencia de los trabajos de las distintas formaciones del Consejo es el Consejo de Asuntos Generales, no el de Asuntos Exteriores. Y el mandato de la Comisión es de cinco años, no de cuatro.",
+  "referencias": [
+   {
+    "norma": "TUE",
+    "articulo": "Art. 14.4",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M014",
+    "extracto": "El Parlamento Europeo elegirá a su Presidente y a la Mesa de entre sus diputados."
+   },
+   {
+    "norma": "TUE",
+    "articulo": "Art. 14.1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M014",
+    "extracto": "El Parlamento Europeo ejercerá conjuntamente con el Consejo la función legislativa y la función presupuestaria."
+   },
+   {
+    "norma": "TUE",
+    "articulo": "Art. 16.6",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M016",
+    "extracto": "El Consejo de Asuntos Generales velará por la coherencia de los trabajos de las diferentes formaciones del Consejo."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-023",
+  "tema": "II-03",
+  "enunciado": "De acuerdo con lo establecido en el artículo 263 del Tratado de Funcionamiento de la Unión Europea, el Tribunal de Justicia de la Unión Europea NO será competente para pronunciarse sobre los recursos interpuestos por:",
+  "opciones": [
+   "El Comité de las Regiones.",
+   "El Banco Central Europeo.",
+   "El Tribunal de Cuentas.",
+   "El Comité Económico y Social."
+  ],
+  "respuesta": "d",
+  "explicacion": "El artículo 263 regula el recurso con el que se pide al Tribunal de Justicia que controle si un acto de la Unión es legal, y enumera quién puede presentarlo. Entre otros, cita al Tribunal de Cuentas, al Banco Central Europeo y al Comité de las Regiones, que pueden acudir para defender sus prerrogativas, es decir, sus propias competencias. El Comité Económico y Social no aparece en esa lista. Es fácil confundirlo con el Comité de las Regiones por el nombre, pero solo este último figura en el artículo.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 263 TFUE, párrafo tercero",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E263",
+    "extracto": "los recursos interpuestos por el Tribunal de Cuentas, por el Banco Central Europeo y por el Comité de las Regiones con el fin de salvaguardar prerrogativas de éstos."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-024",
+  "tema": "II-04",
+  "enunciado": "De acuerdo con lo establecido en el artículo 288 del Tratado de Funcionamiento de la Unión Europea, la Decisión:",
+  "opciones": [
+   "Tendrá alcance general y directamente aplicable en cada Estado miembro.",
+   "Será obligatoria en todos sus elementos. Cuando designe destinatarios, sólo será obligatoria para éstos.",
+   "Obligará al Estado miembro destinatario en cuanto al resultado que deba conseguirse, dejando, sin embargo, a las autoridades nacionales la elección de la forma y de los medios.",
+   "No será vinculante."
+  ],
+  "respuesta": "b",
+  "explicacion": "Una decisión obliga por completo; si indica a quién va dirigida, solo obliga a esos destinatarios. Es como una carta con nombre y apellidos. Las demás opciones describen otras normas europeas. La que tiene alcance general y se aplica directamente en cada Estado es el reglamento. La que obliga al Estado en cuanto al resultado, pero le deja elegir la forma y los medios, es la directiva. Y las que no son vinculantes, es decir, no obligan, son las recomendaciones y los dictámenes.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 288 TFUE, párrafo cuarto",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E288",
+    "extracto": "La decisión será obligatoria en todos sus elementos. Cuando designe destinatarios, sólo será obligatoria para éstos."
+   },
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 288 TFUE, párrafos segundo y tercero",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E288",
+    "extracto": "El reglamento tendrá un alcance general. Será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro. La directiva obligará al Estado miembro destinatario en cuanto al resultado que deba conseguirse"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-025",
+  "tema": "II-04",
+  "enunciado": "¿Qué sentencia del Tribunal de Justicia de la Unión Europea estableció el principio de \"efecto directo\"?",
+  "opciones": [
+   "Sentencia Simmenthal.",
+   "Sentencia Van Duyn.",
+   "Sentencia Van Gend & Loos.",
+   "Sentencia Francovich."
+  ],
+  "respuesta": "c",
+  "explicacion": "El efecto directo significa que una persona puede invocar una norma europea ante el juez de su país, y que ese juez debe proteger los derechos que la norma le da. En el asunto Van Gend & Loos se preguntó al Tribunal de Justicia si un artículo del Tratado tenía ese efecto, y respondió que sí: produce efectos directos y genera derechos individuales. Simmenthal, Van Duyn y Francovich son nombres de otras sentencias europeas; la que la pregunta identifica con el origen del principio es Van Gend & Loos.",
+  "referencias": [
+   {
+    "norma": "61962CJ0026",
+    "articulo": "Sentencia Van Gend & Loos, asunto 26/62",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:61962CJ0026",
+    "extracto": "el artículo 12 debe ser interpretado en el sentido de que produce efectos directos y genera derechos individuales que los órganos jurisdiccionales nacionales deben proteger."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-026",
+  "tema": "II-05",
+  "enunciado": "Indique la respuesta correcta en relación con el presupuesto de la Unión Europea de acuerdo con el artículo 319 del Tratado de Funcionamiento de la Unión Europea:",
+  "opciones": [
+   "El presupuesto anual de la Unión Europea se establecerá en euros salvo para Hungría y Dinamarca.",
+   "Dentro del presupuesto, el Parlamento por su cuenta podrá transferir créditos de capítulo a capítulo o de subdivisión a subdivisión.",
+   "El Parlamento Europeo, por recomendación del Consejo, aprobará la gestión de la Comisión en la ejecución del presupuesto.",
+   "Los gastos consignados en el presupuesto para todo el ejercicio presupuestario serán autorizados con carácter semestral."
+  ],
+  "respuesta": "c",
+  "explicacion": "Aprobar la gestión es dar el visto bueno final a cómo la Comisión ha gastado el dinero del presupuesto. Lo hace el Parlamento Europeo, y el Consejo interviene antes con una recomendación. Las otras opciones alteran reglas de artículos cercanos. El presupuesto anual se establece en euros, sin excepción para Hungría o Dinamarca. Quien puede mover créditos (dinero asignado a un gasto) de un capítulo a otro es la Comisión, no el Parlamento por su cuenta. La autorización semestral de los gastos no aparece en el artículo 319.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 319.1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E319",
+    "extracto": "El Parlamento Europeo, por recomendación del Consejo, aprobará la gestión de la Comisión en la ejecución del presupuesto."
+   },
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 320",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E320",
+    "extracto": "El marco financiero plurianual y el presupuesto anual se establecerán en euros."
+   },
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 317",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E317",
+    "extracto": "la Comisión podrá transferir créditos de capítulo a capítulo o de subdivisión a subdivisión"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-027",
+  "tema": "II-05",
+  "enunciado": "¿Cuál es el programa marco de investigación e innovación (I+I) de la Unión Europea (UE) para el período 2021-2027?",
+  "opciones": [
+   "React EU.",
+   "Invest EU.",
+   "Next Generation EU.",
+   "Horizonte Europa."
+  ],
+  "respuesta": "d",
+  "explicacion": "Un programa marco es el gran plan plurianual con el que la Unión Europea organiza y financia la investigación y la innovación. El del período 2021-2027 se llama «Horizonte Europa» y lo creó un reglamento europeo de 2021, cuyo propio título lo dice. React EU, Invest EU y Next Generation EU son otros nombres del vocabulario europeo de financiación, pero ninguno es el que ese reglamento da al programa marco de investigación e innovación. La pista está en el enunciado: si pregunta por «I+I» y «programa marco», busca «Horizonte».",
+  "referencias": [
+   {
+    "norma": "32021R0695",
+    "articulo": "Reglamento (UE) 2021/695, considerando 2",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R0695",
+    "extracto": "Programa Marco de Investigación e Innovación para el período 2021-2027 «Horizonte Europa»"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-028",
+  "tema": "II-01",
+  "enunciado": "De acuerdo con el artículo 3 del Tratado de Funcionamiento de la Unión Europea, indique cuál de las siguientes es una competencia exclusiva de la Unión Europea:",
+  "opciones": [
+   "El mercado interior.",
+   "La energía.",
+   "La política comercial común.",
+   "Los transportes."
+  ],
+  "respuesta": "c",
+  "explicacion": "Competencia exclusiva significa que la materia corresponde a la Unión y no la comparte con los Estados. La política comercial común está en esa lista corta. El mercado interior, la energía y los transportes son competencias compartidas: pueden actuar la Unión y los Estados. La opción del mercado interior es la que más engaña, porque el artículo 3 lo menciona, pero solo para reservar a la Unión las normas sobre competencia necesarias para que funcione; el mercado interior como materia figura entre las compartidas.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 3.1.e)",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E003",
+    "extracto": "La Unión dispondrá de competencia exclusiva en los ámbitos siguientes: […] e) la política comercial común."
+   },
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 4.2.a), g) e i)",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E004",
+    "extracto": "a) el mercado interior; […] g) los transportes; […] i) la energía;"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-029",
+  "tema": "II-06",
+  "enunciado": "De acuerdo con el artículo 82 del Tratado de Funcionamiento de la Unión Europea, la cooperación judicial en materia penal en la Unión, ¿en qué principio se basará?",
+  "opciones": [
+   "Reconocimiento mutuo de las sentencias y resoluciones judiciales.",
+   "Atribución de competencias.",
+   "Proporcionalidad.",
+   "Subsidiariedad."
+  ],
+  "respuesta": "a",
+  "explicacion": "Reconocimiento mutuo quiere decir que los países de la Unión aceptan las sentencias y resoluciones de los jueces de los demás. Sobre esa idea se construye la cooperación judicial penal, es decir, la colaboración entre jueces en asuntos de delitos. Las otras tres opciones son principios auténticos del Derecho de la Unión, pero sirven para otra cosa: el Tratado los usa para delimitar qué competencias tiene la Unión y cómo debe ejercerlas. Por eso «suenan a Europa», aunque no responden a esta pregunta.",
+  "referencias": [
+   {
+    "norma": "TFUE",
+    "articulo": "Art. 82.1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E082",
+    "extracto": "La cooperación judicial en materia penal en la Unión se basará en el principio de reconocimiento mutuo de las sentencias y resoluciones judiciales"
+   },
+   {
+    "norma": "TUE",
+    "articulo": "Art. 5.1",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M005",
+    "extracto": "La delimitación de las competencias de la Unión se rige por el principio de atribución. El ejercicio de las competencias de la Unión se rige por los principios de subsidiariedad y proporcionalidad."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-030",
+  "tema": "II-06",
+  "enunciado": "Indique cuál de los siguientes países NO firmó el Tratado de Estabilidad, Coordinación y Gobernanza en la Unión Económica y Monetaria:",
+  "opciones": [
+   "Chipre.",
+   "Malta.",
+   "Estonia.",
+   "República Checa."
+  ],
+  "respuesta": "d",
+  "explicacion": "Este tratado, hecho en Bruselas el 2 de marzo de 2012, compromete a los países firmantes a coordinar sus políticas económicas. El texto publicado en el BOE enumera uno a uno los Estados que son parte: ahí están Chipre, Malta y Estonia, pero no la República Checa. Esa ausencia da la respuesta. Una confusión frecuente es pensar que solo participaron países con euro; no es así, porque en la lista también figuran Estados que entonces no lo tenían, como Polonia, Hungría o Suecia.",
+  "referencias": [
+   {
+    "norma": "BOE-A-2013-1118",
+    "articulo": "Instrumento de ratificación (BOE de 2 de febrero de 2013), relación de Estados",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-1118",
+    "extracto": "la República Italiana, la República de Chipre, la República de Letonia, la República de Lituania, el Gran Ducado de Luxemburgo, Hungría, Malta, el Reino de los Países Bajos, la República de Austria, la República de Polonia, la República Portuguesa, Rumanía, la República de Eslovenia, la República Eslovaca, la República de Finlandia y el Reino de Suecia"
+   },
+   {
+    "norma": "BOE-A-2013-1118",
+    "articulo": "Instrumento de ratificación, relación de Estados",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-1118",
+    "extracto": "la República Federal de Alemania, la República de Estonia, Irlanda, la República Helénica, el Reino de España"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-031",
+  "tema": "III-01",
+  "enunciado": "¿A qué eje de España Digital 2026 pertenece la medida \"Atracción de talento nacional e internacional\"?",
+  "opciones": [
+   "España, Hub Audiovisual.",
+   "Transformación digital de la empresa y emprendimiento digital.",
+   "Competencias digitales.",
+   "Economía del dato e inteligencia artificial."
+  ],
+  "respuesta": "d",
+  "explicacion": "La respuesta «Economía del dato e inteligencia artificial» es la que da la plantilla oficial. No hemos podido cotejarla con el texto de España Digital 2026, porque no lo hemos localizado en las fuentes oficiales consultadas. Para situarte: la pregunta pide relacionar una medida concreta con el eje, es decir, el bloque temático, en el que la clasifica ese plan. La opción «Competencias digitales» puede atraer porque talento y competencias parecen ideas cercanas, pero la plantilla no sitúa ahí esta medida.",
+  "referencias": [],
+  "comprobada": null,
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-032",
+  "tema": "III-01",
+  "enunciado": "De acuerdo con lo establecido en el Real Decreto 931/2017, de 27 de octubre, por el que se regula la Memoria del Análisis de Impacto Normativo (MAIN), ¿qué debe incluir, al menos, la memoria abreviada de análisis de impacto normativo?",
+  "opciones": [
+   "Anexo con todas las aportaciones recibidas analizadas con detalle.",
+   "Listado de las normas que quedan derogadas.",
+   "Identificación de las personas que han trabajado en la elaboración de la norma.",
+   "Previsión de fechas de su futura aprobación."
+  ],
+  "respuesta": "b",
+  "explicacion": "La memoria de análisis de impacto normativo es el informe que acompaña a una norma en preparación y explica por qué se hace y qué efectos tendrá. Si no se esperan efectos apreciables, se usa una versión abreviada. Esta debe incluir, como mínimo, varios apartados, y uno de ellos es el listado de las normas que quedan derogadas, es decir, que dejan de aplicarse. Sobre las consultas, pide describir las realizadas, no un anexo con cada aportación analizada al detalle. La identidad de quienes redactan la norma y la fecha prevista de aprobación no figuran en esa lista.",
+  "referencias": [
+   {
+    "norma": "RD931",
+    "articulo": "Art. 3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065#a3",
+    "extracto": "La memoria abreviada deberá incluir, al menos, los siguientes apartados: oportunidad de la norma; identificación del título competencial prevalente; listado de las normas que quedan derogadas;"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-033",
+  "tema": "III-02",
+  "enunciado": "De acuerdo con la Ley Orgánica 6/2013, de 14 de noviembre, de creación de la Autoridad Independiente de Responsabilidad Fiscal, ¿antes de qué fecha la Autoridad Independiente de Responsabilidad Fiscal informará sobre el cumplimento de los objetivos de estabilidad presupuestaria y deuda pública del ejercicio en curso, así como de la regla de gasto de todas las Administraciones Públicas?",
+  "opciones": [
+   "15 de octubre.",
+   "1 de abril.",
+   "15 de abril.",
+   "15 de julio."
+  ],
+  "respuesta": "d",
+  "explicacion": "La Autoridad Independiente de Responsabilidad Fiscal vigila que las Administraciones cumplan sus compromisos con las cuentas públicas. Antes del 15 de julio de cada año informa sobre tres cosas del ejercicio en curso: la estabilidad presupuestaria, la deuda pública y la regla de gasto. Tiene lógica situarlo a mitad de año: ya hay datos de cómo se está ejecutando el presupuesto. Las fechas del 1 de abril, 15 de abril y 15 de octubre no son las que fija este artículo. La más engañosa es la que repite el día 15 y solo cambia el mes.",
+  "referencias": [
+   {
+    "norma": "AIREF",
+    "articulo": "Art. 17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a17",
+    "extracto": "Antes del 15 de julio de cada año, la Autoridad Independiente de Responsabilidad Fiscal informará, […] sobre el cumplimento de los objetivos de estabilidad presupuestaria y deuda pública del ejercicio en curso así como de la regla de gasto de todas las Administraciones Públicas."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-034",
+  "tema": "III-03",
+  "enunciado": "La Actualización del Programa Nacional de Control de la Contaminación Atmosférica 2023-2030, ¿de cuántas medidas individuales se compone y en cuántos paquetes específicos se agrupan?",
+  "opciones": [
+   "57 medidas individuales agrupadas en 13 paquetes específicos.",
+   "60 medidas individuales agrupadas en 14 paquetes específicos.",
+   "61 medidas individuales agrupadas en 12 paquetes específicos.",
+   "57 medidas individuales agrupadas en 14 paquetes específicos."
+  ],
+  "respuesta": "c",
+  "explicacion": "La respuesta «61 medidas individuales agrupadas en 12 paquetes específicos» es la que da la plantilla oficial. No hemos podido cotejar esas cifras: la resolución del BOE que hemos encontrado anuncia la aprobación de esta actualización, pero no indica cuántas medidas ni paquetes contiene. Para situarte: es el programa con el que España planifica cómo reducir las emisiones de contaminantes del aire. Las opciones solo se diferencian en los números, así que aquí no hay un concepto que permita deducir la respuesta.",
+  "referencias": [],
+  "comprobada": null,
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-035",
+  "tema": "III-04",
+  "enunciado": "Según el artículo 125 del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social, ¿cada cuánto tiempo conocerá la Comisión de Seguimiento del Fondo de Reserva de la Seguridad Social de la evolución y composición del Fondo de Reserva?",
+  "opciones": [
+   "Semestralmente.",
+   "Anualmente.",
+   "Trimestralmente.",
+   "Bimestralmente."
+  ],
+  "respuesta": "a",
+  "explicacion": "El Fondo de Reserva de la Seguridad Social es la llamada «hucha» del sistema. Una Comisión de Seguimiento, con representantes de la Administración, los sindicatos y los empresarios, recibe información sobre cómo evoluciona y de qué se compone. Lo hace semestralmente, es decir, dos veces al año. No confundas «semestral» (cada seis meses) con «trimestral» (cada tres). Tampoco es anual ni bimestral, que sería cada dos meses.",
+  "referencias": [
+   {
+    "norma": "LGSS",
+    "articulo": "Art. 125.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a125",
+    "extracto": "La Comisión de Seguimiento conocerá semestralmente de la evolución y composición del Fondo de Reserva de la Seguridad Social"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-036",
+  "tema": "III-02",
+  "enunciado": "Según la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, ¿qué fondo opera como recurso de cierre del sistema?",
+  "opciones": [
+   "El Fondo de Cohesión Sanitaria.",
+   "El Fondo de Garantía Asistencial.",
+   "El Fondo de Suficiencia Global.",
+   "El Fondo de Garantía de los Servicios Públicos Fundamentales."
+  ],
+  "respuesta": "c",
+  "explicacion": "«Recurso de cierre» es la pieza que ajusta la cuenta final. Primero se calcula cuánto necesita cada Comunidad Autónoma; después se restan sus tributos y lo que recibe o aporta por el Fondo de Garantía. La diferencia, positiva o negativa, la cubre el Fondo de Suficiencia Global. La opción más confusa es el «Fondo de Garantía de los Servicios Públicos Fundamentales»: existe en la misma ley, pero interviene antes, como una de las partidas que se restan. Los otros dos fondos no son los que la ley señala como cierre del sistema.",
+  "referencias": [
+   {
+    "norma": "L22",
+    "articulo": "Preámbulo",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#preambulo",
+    "extracto": "El Fondo de Suficiencia Global opera como recurso de cierre del sistema"
+   },
+   {
+    "norma": "L22",
+    "articulo": "Art. 10.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a10",
+    "extracto": "es la diferencia, positiva o negativa, entre las necesidades globales de financiación de la Comunidad Autónoma en el año base y la suma de su capacidad tributaria, más la transferencia positiva o negativa del Fondo de Garantía de Servicios Públicos Fundamentales"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-037",
+  "tema": "III-05",
+  "enunciado": "De acuerdo con el Real Decreto 633/2025, de 15 de julio, por el que se aprueba la Estrategia Española de Apoyo Activo al Empleo 2025-2028, indique cuál de las siguientes opciones es un objetivo operativo:",
+  "opciones": [
+   "Promover la digitalización del Sistema Nacional de Empleo y el desarrollo de herramientas digitales de apoyo a la labor de los servicios públicos de empleo.",
+   "Promover la participación de las entidades colaboradoras de los servicios públicos de empleo.",
+   "Promover el acompañamiento integral a las empresas.",
+   "Promover la plena implementación de los servicios garantizados a las personas."
+  ],
+  "respuesta": "a",
+  "explicacion": "La Estrategia tiene dos niveles: objetivos estratégicos, que son las grandes metas, y objetivos operativos, que las concretan. Promover la digitalización del Sistema Nacional de Empleo es el objetivo operativo 5.2, y desarrolla la meta de reforzar los servicios públicos de empleo. Las otras tres opciones también están en la Estrategia, y por eso confunden, pero en el nivel superior: implementar los servicios garantizados a las personas es el objetivo estratégico 1; acompañar a las empresas, el 4; y la participación de las entidades colaboradoras, el 6.",
+  "referencias": [
+   {
+    "norma": "RD633",
+    "articulo": "Estrategia, capítulo III, apdo. 5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-14693#ci-3",
+    "extracto": "Objetivo operativo 5.2 Promover la digitalización del Sistema Nacional de Empleo y el desarrollo de herramientas digitales de apoyo a la labor de los servicios públicos de empleo."
+   },
+   {
+    "norma": "RD633",
+    "articulo": "Estrategia, capítulo III, apdo. 4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-14693#ci-3",
+    "extracto": "Objetivo estratégico 1. Promover la plena implementación de los servicios garantizados a las personas. […] Objetivo estratégico 4. Promover el acompañamiento integral a las empresas. […] Objetivo estratégico 6. Promover la participación de las entidades colaboradoras de los servicios públicos de empleo."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-038",
+  "tema": "III-06",
+  "enunciado": "¿Qué NO debe contener el modelo de gestión de contingencias migratorias extraordinarias para la infancia y la adolescencia migrante no acompañada, de acuerdo con lo establecido legalmente de acuerdo con la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social?",
+  "opciones": [
+   "El conjunto de criterios objetivos para la determinación, por el órgano competente de la Administración General del Estado, de cuál será la ubicación de las personas menores de edad extranjeras no acompañadas en las diferentes comunidades o ciudades autónomas.",
+   "La regulación del mecanismo de derivación de las personas menores de edad extranjeras no acompañadas a otras comunidades o ciudades autónomas.",
+   "Los criterios para la determinación del número de plazas por comunidad autónoma o ciudad autónoma, para atender a las personas menores de edad extranjeras no acompañadas en caso de derivación.",
+   "Un análisis de la situación de las familias de las personas menores de edad extranjeras no acompañadas."
+  ],
+  "respuesta": "d",
+  "explicacion": "Este modelo organiza qué hacer cuando un territorio recibe más menores extranjeros sin acompañar de los que puede atender. La ley le asigna tres contenidos: los criterios objetivos para decidir en qué comunidad o ciudad autónoma se ubica a cada menor, el mecanismo para derivarlo a otro territorio y los criterios para fijar el número de plazas. Son justo las otras tres opciones. El análisis de la situación de las familias no aparece en la lista, así que es lo que NO debe contener. Las tres piezas responden a dónde, cómo y cuántas plazas.",
+  "referencias": [
+   {
+    "norma": "LOEX",
+    "articulo": "Art. 35 ter.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a3-3",
+    "extracto": "contendrá: a) El conjunto de criterios objetivos para la determinación, […] b) La regulación del mecanismo de derivación de las personas menores de edad extranjeras no acompañadas a otras comunidades o ciudades autónomas. c) Los criterios para la determinación del número de plazas por comunidad autónoma o ciudad autónoma"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-039",
+  "tema": "III-07",
+  "enunciado": "El V Plan de Gobierno Abierto, aprobado en 2025, contiene:",
+  "opciones": [
+   "Diez compromisos.",
+   "Seis compromisos.",
+   "Ocho compromisos.",
+   "Cuatro compromisos."
+  ],
+  "respuesta": "a",
+  "explicacion": "El Gobierno Abierto busca que la Administración sea más transparente, rinda cuentas y cuente con la participación de la ciudadanía. Sus planes se ordenan en compromisos, que son los grandes bloques de actuación. La plantilla oficial da por buena «Diez compromisos». No hemos localizado en el BOE el plan completo, pero sí una norma que cita su «Compromiso 9»: eso hace imposible que tenga solo cuatro, seis u ocho, y deja «diez» como única opción compatible.",
+  "referencias": [
+   {
+    "norma": "BOE-A-2026-9880",
+    "articulo": "Real Decreto 371/2026, preámbulo",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9880",
+    "extracto": "Este instrumento contribuye al cumplimiento del Compromiso 9 del V Plan de Gobierno Abierto 2025-2029"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente",
+  "aviso": "La cifra exacta de diez compromisos procede de la plantilla oficial: no se ha podido cotejar con el texto del plan. El BOE solo permite comprobar que existe un compromiso número 9, lo que descarta las otras tres opciones."
+ },
+ {
+  "id": "of-2026-05-040",
+  "tema": "III-08",
+  "enunciado": "De acuerdo con el artículo 6.2 del Real Decreto 389/2021, de 1 de junio, por el que se aprueba el Estatuto de la Agencia Española de Protección de Datos, ¿quién suscribe el informe técnico que da inicio al Proyecto de Circular?",
+  "opciones": [
+   "La persona titular de la Adjuntía a la Presidencia de la Agencia Española de Protección de Datos únicamente.",
+   "La persona titular de la Adjuntía con la aprobación de la persona titular de la Presidencia de la Agencia Española de Protección de Datos.",
+   "El Subdirector General o el Director de División correspondiente únicamente.",
+   "La persona titular de la Adjuntía a la Presidencia de la Agencia Española de Protección de Datos o el Subdirector General o el Director de División correspondiente."
+  ],
+  "respuesta": "d",
+  "explicacion": "Las circulares de la Agencia Española de Protección de Datos son disposiciones que fijan los criterios con los que actuará. Para empezar a preparar una hace falta un informe técnico firmado. La norma permite que lo firme cualquiera de estos cargos: la persona titular de la Adjuntía a la Presidencia, o bien el Subdirector General o el Director de División correspondiente. La palabra importante es «o». Por eso fallan las dos opciones que terminan en «únicamente», y también la que exige la aprobación de la Presidencia, requisito que el apartado no menciona.",
+  "referencias": [
+   {
+    "norma": "RD389",
+    "articulo": "Art. 6.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9175#a6",
+    "extracto": "El Proyecto de Circular se iniciará mediante un informe técnico, suscrito por la persona titular de la Adjuntía a la Presidencia de la Agencia Española de Protección de Datos o el Subdirector General o Director de División correspondiente"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-041",
+  "tema": "III-08",
+  "enunciado": "De acuerdo con la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, el derecho a la desconexión digital:",
+  "opciones": [
+   "Solo se reconoce al personal funcionario.",
+   "Garantiza el respeto al tiempo de descanso y a la intimidad personal y familiar fuera del tiempo de trabajo.",
+   "Impide cualquier comunicación empresarial fuera del horario laboral.",
+   "Es un principio meramente programático sin eficacia jurídica."
+  ],
+  "respuesta": "b",
+  "explicacion": "La desconexión digital es el derecho a que el trabajo no invada tu tiempo libre a través del móvil o el ordenador. Su finalidad es garantizar, fuera de la jornada, el descanso, los permisos y vacaciones y la intimidad personal y familiar. No es solo para funcionarios: la ley habla de trabajadores y empleados públicos. Tampoco prohíbe toda comunicación de la empresa fuera de horario, porque el artículo deja las modalidades a la negociación colectiva o al acuerdo. Y no es un simple deseo sin efectos: se reconoce como derecho y obliga al empleador a elaborar una política interna.",
+  "referencias": [
+   {
+    "norma": "LOPD",
+    "articulo": "Art. 88.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-10",
+    "extracto": "Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-042",
+  "tema": "III-09",
+  "enunciado": "De acuerdo con el Real Decreto 675/2023, de 18 de julio, por el que se modifica el Real Decreto 1051/2013, de 27 de diciembre, por el que se regulan las prestaciones del Sistema para la Autonomía y Atención a la Dependencia, establecidas en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, ¿qué cantidad de horas mensuales se establece de intensidad del servicio de ayuda a domicilio en el Grado II?",
+  "opciones": [
+   "De 20 a 37 horas mensuales.",
+   "De 65 a 94 horas mensuales.",
+   "De 42 a 68 horas mensuales.",
+   "De 38 a 64 horas mensuales."
+  ],
+  "respuesta": "d",
+  "explicacion": "La ayuda a domicilio es la atención que recibe en su casa una persona en situación de dependencia, y el número de horas aumenta con el grado. Para el Grado II son de 38 a 64 horas al mes. Dos opciones son tramos reales, pero de otro grado: de 20 a 37 horas es el Grado I, y de 65 a 94, el Grado III. Los tramos van encadenados: donde acaba uno (37 o 64) empieza el siguiente (38 o 65). El de 42 a 68 horas no aparece en la tabla y rompería esa cadena.",
+  "referencias": [
+   {
+    "norma": "RD1051",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#anii",
+    "extracto": "Grado I: De 20 a 37 horas mensuales. – Grado II: De 38 a 64 horas mensuales. – Grado III: De 65 a 94 horas mensuales."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-043",
+  "tema": "III-09",
+  "enunciado": "La Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, define el acoso discriminatorio como:",
+  "opciones": [
+   "Cualquier conducta realizada por razón de alguna de las causas de discriminación previstas en esta ley, con el objetivo o la consecuencia de atentar contra la dignidad de una persona o grupo en que se integra y de crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo.",
+   "Toda actitud, conducta o discurso de rechazo, repudio, prejuicio, discriminación o intolerancia hacia las personas LGTBI por el hecho de serlo, o ser percibidas como tales.",
+   "Situación en que se encuentra una persona o grupo en que se integra que sea, haya sido o pudiera ser tratada de manera menos favorable que otras en situación análoga o comparable por razón de orientación sexual e identidad sexual, expresión de género o características sexuales.",
+   "Diferencias de trato orientadas a prevenir, eliminar y, en su caso, compensar cualquier forma de discriminación o desventaja en su dimensión colectiva o social. Tales medidas serán aplicables en tanto subsistan las situaciones de discriminación o las desventajas que las justifican y habrán de ser razonables y proporcionadas en relación con los medios para su desarrollo y los objetivos que persigan."
+  ],
+  "respuesta": "a",
+  "explicacion": "El acoso discriminatorio se reconoce por dos rasgos: una conducta ligada a una causa de discriminación, y el objetivo o resultado de atentar contra la dignidad creando un entorno hostil, humillante u ofensivo. Las otras opciones también son definiciones de esta ley, pero de otros conceptos. La del «rechazo, repudio, prejuicio» corresponde a la LGTBIfobia. La de ser tratado «de manera menos favorable» es la discriminación directa. Y la de las «diferencias de trato orientadas a prevenir, eliminar» y compensar desventajas define las medidas de acción positiva. La pista es la palabra «entorno».",
+  "referencias": [
+   {
+    "norma": "L4",
+    "articulo": "Art. 3.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366#a3",
+    "extracto": "Acoso discriminatorio: Cualquier conducta realizada por razón de alguna de las causas de discriminación previstas en esta ley, con el objetivo o la consecuencia de atentar contra la dignidad de una persona o grupo en que se integra y de crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo."
+   },
+   {
+    "norma": "L4",
+    "articulo": "Art. 3.m)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366#a3",
+    "extracto": "LGTBIfobia: Toda actitud, conducta o discurso de rechazo, repudio, prejuicio, discriminación o intolerancia hacia las personas LGTBI"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-044",
+  "tema": "III-10",
+  "enunciado": "La Estrategia de Acción Exterior de España 2025-2028 tiene entre sus grandes ejes de actuación:",
+  "opciones": [
+   "Una España con presencia comercial en Asia.",
+   "Una Europa reforzada.",
+   "Una alianza en defensa que sustituya a la OTAN.",
+   "No existe esa Estrategia."
+  ],
+  "respuesta": "b",
+  "explicacion": "La respuesta «Una Europa reforzada» es la que da la plantilla oficial. No hemos podido cotejarla con el texto de la Estrategia de Acción Exterior, porque no lo hemos localizado en las fuentes oficiales consultadas, así que no podemos confirmar cómo formula sus ejes. Sí hemos visto que el BOE cita la Estrategia de Acción Exterior 2025-2028, de modo que la opción «No existe esa Estrategia» no es correcta. Para situarte: es un documento que orienta la política exterior, es decir, la relación de España con otros países y organizaciones.",
+  "referencias": [],
+  "comprobada": null,
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-045",
+  "tema": "III-10",
+  "enunciado": "Mediante la Ley 7/2025, de 28 de julio, se ha creado una entidad con el objetivo de reforzar las capacidades del Estado para mejorar la salud de la población, la equidad en salud y su bienestar y proteger a la población frente a riesgos y amenazas sanitarias, con un enfoque salutogénico que potencie las capacidades y el empoderamiento de las personas y las comunidades. ¿De qué entidad se trata?",
+  "opciones": [
+   "Instituto de Salud Pública O.A.",
+   "Agencia Estatal de Salud Pública.",
+   "Agencia Estatal de Control de Pandemias.",
+   "Autoridad Administrativa Independiente de Control de Pandemias."
+  ],
+  "respuesta": "b",
+  "explicacion": "La Ley 7/2025 crea la Agencia Estatal de Salud Pública. La salud pública se ocupa de la salud del conjunto de la población, no de tratar a cada paciente. El «enfoque salutogénico» del enunciado consiste en fijarse en lo que genera salud y refuerza las capacidades de personas y comunidades, no solo en la enfermedad. Las opciones centradas en el «Control de Pandemias» se quedan cortas, porque la misión es más amplia: también mejorar la salud, la equidad y el bienestar. Y no se llama «Instituto»: el nombre legal es Agencia Estatal.",
+  "referencias": [
+   {
+    "norma": "L7S",
+    "articulo": "Art. 1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15652#a1",
+    "extracto": "El objeto de esta ley es la creación de la Agencia Estatal de Salud Pública (en adelante, AESAP)"
+   },
+   {
+    "norma": "L7S",
+    "articulo": "Art. 2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15652#a2",
+    "extracto": "reforzar las capacidades del Estado para mejorar la salud de la población, la equidad en salud y su bienestar y proteger a la población frente a riesgos y amenazas sanitarias, con un enfoque salutogénico"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-046",
+  "tema": "IV-01",
+  "enunciado": "Según lo dispuesto en el artículo 1.1 del Código Civil, ¿cuáles de las siguientes son fuentes del Ordenamiento Jurídico Español?",
+  "opciones": [
+   "La Ley, los Tratados Internacionales y la jurisprudencia.",
+   "La Ley, los Reglamentos y la doctrina del Tribunal Supremo.",
+   "La Ley, los Reglamentos y la jurisprudencia.",
+   "La Ley, la costumbre y los principios generales del derecho."
+  ],
+  "respuesta": "d",
+  "explicacion": "Las fuentes del ordenamiento son el origen de las normas que se aplican. El Código Civil cita tres: la ley, la costumbre (una práctica que rige si no hay ley aplicable) y los principios generales del derecho (ideas básicas que se aplican si faltan las dos anteriores). La trampa es la jurisprudencia, es decir, la doctrina reiterada del Tribunal Supremo: el mismo artículo dice que «complementará» el ordenamiento, pero no la incluye entre las fuentes. Los tratados internacionales y los reglamentos tampoco aparecen en la enumeración del apartado 1.",
+  "referencias": [
+   {
+    "norma": "CC",
+    "articulo": "Art. 1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1",
+    "extracto": "Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho."
+   },
+   {
+    "norma": "CC",
+    "articulo": "Art. 1.6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1",
+    "extracto": "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-047",
+  "tema": "IV-01",
+  "enunciado": "Según el artículo 85 de la Constitución Española de 1978, ¿qué título recibirán las disposiciones del Gobierno que contengan legislación delegada?",
+  "opciones": [
+   "Decretos-Leyes.",
+   "Leyes de bases.",
+   "Decretos Legislativos.",
+   "Leyes Marco."
+  ],
+  "respuesta": "c",
+  "explicacion": "Legislación delegada quiere decir que las Cortes encargan al Gobierno dictar una norma con rango de ley sobre una materia concreta. La norma que resulta se llama Decreto Legislativo. La confusión típica es con el Decreto-ley: ese lo dicta el Gobierno en casos de extraordinaria y urgente necesidad, sin encargo previo de las Cortes. Las «leyes de bases» están al otro lado del proceso: son una de las formas en que las Cortes hacen el encargo, no el resultado. Truco: decreto legislativo, por encargo; decreto-ley, por urgencia.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 85",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a85",
+    "extracto": "Las disposiciones del Gobierno que contengan legislación delegada recibirán el título de Decretos Legislativos."
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 86.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+    "extracto": "En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes"
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 82.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82",
+    "extracto": "La delegación legislativa deberá otorgarse mediante una ley de bases cuando su objeto sea la formación de textos articulados"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-048",
+  "tema": "IV-02",
+  "enunciado": "Según el artículo 133 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cuándo podrá prescindirse del trámite de consulta pública?",
+  "opciones": [
+   "En caso de normas no organizativas de la Administración autonómica.",
+   "En caso de normas no presupuestarias de la Administración General del Estado.",
+   "Cuando concurran razones graves de interés público que lo justifiquen.",
+   "En caso de normas no organizativas de la Administración General del Estado."
+  ],
+  "respuesta": "c",
+  "explicacion": "Antes de redactar una ley o un reglamento, la Administración pregunta su opinión a los posibles afectados: es la consulta pública. Puede saltarse ese paso si hay razones graves de interés público que lo justifiquen, y también cuando la norma es presupuestaria u organizativa, es decir, sobre dinero público o sobre la propia organización interna. Las otras tres opciones dan la vuelta a esta segunda excepción añadiendo un «no»: hablan de normas «no organizativas» o «no presupuestarias», que son precisamente las que no quedan exceptuadas por ese motivo.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 133.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a133",
+    "extracto": "Podrá prescindirse de los trámites de consulta, audiencia e información públicas previstos en este artículo en el caso de normas presupuestarias u organizativas […] o cuando concurran razones graves de interés público que lo justifiquen."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-049",
+  "tema": "IV-03",
+  "enunciado": "Según el artículo 48 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, son anulables los actos administrativos que:",
+  "opciones": [
+   "Incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder.",
+   "Lesionen derechos fundamentales.",
+   "Se dicten prescindiendo total y absolutamente del procedimiento.",
+   "Sean inexistentes jurídicamente."
+  ],
+  "respuesta": "a",
+  "explicacion": "Un acto anulable tiene un defecto legal que permite anularlo, pero que no está entre los más graves. La regla general es amplia: cualquier infracción del ordenamiento, incluida la desviación de poder, que es usar una potestad pública para un fin distinto del previsto. Lesionar derechos susceptibles de amparo constitucional o prescindir total y absolutamente del procedimiento son defectos más serios: la ley los castiga con la nulidad de pleno derecho, regulada en el artículo 47. Los actos «inexistentes jurídicamente» no aparecen en el artículo 48. La nulidad se reserva a los casos que marca la ley; la anulabilidad es la regla general.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 48.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48",
+    "extracto": "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder."
+   },
+   {
+    "norma": "L39",
+    "articulo": "Art. 47.1.a) y e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47",
+    "extracto": "Los que lesionen los derechos y libertades susceptibles de amparo constitucional. […] Los dictados prescindiendo total y absolutamente del procedimiento legalmente establecido"
+   },
+   {
+    "norma": "LJCA",
+    "articulo": "Art. 70.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a70",
+    "extracto": "Se entiende por desviación de poder el ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento jurídico."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-050",
+  "tema": "IV-04",
+  "enunciado": "Según el artículo 44 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, ¿en qué casos los contratos administrativos especiales serán susceptibles de recurso especial en materia de contratación?",
+  "opciones": [
+   "Cuando su valor estimado sea igual al establecido para los contratos de servicios.",
+   "Cuando por sus características no sea posible fijar su precio de licitación.",
+   "Cuando su valor estimado sea inferior al establecido para los contratos de servicios.",
+   "Cuando por sus caracteristicas no sea posible fijar su valor estimado."
+  ],
+  "respuesta": "b",
+  "explicacion": "El recurso especial es una vía gratuita y voluntaria para impugnar decisiones en contratos públicos importantes. Los contratos administrativos especiales, que son los distintos de los habituales pero ligados a una finalidad pública, pueden recurrirse en dos casos: si por sus características no se puede fijar el precio de licitación, o si su valor estimado supera el establecido para los contratos de servicios. Debe ser «superior»: no basta con que sea igual, y menos aún inferior. La opción casi idéntica cambia «precio de licitación» por «valor estimado», y ahí está el error.",
+  "referencias": [
+   {
+    "norma": "LCSP",
+    "articulo": "Art. 44.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-6",
+    "extracto": "Serán igualmente recurribles los contratos administrativos especiales, cuando, por sus características no sea posible fijar su precio de licitación o, en otro caso, cuando su valor estimado sea superior a lo establecido para los contratos de servicios."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-051",
+  "tema": "IV-04",
+  "enunciado": "Según el artículo 36 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, ¿cómo se perfeccionan los contratos basados en un acuerdo marco?",
+  "opciones": [
+   "Con su formalización.",
+   "Con su publicación en el Diario Oficial de la Unión Europea.",
+   "Con su adjudicación.",
+   "De conformidad por la legislación por la que se rijan."
+  ],
+  "respuesta": "c",
+  "explicacion": "Que un contrato se perfeccione significa que queda cerrado y nace como tal. Un acuerdo marco fija por adelantado las condiciones generales, y de él salen después contratos concretos. Como las condiciones generales ya están pactadas, esos contratos se perfeccionan con la adjudicación, es decir, al elegir a la empresa. La opción «con su formalización» (la firma del documento) es la regla general de los contratos públicos, pero estos son una excepción. La remisión a «la legislación por la que se rijan» corresponde a ciertos contratos subvencionados, y la publicación en el diario europeo no perfecciona el contrato.",
+  "referencias": [
+   {
+    "norma": "LCSP",
+    "articulo": "Art. 36.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-8",
+    "extracto": "Los contratos basados en un acuerdo marco y los contratos específicos en el marco de un sistema dinámico de adquisición, se perfeccionan con su adjudicación."
+   },
+   {
+    "norma": "LCSP",
+    "articulo": "Art. 36.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-8",
+    "extracto": "a excepción de los contratos menores y de los contratos basados en un acuerdo marco"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-052",
+  "tema": "IV-04",
+  "enunciado": "Según el artículo 88 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en los contratos de obras, la solvencia técnica del empresario podrá ser acreditada a elección del órgano de contratación teniendo en cuenta la relación de las obras ejecutadas en el curso de:",
+  "opciones": [
+   "Los dos últimos años.",
+   "Los cinco últimos años.",
+   "Los tres últimos años.",
+   "Los cuatro últimos años."
+  ],
+  "respuesta": "b",
+  "explicacion": "La solvencia técnica es la prueba de que una empresa tiene experiencia y capacidad para hacer el trabajo. En los contratos de obras, una forma de acreditarla es la relación de obras ejecutadas en los cinco últimos años, avalada por certificados de buena ejecución. Los plazos de dos, tres y cuatro años no son los que fija este artículo. Un matiz que puede confundir: si hace falta para garantizar suficiente competencia entre empresas, se puede indicar que se tendrán en cuenta obras de los últimos diez años, pero la regla general son cinco.",
+  "referencias": [
+   {
+    "norma": "LCSP",
+    "articulo": "Art. 88.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10",
+    "extracto": "Relación de las obras ejecutadas en el curso de los cinco últimos años, avalada por certificados de buena ejecución"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-053",
+  "tema": "IV-06",
+  "enunciado": "Según lo dispuesto en el artículo 20 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, ¿cuál de los siguientes es el órgano responsable de la administración y custodia de la Base de Datos Nacional de Subvenciones?",
+  "opciones": [
+   "El Ministerio de Hacienda.",
+   "La Intervención General de la Administración del Estado.",
+   "El Ministerio de Economía, Comercio y Empresa.",
+   "La Autoridad Independiente de Responsabilidad Fiscal."
+  ],
+  "respuesta": "b",
+  "explicacion": "La Base de Datos Nacional de Subvenciones es el registro donde se anotan las ayudas públicas: qué se convoca, quién las recibe y por cuánto. La ley encarga administrarla y custodiarla a la Intervención General de la Administración del Estado, y le exige proteger la confidencialidad y la seguridad de los datos. La opción del «Ministerio de Hacienda» despista porque suena a dinero público, pero el artículo 20 señala a un órgano concreto, no a un ministerio. Ni el Ministerio de Economía ni la Autoridad Independiente de Responsabilidad Fiscal aparecen en ese apartado.",
+  "referencias": [
+   {
+    "norma": "LGS",
+    "articulo": "Art. 20.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a20",
+    "extracto": "La Intervención General de la Administración del Estado es el órgano responsable de la administración y custodia de la BDNS"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-054",
+  "tema": "IV-07",
+  "enunciado": "Según el artículo veintidós de la Ley de 16 de diciembre de 1954 sobre expropiación forzosa, ¿qué recurso cabrá interponer contra el acuerdo de necesidad de ocupación?",
+  "opciones": [
+   "Recurso de súplica ante el Delegado del Gobierno.",
+   "Recurso de reposición ante el Subdelegado del Gobierno.",
+   "Recurso de revisión ante el Subdelegado del Gobierno.",
+   "Recurso de alzada ante el Ministerio correspondiente."
+  ],
+  "respuesta": "d",
+  "explicacion": "En una expropiación, el «acuerdo de necesidad de ocupación» es la decisión de que hace falta ocupar unos bienes concretos. Quien no esté conforme puede presentar un recurso de alzada, es decir, pedir a un órgano superior que revise la decisión. Aquí lo resuelve el Ministerio correspondiente. Las otras opciones cambian el tipo de recurso (súplica, reposición, revisión) y lo dirigen al Delegado o al Subdelegado del Gobierno, que este artículo no menciona. El plazo para recurrir es de diez días y pueden hacerlo los interesados y quienes comparecieron en la información pública.",
+  "referencias": [
+   {
+    "norma": "LEF",
+    "articulo": "Art. 22.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#aveintidos",
+    "extracto": "Contra el acuerdo de necesidad de ocupación se dará recurso de alzada ante el Ministerio correspondiente"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-055",
+  "tema": "IV-08",
+  "enunciado": "Según la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas, en relación con la potestad de deslinde, ¿cuál de las siguientes afirmaciones es correcta?",
+  "opciones": [
+   "Iniciado el procedimiento administrativo de deslinde, y mientras dure su tramitación, podrá instarse procedimiento judicial con igual pretensión.",
+   "La incoación del procedimiento para deslindar bienes patrimoniales de la Adminsitración General del Estado se acordará por el Ministro de Hacienda.",
+   "La resolución del procedimiento corresponderá al Director General de Patrimonio del Estado.",
+   "La instrucción del procedimiento corresponderá a los Delegados de Economía y Hacienda."
+  ],
+  "respuesta": "d",
+  "explicacion": "Deslindar es fijar por dónde pasa el límite entre un inmueble público y el del vecino cuando no está claro. Para los bienes patrimoniales de la Administración General del Estado, la ley reparte tres papeles: el Director General del Patrimonio del Estado abre el procedimiento, los Delegados de Economía y Hacienda lo instruyen (reúnen datos y pruebas) y el Ministro de Hacienda lo resuelve. Dos opciones intercambian al que inicia y al que resuelve. La otra falla porque, mientras se tramita el deslinde, no puede abrirse un proceso judicial con la misma pretensión.",
+  "referencias": [
+   {
+    "norma": "LPAP",
+    "articulo": "Art. 51.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a51",
+    "extracto": "La instrucción del procedimiento corresponderá a los Delegados de Economía y Hacienda."
+   },
+   {
+    "norma": "LPAP",
+    "articulo": "Art. 51.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a51",
+    "extracto": "se acordará por el Director General del Patrimonio del Estado, y corresponderá al Ministro de Hacienda la resolución del mismo"
+   },
+   {
+    "norma": "LPAP",
+    "articulo": "Art. 50.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a50",
+    "extracto": "mientras dure su tramitación, no podrá instarse procedimiento judicial con igual pretensión"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-056",
+  "tema": "IV-09",
+  "enunciado": "Según el artículo 91.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos de responsabilidad patrimonial, ¿cuándo podrá entenderse que la resolución es contraria a la indemnización del particular?",
+  "opciones": [
+   "Cuando hayan transcurrido cinco meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa, o en su caso, se haya formalizado el acuerdo.",
+   "Cuando hayan transcurrido tres meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa.",
+   "Cuando hayan transcurrido seis meses desde que se inició el procedimiento sin que haya recaido y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo.",
+   "Cuando hayan transcurrido dos meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa."
+  ],
+  "respuesta": "c",
+  "explicacion": "La responsabilidad patrimonial es la vía para pedir a la Administración que indemnice un daño causado por el funcionamiento de un servicio público. Si pasan seis meses desde que empezó el procedimiento sin que se notifique una respuesta expresa ni se formalice un acuerdo, el particular puede entender que le han dicho que no. Es un silencio negativo: la falta de respuesta equivale a denegar. Las opciones de dos, tres y cinco meses solo cambian el plazo; la de cinco es la más engañosa porque copia casi entera la frase de la ley.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 91.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a91",
+    "extracto": "Transcurridos seis meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo, podrá entenderse que la resolución es contraria a la indemnización del particular."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-057",
+  "tema": "IV-10",
+  "enunciado": "Según el artículo 73 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿en qué plazo deberán realizarse los trámites que deban ser cumplimentados por los interesados?",
+  "opciones": [
+   "En el plazo de cinco días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+   "En el plazo de tres días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije un plazo distinto.",
+   "En el plazo de diez días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+   "En el plazo de veinte días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije un plazo distinto."
+  ],
+  "respuesta": "c",
+  "explicacion": "Cuando la Administración pide algo a una persona interesada en un procedimiento, el plazo general para cumplirlo es de diez días, que se cuentan desde el día siguiente al de la notificación. Solo cambia si la norma aplicable a ese caso fija otro. Las opciones de tres, cinco y veinte días repiten la misma frase con otra cifra. El número diez también aparece en el apartado siguiente del artículo: es el plazo que se da para corregir un acto del interesado que no reúna los requisitos necesarios.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 73.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a73",
+    "extracto": "deberán realizarse en el plazo de diez días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-058",
+  "tema": "IV-10",
+  "enunciado": "Según el artículo 24 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos iniciados a solicitud del interesado, ¿en cuál de los siguientes casos tendrá efecto desestimatorio el silencio administrativo?",
+  "opciones": [
+   "En los procedimientos de responsabilidad sancionadora de las Administraciones Públicas.",
+   "En los procedimientos relativos al ejercicio del derecho de asociación a que se refiere el artículo 22 de la Constitución Española de 1978.",
+   "En los procedimientos que impliquen el ejercicio de actividades que puedan dañar el medio ambiente.",
+   "En los procedimientos cuya estimación tuviera como consecuencia que se transfieran al solicitante facultades relativas al dominio privado."
+  ],
+  "respuesta": "c",
+  "explicacion": "Hay silencio administrativo cuando vence el plazo y la Administración no ha contestado. En lo que pide un ciudadano, la regla general es que el silencio vale como un sí. Entre las excepciones, en las que vale como un no (efecto desestimatorio), están las actividades que puedan dañar el medio ambiente. Las demás opciones alteran una palabra de la ley: donde dicen «derecho de asociación», la ley dice derecho de petición; donde dicen «dominio privado», dice dominio público; y donde dicen «responsabilidad sancionadora», dice responsabilidad patrimonial.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 24.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24",
+    "extracto": "impliquen el ejercicio de actividades que puedan dañar el medio ambiente y en los procedimientos de responsabilidad patrimonial de las Administraciones Públicas"
+   },
+   {
+    "norma": "L39",
+    "articulo": "Art. 24.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24",
+    "extracto": "El silencio tendrá efecto desestimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución, aquellos cuya estimación tuviera como consecuencia que se transfirieran al solicitante o a terceros facultades relativas al dominio público o al servicio público"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-059",
+  "tema": "IV-11",
+  "enunciado": "Según el artículo 121.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué ocurre si el recurso de alzada se interpone ante el mismo órgano que dictó el acto impugnado?",
+  "opciones": [
+   "El órgano que dictó el acto que se impugna deberá resolver el recurso de alzada el plazo de diez días desde que lo haya recibido.",
+   "El órgano que dictó el acto que se impugna podrá remitirlo al competente en el plazo de quince días, con su informe y con una copia completa y ordenada del expediente.",
+   "El órgano que dictó el acto que se impugna deberá remitirlo al competente en el plazo de diez días, con su informe y con una copia completa y ordenada del expediente.",
+   "El órgano que dictó el acto que se impugna deberá resolver el recurso de alzada en el plazo de quince días desde que lo haya recibido."
+  ],
+  "respuesta": "c",
+  "explicacion": "El recurso de alzada pide al superior jerárquico que revise lo que decidió un órgano inferior. Se puede entregar en cualquiera de los dos, pero resuelve el superior. Por eso, si se presenta ante quien dictó el acto, este debe enviarlo al competente en diez días, con su informe y una copia completa y ordenada del expediente. Fallan las opciones en las que el propio autor del acto «deberá resolver» el recurso, y también la que dice que «podrá remitirlo» en quince días: enviarlo es obligatorio y el plazo es de diez.",
+  "referencias": [
+   {
+    "norma": "L39",
+    "articulo": "Art. 121.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121",
+    "extracto": "Si el recurso se hubiera interpuesto ante el órgano que dictó el acto impugnado, éste deberá remitirlo al competente en el plazo de diez días, con su informe y con una copia completa y ordenada del expediente."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-060",
+  "tema": "IV-13",
+  "enunciado": "Según se establece en el artículo 19 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso- administrativa, están legitimados ante el orden jurisdiccional contencioso-administrativo:",
+  "opciones": [
+   "Cualquier ciudadano sin interés directo.",
+   "Solo quienes ostenten un derecho subjetivo.",
+   "Las personas físicas o jurídicas que ostenten un derecho o interés legítimo.",
+   "Únicamente la Administración demandada."
+  ],
+  "respuesta": "c",
+  "explicacion": "Estar legitimado significa que la ley te permite acudir como parte a un tribunal en un asunto concreto. Ante los jueces que controlan a la Administración, pueden hacerlo las personas físicas (individuos) o jurídicas (entidades como empresas o asociaciones) que tengan un derecho o un interés legítimo. La opción «solo quienes ostenten un derecho subjetivo» se queda corta, porque basta el interés legítimo. La de «cualquier ciudadano sin interés directo» va demasiado lejos: la acción popular, abierta a cualquier ciudadano, solo cabe en los casos expresamente previstos por las leyes.",
+  "referencias": [
+   {
+    "norma": "LJCA",
+    "articulo": "Art. 19.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a19",
+    "extracto": "Las personas físicas o jurídicas que ostenten un derecho o interés legítimo."
+   },
+   {
+    "norma": "LJCA",
+    "articulo": "Art. 19.1.h)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a19",
+    "extracto": "Cualquier ciudadano, en ejercicio de la acción popular, en los casos expresamente previstos por las Leyes."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-061",
+  "tema": "V-01",
+  "enunciado": "De acuerdo con el artículo 62 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre, ¿cuál de los siguientes NO es un requisito para la adquisición de la condición de funcionario de carrera?",
+  "opciones": [
+   "La firma del contrato y el alta en nómina.",
+   "La toma de posesión dentro del plazo que se establezca.",
+   "El acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía correspondiente y del resto del Ordenamiento Jurídico.",
+   "El nombramiento por el órgano o autoridad competente, que será publicado en el Diario Oficial correspondiente."
+  ],
+  "respuesta": "a",
+  "explicacion": "Para ser funcionario de carrera hay que cumplir cuatro pasos, uno tras otro: superar el proceso selectivo, ser nombrado y que el nombramiento se publique, acatar la Constitución y el resto del ordenamiento, y tomar posesión dentro de plazo. La firma de un contrato y el alta en nómina no figuran en esa lista, así que esa es la opción que se pedía. Las otras tres opciones son pasos reales, copiados casi literalmente del artículo. Para ordenarlos: aprobar, nombrar, acatar y tomar posesión.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 62.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "extracto": "La condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos: a) Superación del proceso selectivo. b) Nombramiento por el órgano o autoridad competente, que será publicado en el Diario Oficial correspondiente. c) Acto de acatamiento de la Constitución"
+   },
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 62.1.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "extracto": "Toma de posesión dentro del plazo que se establezca."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-062",
+  "tema": "V-01",
+  "enunciado": "De acuerdo con el artículo 64 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre, ¿es la renuncia una forma de pérdida de la condición de funcionario?",
+  "opciones": [
+   "No, la relación de servicio es inamovible y solo puede perderse por jubilación, sanción firme de separación de servicio o pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+   "Sí, no pudiendo la persona que renuncia ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido.",
+   "Sí, manifestada por escrito y aceptada expresamente por la Administración.",
+   "No, los funcionarios se deben al interés general y a la obediencia debida, no existiendo en su relación estatutaria la renuncia como fórmula equivalente a la dimisión del Estatuto de los Trabajadores."
+  ],
+  "respuesta": "c",
+  "explicacion": "Un funcionario puede renunciar a su condición, pero no basta con decirlo: tiene que hacerlo por escrito y la Administración debe aceptarlo de forma expresa. La opción que añade que quien renuncia no puede «ingresar de nuevo» acierta en el sí, pero falla en lo demás: la renuncia no impide volver a entrar por el procedimiento de selección. Las dos que niegan que exista la renuncia contradicen el artículo 64, dedicado precisamente a ella. Hay un límite: no se acepta si hay, por ejemplo, un expediente disciplinario abierto.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 64.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "extracto": "La renuncia voluntaria a la condición de funcionario habrá de ser manifestada por escrito y será aceptada expresamente por la Administración"
+   },
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 64.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "extracto": "La renuncia a la condición de funcionario no inhabilita para ingresar de nuevo en la Administración Pública"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-063",
+  "tema": "V-04",
+  "enunciado": "Según el artículo 16 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre, las modalidades de carrera profesional son:",
+  "opciones": [
+   "Carrera horizontal, carrera vertical, promoción interna vertical y promoción interna horizontal.",
+   "Carrera vertical, carrera horizontal, consolidación de grado y formación permanente.",
+   "Carrera horizontal y ascensos internos específicos.",
+   "Carrera vertical, carrera horizontal y carrera \"per saltum\"."
+  ],
+  "respuesta": "a",
+  "explicacion": "La carrera profesional es el conjunto de oportunidades para ascender y progresar. La ley enumera cuatro modalidades, que salen de cruzar dos ideas. Carrera horizontal: progresar sin cambiar de puesto. Carrera vertical: ascender a otro puesto. Promoción interna vertical: pasar a un cuerpo o escala de un subgrupo o grupo superior. Promoción interna horizontal: pasar a otro cuerpo o escala del mismo subgrupo. Las demás opciones mezclan nombres de la lista con otros que el artículo no recoge como modalidades, como la «consolidación de grado», los «ascensos internos específicos» o la carrera «per saltum».",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 16.3.a) y b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a16",
+    "extracto": "Carrera horizontal, que consiste en la progresión de grado, categoría, escalón u otros conceptos análogos, sin necesidad de cambiar de puesto de trabajo […] Carrera vertical, que consiste en el ascenso en la estructura de puestos de trabajo"
+   },
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 16.3.c) y d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a16",
+    "extracto": "Promoción interna vertical, que consiste en el ascenso desde un cuerpo o escala de un Subgrupo […] Promoción interna horizontal, que consiste en el acceso a cuerpos o escalas del mismo Subgrupo profesional"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-064",
+  "tema": "V-02",
+  "enunciado": "De acuerdo con el artículo 96 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre, ¿qué puede suponer la sanción de demérito?",
+  "opciones": [
+   "La revocación del nombramiento en el caso de los funcionarios interinos.",
+   "La inhabilitación para ser titular de un nuevo contrato de trabajo con funciones similares a las desempeñadas.",
+   "La suspensión firme de sueldo.",
+   "La penalización a efectos de movilidad voluntaria."
+  ],
+  "respuesta": "d",
+  "explicacion": "El demérito es una sanción que perjudica el progreso profesional: penaliza a efectos de carrera, promoción o movilidad voluntaria, es decir, cuando la persona quiere avanzar o cambiar de puesto por decisión propia. Las demás opciones describen consecuencias de otras sanciones del mismo artículo. La «revocación del nombramiento» del interino va con la separación del servicio. La «inhabilitación» para un nuevo contrato con funciones similares acompaña al despido disciplinario del personal laboral. Y la suspensión firme, que alcanza al sueldo en el caso del personal laboral, es otra sanción distinta.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 96.1.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96",
+    "extracto": "Demérito, que consistirá en la penalización a efectos de carrera, promoción o movilidad voluntaria."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-065",
+  "tema": "V-03",
+  "enunciado": "Conforme al artículo 70 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre, la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de:",
+  "opciones": [
+   "Un año.",
+   "Dos años.",
+   "Tres años.",
+   "Cuatro años."
+  ],
+  "respuesta": "c",
+  "explicacion": "La oferta de empleo público reúne las plazas que la Administración necesita cubrir con personal de nuevo ingreso. Una vez aprobada, debe ejecutarse en un máximo de tres años, y ese plazo es improrrogable: no se puede alargar. Las opciones de uno, dos y cuatro años no coinciden con el artículo. La de «un año» puede confundir porque la oferta se aprueba anualmente, pero una cosa es cada cuánto se aprueba y otra cuánto tiempo hay para llevarla a cabo.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 70.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70",
+    "extracto": "la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de tres años"
+   },
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 70.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70",
+    "extracto": "La Oferta de empleo público o instrumento similar, que se aprobará anualmente por los órganos de Gobierno de las Administraciones Públicas"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-066",
+  "tema": "V-03",
+  "enunciado": "De acuerdo con el artículo 110.3 del Real Decreto-Ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del plan de recuperación, transformación y resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo, con carácter general, en la reestructuración de puestos de trabajo, ¿a qué se adscriben los puestos resultantes?",
+  "opciones": [
+   "A la oferta de empleo público.",
+   "A una o varias áreas funcionales.",
+   "A los perfiles profesionales.",
+   "Al Registro Central de Personal."
+  ],
+  "respuesta": "b",
+  "explicacion": "Las áreas funcionales son las grandes divisiones en que se estructuran los puestos de trabajo. La norma dice que, con carácter general, cada puesto estará adscrito a una o varias de estas áreas, para facilitar la gestión del personal, las competencias necesarias y la formación adecuada. La opción «perfiles profesionales» despista porque el mismo artículo habla del perfil de competencias, pero como un análisis previo para crear, modificar o suprimir un puesto. La oferta de empleo público y el Registro Central de Personal no aparecen en ese apartado.",
+  "referencias": [
+   {
+    "norma": "RDL6",
+    "articulo": "Art. 110.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-22",
+    "extracto": "Con carácter general, los puestos de trabajo estarán adscritos a una o varias áreas funcionales"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-067",
+  "tema": "V-04",
+  "enunciado": "De acuerdo con el artículo 127 del Real Decreto-Ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del plan de recuperación, transformación y resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo, ¿es posible nombrar a una Subdirectora General en la Administración General del Estado mediante adscripción provisional?",
+  "opciones": [
+   "Sí, pero solo si se ha publicado la convocatoria de libre designación y mientras esta se resuelve.",
+   "Sí, si la previa convocatoria de libre designación queda desierta.",
+   "No, los puestos de personal directivo público profesional no pueden cubrirse de manera provisional.",
+   "No, la adscripción provisional no es una forma de provisión de puestos."
+  ],
+  "respuesta": "c",
+  "explicacion": "La respuesta se obtiene uniendo dos artículos. Primero: quienes ocupan una subdirección general son personal directivo público profesional. Segundo: esos puestos se cubren siempre por libre designación, un sistema con convocatoria pública, y sin que quepa cubrirlos de forma provisional. Por eso no vale nombrar a alguien por adscripción provisional «mientras se resuelve» la convocatoria ni cuando esta «queda desierta». La otra opción negativa llega al no por un motivo equivocado: el artículo no dice que la adscripción provisional no exista, sino que no sirve para estos puestos.",
+  "referencias": [
+   {
+    "norma": "RDL6",
+    "articulo": "Art. 127.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-39",
+    "extracto": "se realizará en todo caso por el procedimiento de libre designación, con las especialidades previstas en este artículo y las normas de adaptación a que se refiere el artículo 125.2, sin que quepa la cobertura de carácter provisional"
+   },
+   {
+    "norma": "RDL6",
+    "articulo": "Art. 123.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-35",
+    "extracto": "Tendrán la consideración de personal directivo público profesional las personas titulares de las subdirecciones generales"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-068",
+  "tema": "V-04",
+  "enunciado": "De acuerdo con el artículo 111 del Real Decreto-Ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del plan de recuperación, transformación y resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo, ¿cómo se denominan los instrumentos de planificación de carácter abierto y permanente, en los que se podrán incluir puestos de trabajo vacantes, para fomentar una mayor ocupación de las plazas de necesaria cobertura y favorecer una movilidad ordenada y coordinada?",
+  "opciones": [
+   "Planes de ámbito general de función pública.",
+   "Concursos unitarios.",
+   "Planes específicos de vacantes.",
+   "Concursos de reestructuración de sectores concretos."
+  ],
+  "respuesta": "b",
+  "explicacion": "La norma llama «concursos unitarios» a unas convocatorias abiertas y permanentes en las que se pueden incluir puestos vacantes. Buscan dos cosas: que se ocupen más las plazas que hace falta cubrir y que los cambios de puesto se hagan de forma ordenada y coordinada. Las otras opciones («planes de ámbito general», «planes específicos de vacantes» y «concursos de reestructuración») suenan verosímiles, pero no aparecen en este artículo. Una pista en el enunciado: «abierto y permanente» coincide con el título del artículo 111, «Concurso abierto y permanente».",
+  "referencias": [
+   {
+    "norma": "RDL6",
+    "articulo": "Art. 111",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-23",
+    "extracto": "convocará concursos unitarios, de carácter abierto y permanente, en los que se podrán incluir puestos de trabajo vacantes"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-069",
+  "tema": "V-05",
+  "enunciado": "¿Cuál de las siguientes NO es una situación administrativa de los funcionarios de carrera contemplada en el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre?",
+  "opciones": [
+   "Excedencia.",
+   "Comisión de servicios.",
+   "Servicios especiales.",
+   "Suspensión de funciones."
+  ],
+  "respuesta": "b",
+  "explicacion": "La situación administrativa describe cómo está un funcionario respecto de su trabajo. El Estatuto enumera cinco: servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones. La comisión de servicios no está en la lista: es una forma de cubrir temporalmente un puesto vacante cuando hay una necesidad urgente. Confunde porque el nombre se parece a «servicios especiales», que sí es una situación administrativa. Excedencia y suspensión de funciones también figuran expresamente en el artículo 85.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 85.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a85",
+    "extracto": "a) Servicio activo. b) Servicios especiales. c) Servicio en otras Administraciones Públicas. d) Excedencia. e) Suspensión de funciones."
+   },
+   {
+    "norma": "RD364",
+    "articulo": "Art. 64.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a64",
+    "extracto": "Cuando un puesto de trabajo quede vacante podrá ser cubierto, en caso de urgente e inaplazable necesidad, en comisión de servicios de carácter voluntario"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-070",
+  "tema": "V-05",
+  "enunciado": "De acuerdo con lo establecido en el artículo quinto de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas, ¿es compatible el desempeño de un puesto de funcionario de carrera de la Administración General del Estado con el de cargo electivo, miembro de una corporación local?",
+  "opciones": [
+   "Sí, salvo que en la corporación local desempeñe cargos retribuidos en régimen de dedicación exclusiva.",
+   "Sí, puesto que el derecho al sufragio pasivo prima sobre la condición de funcionario.",
+   "No, debe pasar a situación de excedencia por cargo electo.",
+   "No, salvo que se trate de municipios de más de dos millones de habitantes."
+  ],
+  "respuesta": "a",
+  "explicacion": "Un funcionario puede ser a la vez concejal u ocupar otro cargo electivo en una corporación local, como un ayuntamiento. La excepción es que ese cargo sea retribuido y en régimen de dedicación exclusiva. La opción que dice que sí porque «el derecho al sufragio pasivo prima» da una razón que la ley no usa y olvida la excepción. La que exige siempre pasar a excedencia y la que habla de municipios de «más de dos millones de habitantes» añaden condiciones que no están en este artículo. En general, solo se cobra una de las dos retribuciones.",
+  "referencias": [
+   {
+    "norma": "L53",
+    "articulo": "Art. 5.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#aquinto",
+    "extracto": "Miembros de las Corporaciones locales, salvo que desempeñen en las mismas cargos retribuidos en régimen de dedicación exclusiva."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-071",
+  "tema": "V-06",
+  "enunciado": "Según el Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio, la duración de una comisión con derecho a indemnización:",
+  "opciones": [
+   "Salvo casos excepcionales, será de un máximo de un mes en territorio nacional y de tres en el extranjero.",
+   "Será de un máximo de un mes en territorio nacional y de tres en el extranjero, improrrogables.",
+   "Salvo casos excepcionales, no durará más de quince días en territorio nacional y de un mes en el extranjero.",
+   "Será de un máximo de dos meses en territorio nacional o en el extranjero, improrrogables."
+  ],
+  "respuesta": "a",
+  "explicacion": "Una comisión de servicio con derecho a indemnización es un encargo de trabajo que da lugar a que se compensen gastos. Su duración normal tiene un tope: un mes dentro de España y tres meses en el extranjero, salvo casos excepcionales. La opción con las mismas cifras pero «improrrogables» es la trampa: si el tiempo no basta para terminar el servicio, se puede conceder una prórroga por lo estrictamente indispensable. Las que hablan de quince días o de dos meses no coinciden con los plazos del artículo.",
+  "referencias": [
+   {
+    "norma": "RD462",
+    "articulo": "Art. 5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a5",
+    "extracto": "Toda comisión con derecho a indemnización, salvo casos excepcionales, no durará más de un mes en territorio nacional y de tres en el extranjero."
+   },
+   {
+    "norma": "RD462",
+    "articulo": "Art. 5.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a5",
+    "extracto": "la concesión de prórroga por el tiempo estrictamente indispensable"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-072",
+  "tema": "V-06",
+  "enunciado": "De acuerdo con la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública, ¿cuál de las siguientes afirmaciones sobre los trienios es correcta?",
+  "opciones": [
+   "Serán iguales, en todas las Administraciones públicas, para cada uno de los grupos de clasificación según el nivel del complemento de destino que se perciba.",
+   "Corresponde al índice de proporcionalidad asignado anualmente a cada uno de los grupos en que se organizan los Cuerpos y Escalas, Clases o Categorías.",
+   "Serán iguales en todas las Administraciones públicas, para cada uno de los grupos en que se clasifican los cuerpos, escalas, categorías o clases de funcionarios.",
+   "Corresponde al índice de proporcionalidad asignado cada tres años a cada uno de los grupos en que se organizan los Cuerpos y Escalas, Clases o Categorías."
+  ],
+  "respuesta": "c",
+  "explicacion": "Un trienio es una cantidad que se cobra por cada tres años de servicio. Su importe depende del grupo en que se clasifica el cuerpo del funcionario y es igual en todas las Administraciones públicas. La opción que añade «según el nivel del complemento de destino» toma la regla prevista para las pagas extraordinarias, no para los trienios. Las dos que hablan del «índice de proporcionalidad» se inspiran en la definición del sueldo, que es otro concepto, y además le añaden una periodicidad («anualmente», «cada tres años») que la ley no menciona.",
+  "referencias": [
+   {
+    "norma": "L30",
+    "articulo": "Art. 24.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveinticuatro",
+    "extracto": "Las cuantías de las retribuciones básicas de los párrafos a) y b) del apartado 2 del artículo 23 de esta Ley, serán iguales en todas las Administraciones públicas, para cada uno de los grupos en que se clasifican los cuerpos, escalas, categorías o clases de funcionarios."
+   },
+   {
+    "norma": "L30",
+    "articulo": "Art. 23.2.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres",
+    "extracto": "Los trienios, consistentes en una cantidad igual para cada grupo, por cada tres años de servicio"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente",
+  "aviso": "El BOE advierte de que este artículo de la Ley 30/1984 fue derogado formalmente por el Estatuto Básico del Empleado Público, pero sigue aplicándose, en lo que no se oponga a él, hasta que se dicten las leyes de Función Pública y sus normas de desarrollo. La respuesta de la plantilla coincide con ese texto."
+ },
+ {
+  "id": "of-2026-05-073",
+  "tema": "V-06",
+  "enunciado": "Conforme al Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio, ¿cuál de los siguientes supuestos NO da lugar a indemnización o compensación?",
+  "opciones": [
+   "Desplazamientos dentro del término municipal por razón de servicio.",
+   "Redistribución de efectivos.",
+   "Traslados de residencia.",
+   "Colaboración en centros de formación y perfeccionamiento del personal de las Administraciones públicas."
+  ],
+  "respuesta": "b",
+  "explicacion": "El real decreto enumera qué situaciones se indemnizan: las comisiones de servicio con derecho a ello, los desplazamientos por trabajo dentro del término municipal, los traslados de residencia y las asistencias, que incluyen colaborar en centros de formación del personal público. La redistribución de efectivos no está en la lista. Consiste en pasar a un funcionario, por necesidades del servicio, a otro puesto de la misma naturaleza y nivel, sin cambio de municipio. Las otras tres opciones son supuestos recogidos expresamente en el artículo 1.",
+  "referencias": [
+   {
+    "norma": "RD462",
+    "articulo": "Art. 1.1.a) a c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a1",
+    "extracto": "Comisiones de servicio con derecho a indemnización. b) Desplazamientos dentro del término municipal por razón de servicio. c) Traslados de residencia."
+   },
+   {
+    "norma": "RD462",
+    "articulo": "Art. 1.1.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a1",
+    "extracto": "por la colaboración en centros de formación y perfeccionamiento del personal de las Administraciones públicas"
+   },
+   {
+    "norma": "RD364",
+    "articulo": "Art. 59.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a59",
+    "extracto": "podrán ser adscritos, por necesidades del servicio, a otros de la misma naturaleza, nivel de complemento de destino y complemento específico […] sin que ello suponga cambio de municipio"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-074",
+  "tema": "V-07",
+  "enunciado": "De acuerdo con el IV Convenio colectivo único para el personal laboral de la Administración General del Estado, registrado y publicado mediante Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, ¿qué titulación mínima se exige para el grupo profesional E2?",
+  "opciones": [
+   "Título clasificado en el Nivel 1 del Marco Español de Cualificaciones para la Educación Superior o equivalentes.",
+   "Título de Bachiller o Técnico o equivalentes.",
+   "Título clasificado en el Nivel 3 del Marco Español de Cualificaciones para la Educación Superior o equivalentes.",
+   "Título clasificado en el Nivel 2 del Marco Español de Cualificaciones para la Educación Superior o equivalentes."
+  ],
+  "respuesta": "b",
+  "explicacion": "El convenio ordena al personal laboral en grupos profesionales según el título que se pide para entrar. Al grupo E2 le corresponde el título de Bachiller o de Técnico, o uno equivalente. Las otras opciones, con los niveles 1, 2 y 3 del Marco Español de Cualificaciones para la Educación Superior, son las de los grupos M1, M2 y M3. Un truco: en los grupos M, el número coincide con el nivel de ese Marco. Por debajo del E2 están el E1, con Graduado en ESO o Título Profesional Básico, y el E0, sin titulación.",
+  "referencias": [
+   {
+    "norma": "CONV",
+    "articulo": "Art. 8.1.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a8",
+    "extracto": "Grupo profesional E2: Título de Bachiller o Técnico o equivalentes."
+   },
+   {
+    "norma": "CONV",
+    "articulo": "Art. 8.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a8",
+    "extracto": "Grupo profesional M1: Título clasificado en el Nivel 1 del Marco Español de Cualificaciones para la Educación Superior o equivalentes."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-075",
+  "tema": "V-08",
+  "enunciado": "De acuerdo con el IV Convenio colectivo único para el personal laboral de la Administración General del Estado, registrado y publicado mediante Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, ¿cuál de las siguientes opciones se considera órgano de representación unitaria de este personal laboral?",
+  "opciones": [
+   "El delegado o delegada sindical.",
+   "El delegado o delegada de personal.",
+   "La sección sindical.",
+   "El comité de Seguridad y Salud."
+  ],
+  "respuesta": "b",
+  "explicacion": "La representación unitaria es la que actúa en nombre de todo el personal laboral de un centro de trabajo. El convenio la atribuye a dos órganos según el tamaño: delegados y delegadas de personal si hay menos de cincuenta trabajadores, y comité de empresa si hay cincuenta o más. La opción del «delegado o delegada sindical» se parece mucho en el nombre, pero no está en esa lista. Tampoco lo están la sección sindical ni el comité de Seguridad y Salud, que se confunde fácilmente con el comité de empresa.",
+  "referencias": [
+   {
+    "norma": "CONV",
+    "articulo": "Art. 85.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a8-7",
+    "extracto": "Los Delegados y Delegadas de personal que ostentarán la representación colectiva del personal laboral en los centros de trabajo que tengan menos de cincuenta trabajadores"
+   },
+   {
+    "norma": "CONV",
+    "articulo": "Art. 85.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a8-7",
+    "extracto": "Los Comités de empresa que ostentarán la representación colectiva del personal laboral"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-076",
+  "tema": "V-08",
+  "enunciado": "¿Cuál de las siguientes materias está excluida de la obligatoriedad de negociación, de acuerdo con el artículo 37 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre?",
+  "opciones": [
+   "La determinación y aplicación de las retribuciones complementarias de los funcionarios.",
+   "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.",
+   "Los criterios generales sobre ofertas de empleo público.",
+   "Los criterios generales para la determinación de prestaciones sociales y pensiones de clases pasivas."
+  ],
+  "respuesta": "b",
+  "explicacion": "La ley separa lo general de lo concreto. Hay que negociar con los sindicatos, por ejemplo, las normas que fijan los criterios generales de acceso y carrera. En cambio, no es obligatorio negociar la regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y promoción profesional. Las otras tres opciones están en la lista de materias que sí se negocian: retribuciones complementarias, criterios generales sobre ofertas de empleo público y criterios generales sobre prestaciones sociales y pensiones de clases pasivas.",
+  "referencias": [
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 37.2.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37",
+    "extracto": "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional."
+   },
+   {
+    "norma": "EBEP",
+    "articulo": "Art. 37.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37",
+    "extracto": "Quedan excluidas de la obligatoriedad de la negociación, las materias siguientes"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-077",
+  "tema": "V-09",
+  "enunciado": "De acuerdo con el artículo 3 del Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado, ¿quiénes quedan obligatoriamente incluidos en el campo de aplicación del régimen especial de la Seguridad Social de los funcionarios civiles del Estado?",
+  "opciones": [
+   "Los funcionarios de la Administración Local.",
+   "Los funcionarios de organismos autónomos.",
+   "Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado.",
+   "Los funcionarios de la Administración de Justicia."
+  ],
+  "respuesta": "c",
+  "explicacion": "Este régimen especial de Seguridad Social, el de MUFACE, incluye obligatoriamente a dos grupos: los funcionarios de carrera de la Administración Civil del Estado y los funcionarios en prácticas que aspiran a entrar en sus cuerpos. Estar en prácticas, por tanto, no deja fuera. Las otras opciones (Administración Local, organismos autónomos y Administración de Justicia) aparecen en el mismo artículo, pero en la lista contraria: la de colectivos excluidos, que se rigen por sus propias normas.",
+  "referencias": [
+   {
+    "norma": "MUF",
+    "articulo": "Art. 3.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a3",
+    "extracto": "Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado, en la forma que reglamentariamente se determine."
+   },
+   {
+    "norma": "MUF",
+    "articulo": "Art. 3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a3",
+    "extracto": "Quedan excluidos de este Régimen especial y se regirán por sus normas específicas: a) Los funcionarios de la Administración Local. b) Los funcionarios de organismos autónomos."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-078",
+  "tema": "V-09",
+  "enunciado": "Según el artículo 66 del Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo, ¿es el embarazo una contingencia protegida por la prestación sanitaria de MUFACE?",
+  "opciones": [
+   "El embarazo no se considera contingencia, por lo tanto no está protegida por la prestación sanitaria.",
+   "El embarazo no se considera enfermedad, por lo tanto no es una contingencia protegida por la prestación sanitaria.",
+   "Es una contingencia protegida, pero no por la prestación sanitaria, sino por la prestación asistencial.",
+   "Sí, así lo establece el Reglamento General del Mutualismo Administrativo."
+  ],
+  "respuesta": "d",
+  "explicacion": "Una contingencia protegida es una situación que da derecho a recibir una prestación. El reglamento de MUFACE enumera las que cubre la asistencia sanitaria: la enfermedad, las lesiones por accidente y, de forma expresa, el embarazo, el parto y el puerperio (el periodo posterior al parto). La opción que dice que «no se considera enfermedad» parece lógica, pero no hace falta que lo sea, porque el texto lo nombra aparte. También falla la que lo lleva a la «prestación asistencial»: el artículo se refiere a la asistencia sanitaria.",
+  "referencias": [
+   {
+    "norma": "RMUF",
+    "articulo": "Art. 66",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-7527#a6-8",
+    "extracto": "Las contingencias cubiertas por la prestación de la asistencia sanitaria son las de enfermedad común o profesional […] así como el embarazo, el parto y el puerperio"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-079",
+  "tema": "V-09",
+  "enunciado": "¿En qué régimen cotiza y genera su derecho a la pensión de jubilación una funcionaria de nuevo ingreso de la OEP 2021?",
+  "opciones": [
+   "En el Régimen de Clases Pasivas.",
+   "En el Régimen General de la Seguridad Social.",
+   "Puede optar entre el Régimen de Clases Pasivas y el Régimen General de la Seguridad Social.",
+   "En el Régimen de Mutualismo Administrativo."
+  ],
+  "respuesta": "b",
+  "explicacion": "Desde el 1 de enero de 2011, los funcionarios de nuevo ingreso que antes habrían entrado en Clases Pasivas (el sistema propio de pensiones de los funcionarios del Estado) se incluyen obligatoriamente en el Régimen General de la Seguridad Social a esos efectos. Quien ingresa con una oferta de empleo de 2021 entra después de esa fecha. No «puede optar», porque la inclusión es obligatoria. Sí hay una excepción: sigue en Clases Pasivas quien ya estaba en ese régimen a 31 de diciembre de 2010 y pasa a otro cuerpo sin interrupción, algo que no encaja con alguien de nuevo ingreso.",
+  "referencias": [
+   {
+    "norma": "LGSS",
+    "articulo": "Disp. adicional 3.ª.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#datercera",
+    "extracto": "Con efectos de 1 de enero de 2011, el personal que se relaciona en el artículo 2.1 del texto refundido de la Ley de Clases Pasivas del Estado […] estará obligatoriamente incluido […] en el Régimen General de la Seguridad Social siempre que el acceso a la condición de que se trate se produzca a partir de aquella fecha"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-080",
+  "tema": "V-10",
+  "enunciado": "De acuerdo con el Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad, una vez superado el proceso selectivo, ¿qué pueden solicitar al órgano convocante las personas que ingresen y hayan sido admitidas en la convocatoria ordinaria por el cupo de reserva para personas con discapacidad?",
+  "opciones": [
+   "Un destino en la provincia de residencia habitual de la persona admitida con plaza de reserva para personas con discapacidad, por motivos de dependencia personal.",
+   "La alteración del orden de prelación para la elección de las plazas dentro del ámbito territorial que se determine en la convocatoria, por motivos de dificultades de desplazamiento.",
+   "Un destino en la Comunidad Autónoma de residencia habitual de la persona admitida con plaza de reserva para personas con discapacidad, por motivos de dependencia personal.",
+   "Un destino en la ciudad de residencia habitual de la persona admitida con plaza de reserva para personas con discapacidad, por motivos de dependencia personal."
+  ],
+  "respuesta": "b",
+  "explicacion": "Quien aprueba por el cupo reservado a personas con discapacidad puede pedir que se altere el orden de prelación, es decir, el turno en que se eligen las plazas. Debe acreditar un motivo: dependencia personal, dificultades de desplazamiento u otro parecido. No es un derecho a un destino concreto. Por eso fallan las opciones que prometen plaza en la ciudad, la provincia o la Comunidad Autónoma de residencia, aunque citen un motivo válido como la «dependencia personal». Además, el órgano convocante solo hará el cambio mínimo necesario en el orden.",
+  "referencias": [
+   {
+    "norma": "RD2271",
+    "articulo": "Art. 9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a9",
+    "extracto": "podrán solicitar al órgano convocante la alteración del orden de prelación para la elección de las plazas dentro del ámbito territorial que se determine en la convocatoria, por motivos de dependencia personal, dificultades de desplazamiento u otras análogas"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-081",
+  "tema": "V-10",
+  "enunciado": "De acuerdo con la Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos y la realización de otros ajustes razonables en los procesos selectivos para el acceso al empleo público de personas con discapacidad, las adaptaciones de medios humanos podrán consistir en:",
+  "opciones": [
+   "Un asistente personal.",
+   "La concesión de un tiempo adicional para la realización de los ejercicios correspondientes a las pruebas selectivas.",
+   "La puesta a disposición de la persona aspirante con discapacidad de los medios materiales que precise para la realización de las pruebas en las que participe.",
+   "La puesta a disposición de la persona aspirante con discapacidad de los productos de apoyo y de las tecnologías asistidas que precise para la realización de las pruebas en las que participe."
+  ],
+  "respuesta": "a",
+  "explicacion": "La clave está en la palabra «humanos»: se trata de personas que ayudan al aspirante durante el proceso selectivo. La orden menciona al asistente personal, al personal de accesibilidad para personas sordas, con discapacidad auditiva o sordociegas, y a otro personal de asistencia o apoyo. Las demás opciones hablan de ayudas que no son personas: el «tiempo adicional» es una adaptación de tiempo, y los medios materiales, los productos de apoyo y las tecnologías son cosas. Para distinguirlas basta preguntarse si lo que se ofrece es alguien o es algo.",
+  "referencias": [
+   {
+    "norma": "PJC804",
+    "articulo": "Art. 5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15426#a5",
+    "extracto": "Las adaptaciones de medios humanos podrán consistir en la puesta a disposición de la persona con discapacidad participante en el proceso selectivo de: a) Asistente personal."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-082",
+  "tema": "VI-01",
+  "enunciado": "¿Qué articulo de la Constitución de 1978 recoge el principio de estabilidad presupuestaria?",
+  "opciones": [
+   "El articulo 134, referido a los Presupuestos Generales del Estado.",
+   "El artículo 135, dentro del capítulo de Economía y Hacienda.",
+   "El artículo 40, dentro del capítulo referido a los principios rectores de la política social y económica.",
+   "El artículo 66, dentro del capítulo referido la Cámaras."
+  ],
+  "respuesta": null,
+  "explicacion": "Esta pregunta fue anulada, así que no tiene respuesta válida. Sobre el contenido: el artículo de la Constitución que recoge la estabilidad presupuestaria es el 135. Ordena que todas las Administraciones Públicas ajusten sus actuaciones a ese principio, que en términos sencillos consiste en no gastar de forma estable más de lo que se ingresa. También limita el déficit estructural del Estado y de las Comunidades Autónomas y exige a las Entidades Locales equilibrio presupuestario. El artículo 134, que aparece en otra opción, se ocupa de los Presupuestos Generales del Estado.",
+  "referencias": [
+   {
+    "norma": "CE",
+    "articulo": "Art. 135.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135",
+    "extracto": "Todas las Administraciones Públicas adecuarán sus actuaciones al principio de estabilidad presupuestaria."
+   },
+   {
+    "norma": "CE",
+    "articulo": "Art. 135.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135",
+    "extracto": "Las Entidades Locales deberán presentar equilibrio presupuestario."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "anulada",
+  "aviso": "Pregunta anulada en la plantilla oficial definitiva: no puntúa y ninguna opción se da por correcta. La plantilla no indica aquí el motivo."
+ },
+ {
+  "id": "of-2026-05-083",
+  "tema": "VI-01",
+  "enunciado": "¿Cómo define el principio de estabilidad presupuestaria la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera?",
+  "opciones": [
+   "La situación de equilibrio estructural.",
+   "La situación de superávit estructural.",
+   "La situación de equilibrio o superávit estructural.",
+   "La capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit."
+  ],
+  "respuesta": "c",
+  "explicacion": "Para las Administraciones Públicas, la ley entiende por estabilidad presupuestaria la situación de equilibrio o superávit estructural: que ingresos y gastos se igualen o que sobre dinero. «Estructural» se refiere, dicho de forma sencilla, a la situación de fondo de las cuentas. Las opciones que solo citan el «equilibrio» o solo el «superávit» dan media definición, porque valen los dos. La que habla de financiar «compromisos de gasto presentes y futuros» no coincide con la definición que este artículo da de la estabilidad.",
+  "referencias": [
+   {
+    "norma": "LOEP",
+    "articulo": "Art. 3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a3",
+    "extracto": "Se entenderá por estabilidad presupuestaria de las Administraciones Públicas la situación de equilibrio o superávit estructural."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-084",
+  "tema": "VI-02",
+  "enunciado": "De acuerdo con la clasificación orgánica regulada en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, señale la respuesta correcta en relación con la aplicación presupuestaria 13.91.112A.240 de los Presupuestos Generales del Estado:",
+  "opciones": [
+   "El 13 hace referencia al Servicio.",
+   "El 112A hace referencia a la Sección.",
+   "El 13 hace referencia a la Sección.",
+   "El 240 hace referencia al Subconcepto."
+  ],
+  "respuesta": "c",
+  "explicacion": "Una aplicación presupuestaria es el código que indica quién gasta, para qué y en qué. Se lee de izquierda a derecha: 13 es la sección, 91 el servicio, 112A el programa y 240 el concepto económico. La clasificación orgánica, la que dice quién gasta, agrupa los créditos por secciones y servicios, y la sección va primero. Por eso falla decir que 13 es el «servicio» o que 112A es la «sección». El 240 tampoco es un subconcepto: tiene tres cifras y figura como concepto dentro del artículo 24; los subconceptos son un desglose posterior.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 40.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "extracto": "La clasificación orgánica que agrupará por secciones y servicios los créditos asignados a los distintos centros gestores de gasto"
+   },
+   {
+    "norma": "LGP",
+    "articulo": "Art. 40.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "extracto": "Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán dividirse en subconceptos."
+   },
+   {
+    "norma": "RES2014",
+    "articulo": "Anexo II de la Resolución de 20 de enero de 2014",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-2",
+    "extracto": "240. Gastos de edición y distribución"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-085",
+  "tema": "VI-02",
+  "enunciado": "La clasificación económica de los estados de gastos de los Presupuestos Generales del Estado:",
+  "opciones": [
+   "Agrupa los créditos asignados a los distintos centros gestores de gastos por secciones y servicios.",
+   "Agrupa los créditos asignados a los distintos centros gestores de gasto por órganos administrativos de la estructura orgánica.",
+   "Agrupa los créditos por capítulos separando las operaciones corrientes, las de capital, las financieras y el Fondo de Contingencia de ejecución presupuestaria.",
+   "Agrupa los créditos por objetivos de las políticas de gasto contenidas en la programación plurianual."
+  ],
+  "respuesta": "c",
+  "explicacion": "Los gastos del presupuesto se ordenan de tres maneras, según la pregunta que respondan. La económica dice en qué se gasta: agrupa por capítulos y separa operaciones corrientes, de capital, financieras y el Fondo de Contingencia, reservado para necesidades imprevistas. La orgánica dice quién gasta: por eso las opciones que hablan de «centros gestores», «secciones y servicios» u órganos administrativos no describen la económica. La clasificación por programas dice para qué se gasta, y a ella apunta la opción de los «objetivos» y la «programación plurianual».",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 40.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "extracto": "La clasificación económica, que agrupará los créditos por capítulos separando las operaciones corrientes, las de capital, las financieras y el Fondo de Contingencia de ejecución presupuestaria."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-086",
+  "tema": "VI-03",
+  "enunciado": "¿Cuál de las siguientes NO es una modificación presupuestaria conforme a la Ley 47/2003, de 26 de noviembre, General Presupuestaria?",
+  "opciones": [
+   "La ampliación de crédito.",
+   "El suplemento de crédito.",
+   "El gasto plurianual de crédito.",
+   "La incorporación de crédito."
+  ],
+  "respuesta": "c",
+  "explicacion": "Un crédito presupuestario es la cantidad autorizada para un gasto. Durante el año solo puede modificarse por las vías que enumera la ley: transferencias, generaciones, ampliaciones, créditos extraordinarios, suplementos de crédito e incorporaciones. El «gasto plurianual de crédito» no figura en esa lista; «plurianual» se refiere a un gasto que se reparte entre varios años, no a un cambio en el crédito inicial. Las otras tres opciones (ampliación, suplemento e incorporación) aparecen expresamente en el artículo 51.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 51",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a51",
+    "extracto": "a) Transferencias. b) Generaciones. c) Ampliaciones. d) Créditos extraordinarios y suplementos de crédito. e) Incorporaciones."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-087",
+  "tema": "VI-03",
+  "enunciado": "La competencia para autorizar créditos extraordinarios y suplementarios de los organismos autónomos corresponde:",
+  "opciones": [
+   "A los Presidentes o Directores de los organismos hasta un importe del 10 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de 1 millón de euros, excluidos los que afecten a gastos de personal o a los contemplados en el apartado 2 del artículo 44 de esta Ley, dando cuenta de los acuerdos al Ministro de que dependan y al Ministro de Hacienda.",
+   "A los Presidentes o Directores de los organismos hasta un importe del 50 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de 500.000 euros, excluidos los que afecten a gastos de personal o a los contemplados en el apartado 2 del artículo 44 de esta Ley, dando cuenta de los acuerdos al Ministro de que dependan y al Ministro de Hacienda.",
+   "A los Presidentes o Directores de los organismos hasta un importe del 10 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de 500.000 euros, excluidos los que afecten a gastos de personal o a los contemplados en el apartado 2 del artículo 44 de esta Ley, dando cuenta de los acuerdos al Ministro de que dependan y al Ministro de Hacienda.",
+   "A los Presidentes o Directores de los organismos hasta un importe del 25 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de un millón de euros, excluidos los que afecten a gastos de personal o a los contemplados en el apartado 2 del artículo 44 de esta Ley, dando cuenta de los acuerdos al Ministro de que dependan y al Ministro de Hacienda."
+  ],
+  "respuesta": "c",
+  "explicacion": "Un crédito extraordinario o un suplemento sirve para disponer de dinero que el presupuesto no preveía o que se queda corto. En los organismos autónomos lo autoriza su Presidente o Director si se cumplen dos topes a la vez: hasta el 10 % del capítulo y no más de 500.000 euros. Las opciones con el 25 % o el 50 % cambian el porcentaje. La del 10 % con «1 millón de euros» confunde porque esa cifra sí existe, pero es el tope del siguiente escalón, el Ministro de Hacienda, que llega hasta el 20 %. Por encima decide el Consejo de Ministros.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 56.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a56",
+    "extracto": "A los Presidentes o Directores de los organismos hasta un importe del 10 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de 500.000 euros"
+   },
+   {
+    "norma": "LGP",
+    "articulo": "Art. 56.3.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a56",
+    "extracto": "no se alcance el 20 % del correspondiente capítulo de su presupuesto inicial de gastos ni se supere la cuantía de 1.000.000 de euros"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-088",
+  "tema": "VI-04",
+  "enunciado": "De acuerdo con el artículo 150 bis de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, ¿qué podrá avocar el Interventor General para sí en la función interventora?",
+  "opciones": [
+   "Cualquier acto o expediente que considere oportuno.",
+   "Solo las competencias delegadas en favor de los interventores delegados.",
+   "La avocación se halla prohibida en la función interventora.",
+   "Solo aquellos derivados de la modalidad de intervención material."
+  ],
+  "respuesta": "a",
+  "explicacion": "Avocar es lo contrario de delegar: el superior se queda con un asunto que, en principio, iba a tratar un órgano inferior. En la función interventora, el control que hace la Intervención sobre los actos de gasto, el Interventor General puede avocar cualquier acto o expediente que considere oportuno. La opción que lo limita a las «competencias delegadas» y la que lo reduce a la «intervención material» añaden restricciones que la ley no pone. Y la que dice que está «prohibida» contradice directamente el artículo.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 150 bis",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a150bis",
+    "extracto": "Asimismo, el Interventor General podrá avocar para sí cualquier acto o expediente que considere oportuno."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-089",
+  "tema": "VI-04",
+  "enunciado": "Conforme al artículo treinta y ocho de la Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas, las responsabilidades derivadas de la responsabilidad contable:",
+  "opciones": [
+   "Se transmiten a los causahabientes de los responsables por la aceptación expresa o tácita de la herencia, pero solo en la cuantía a que ascienda el importe líquido de la misma.",
+   "Siempre serán solidarias y comprenderán todos los perjuicios causados.",
+   "Cuando se demuestra que es directa, la cuantía de su responsabilidad se limitará a los perjuicios que sean consecuencia de sus actos y podrá moderarse en forma prudencial y equitativa.",
+   "Serán subsidiarias cuando se haya producido alcance."
+  ],
+  "respuesta": "a",
+  "explicacion": "La responsabilidad contable obliga a indemnizar a quien causa un perjuicio a los fondos públicos actuando contra la ley. Si esa persona muere, la deuda pasa a sus causahabientes (aquí, quienes heredan) cuando aceptan la herencia, pero solo hasta el valor neto de lo heredado. Las otras opciones mezclan reglas. «Siempre solidarias» solo vale para la responsabilidad directa, en la que cada responsable responde de todo. Limitar la cuantía y moderarla corresponde a los responsables subsidiarios, no a los directos. Y este artículo no liga la subsidiaria con el «alcance».",
+  "referencias": [
+   {
+    "norma": "LTCU",
+    "articulo": "Art. 38.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#atreintayocho",
+    "extracto": "Las responsabilidades, tanto directas como subsidiarias, se transmiten a los causahabientes de los responsables por la aceptación expresa o tácita de la herencia, pero sólo en la cuantía a que ascienda el importe líquido de la misma."
+   },
+   {
+    "norma": "LTCU",
+    "articulo": "Art. 38.3 y 4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#atreintayocho",
+    "extracto": "La responsabilidad directa será siempre solidaria y comprenderá todos los perjuicios causados. Cuatro. Respecto a los responsables subsidiarios, la cuantía de su responsabilidad se limitará a los perjuicios que sean consecuencia de sus actos"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-090",
+  "tema": "VI-05",
+  "enunciado": "De acuerdo con la Ley 47/2003, de 26 de noviembre, General Presupuestaria, el reconocimiento de la obligación es:",
+  "opciones": [
+   "El acto mediante el que se declara la existencia de un crédito exigible contra la Hacienda Pública estatal.",
+   "El acto mediante el cual se acuerda la realización de gastos previamente aprobados, por un importe determinado o determinable.",
+   "El acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada.",
+   "El ingreso del pago."
+  ],
+  "respuesta": "a",
+  "explicacion": "El gasto público avanza por fases: aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material. Reconocer la obligación es admitir que ya se debe el dinero: se declara que existe un crédito exigible, una deuda que el acreedor puede reclamar. La opción que «acuerda la realización de gastos previamente aprobados» define el compromiso. La que «autoriza» un gasto por una cuantía «cierta o aproximada» define la aprobación. El ingreso del pago corresponde al final, cuando ya se paga.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 73.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73",
+    "extracto": "El reconocimiento de la obligación es el acto mediante el que se declara la existencia de un crédito exigible contra la Hacienda Pública estatal"
+   },
+   {
+    "norma": "LGP",
+    "articulo": "Art. 73.2 y 3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73",
+    "extracto": "La aprobación es el acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada […] El compromiso es el acto mediante el cual se acuerda"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-091",
+  "tema": "VI-05",
+  "enunciado": "Según lo dispuesto en la regla 23 de la Orden de 1 de febrero de 1996, por la que se aprueba la Instrucción Operatoria Contable a seguir en la ejecución del gasto del Estado, una vez acordado el reconocimiento de la obligación, el Servicio gestor competente de la Administración General del Estado, expedirá:",
+  "opciones": [
+   "Un documento OK.",
+   "Un documento OP.",
+   "Un documento AD.",
+   "Un documento ADOK."
+  ],
+  "respuesta": "a",
+  "explicacion": "Cada letra de un documento contable indica una fase del gasto: A, autorización; D, compromiso; O, reconocimiento de la obligación; K, propuesta de pago. Al reconocer la obligación se propone también el pago, y por eso el documento normal es el OK. El AD solo cubre autorización y compromiso, fases anteriores. El ADOK junta autorización, compromiso y reconocimiento en un único documento, mientras que aquí se pregunta solo por el reconocimiento. La opción «OP» no es la que nombra la regla 23.",
+  "referencias": [
+   {
+    "norma": "ORD96",
+    "articulo": "Regla 23.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla23",
+    "extracto": "Una vez acordado el reconocimiento de la obligación, el Servicio gestor competente expedirá un documento OK"
+   },
+   {
+    "norma": "DOC96",
+    "articulo": "Apartado sexto.1 de la Orden de documentos contables",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749#sexto",
+    "extracto": "Documento ADOK: Se utilizará en operaciones que combinen la autorización, compromiso y reconocimiento de obligaciones."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-092",
+  "tema": "VI-03",
+  "enunciado": "De acuerdo con lo dispuesto en la Orden de 1 de febrero de 1996 por la que se aprueban los documentos contables a utilizar por la Administración General del Estado, ¿qué documento contable se expedirá para la tramitación de un crédito extraordinario?",
+  "opciones": [
+   "MC070.",
+   "MC060.",
+   "MC030.",
+   "MC040."
+  ],
+  "respuesta": "c",
+  "explicacion": "MC es el documento de modificaciones de crédito, es decir, de los cambios en las cantidades autorizadas del presupuesto. El número que lo acompaña indica qué cambio se registra. El 030 es el de los créditos extraordinarios. Las demás opciones también son claves reales, pero de otras operaciones: 040 es el suplemento de crédito, 060 las transferencias positivas y 070 la incorporación de remanentes. La más fácil de confundir es MC040, porque los créditos extraordinarios y los suplementos suelen nombrarse juntos; en la lista van seguidos: 030 y 040.",
+  "referencias": [
+   {
+    "norma": "DOC96",
+    "articulo": "Anexo I, nota 2.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749#ani",
+    "extracto": "030 Créditos extraordinarios. 040 Suplemento de créditos."
+   },
+   {
+    "norma": "DOC96",
+    "articulo": "Anexo I, nota 2.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749#ani",
+    "extracto": "060 Transferencias de créditos positivas. […] 070 Incorporación de remanentes de crédito."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-093",
+  "tema": "VI-05",
+  "enunciado": "¿Para qué se utiliza el documento contable D de ejercicio corriente en la Administración General del Estado?",
+  "opciones": [
+   "Se utiliza en las operaciones de compromiso de gasto imputables al presupuesto corriente.",
+   "Se utiliza en las operaciones de compromiso de gasto imputables a presupuestos futuros.",
+   "Se utiliza en las operaciones de autorización del gasto imputables al presupuesto corriente.",
+   "Se utiliza en las operaciones que combinen autorización y compromiso de gasto imputables a presupuestos futuros."
+  ],
+  "respuesta": "a",
+  "explicacion": "La letra D identifica el compromiso de gasto, el momento en que la Administración queda vinculada a realizarlo. «Ejercicio corriente» significa el presupuesto del año en curso. Juntando las dos ideas: compromiso con cargo al presupuesto corriente. Si se trata de «presupuestos futuros», se usa el documento D de ejercicios posteriores. Si la operación es de «autorización», el documento es el A. Y si combina autorización y compromiso, es el AD. Conviene fijarse por separado en la fase del gasto y en el año.",
+  "referencias": [
+   {
+    "norma": "DOC96",
+    "articulo": "Apartado sexto.1.f)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749#sexto",
+    "extracto": "Documento D de ejercicio corriente: Se utilizará en las operaciones de compromiso de gasto imputables al Presupuesto corriente."
+   },
+   {
+    "norma": "DOC96",
+    "articulo": "Apartado sexto.1.i)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749#sexto",
+    "extracto": "Documento D de ejercicios posteriores: Se utilizará en operaciones de compromiso de gasto imputables a Presupuestos futuros."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-094",
+  "tema": "VI-06",
+  "enunciado": "Señale el artículo presupuestario a que debe imputarse el gasto por indemnizaciones por razón del servicio, de acuerdo con lo dispuesto en la Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que definen la clasificación económica:",
+  "opciones": [
+   "Artículo 21.",
+   "Artículo 12.",
+   "Artículo 23.",
+   "Artículo 14."
+  ],
+  "respuesta": "c",
+  "explicacion": "En la clasificación económica, cada clase de gasto tiene un código, y los de dos cifras son los artículos. El 23 es el de las indemnizaciones por razón del servicio: ahí van las dietas, la locomoción y los traslados. Los artículos 12 («Funcionarios») y 14 («Otro personal») pertenecen al capítulo 1, el de gastos de personal; confunden porque estas indemnizaciones las cobra el personal, pero no se imputan ahí. El artículo 21 es para reparaciones, mantenimiento y conservación.",
+  "referencias": [
+   {
+    "norma": "RES2014",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-2",
+    "extracto": "23. Indemnizaciones por razón del servicio 230. Dietas 231. Locomoción 232. Traslado"
+   },
+   {
+    "norma": "RES2014",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-2",
+    "extracto": "21. Reparaciones, mantenimiento y conservación"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-095",
+  "tema": "VI-06",
+  "enunciado": "De acuerdo con el artículo 79 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, ¿quién es responsable de la custodia y uso de los fondos y de la rendición de la cuenta de los pagos a justificar?",
+  "opciones": [
+   "El cuentadante.",
+   "El Ministro, o en quien este delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social.",
+   "El Subsecretario.",
+   "El perceptor de la orden de pago a justificar."
+  ],
+  "respuesta": "d",
+  "explicacion": "Un pago «a justificar» es dinero que se entrega antes de tener los documentos que prueban el gasto. Quien lo recibe, el perceptor de la orden de pago, responde de custodiarlo, de usarlo bien y de rendir cuentas después. La opción de «el cuentadante» despista porque significa quien rinde cuentas, pero la ley señala expresamente al perceptor. Los ministros y presidentes de organismos aparecen en el mismo artículo con otro papel: por ejemplo, ampliar excepcionalmente los plazos. El Subsecretario no se menciona.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 79.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79",
+    "extracto": "Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-096",
+  "tema": "VI-02",
+  "enunciado": "¿Qué nivel de especificación tienen las inversiones reales en el presupuesto del Estado, de acuerdo con lo establecido en el artículo 43 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria?",
+  "opciones": [
+   "Capítulo.",
+   "Artículo.",
+   "Concepto.",
+   "Subconcepto."
+  ],
+  "respuesta": "a",
+  "explicacion": "El nivel de especificación indica con cuánto detalle se fija cada crédito en el presupuesto. De más general a más detallado: capítulo, artículo, concepto y subconcepto. Las inversiones reales se especifican a nivel de capítulo, el más amplio. «Artículo» es el nivel de los gastos de personal y de los gastos corrientes en bienes y servicios. «Concepto» es la regla general para los demás créditos, y por eso resulta la opción más tentadora. El apartado 2 del mismo artículo recoge algunos créditos que siguen reglas propias.",
+  "referencias": [
+   {
+    "norma": "LGP",
+    "articulo": "Art. 43.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43",
+    "extracto": "los créditos se especificarán a nivel de concepto, salvo los créditos destinados a gastos de personal y los gastos corrientes en bienes y servicios, que se especificarán a nivel de artículo y las inversiones reales a nivel de capítulo"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-097",
+  "tema": "VI-07",
+  "enunciado": "De acuerdo con la Ley 58/2003, de 17 de diciembre, General Tributaria, los tributos cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos, son:",
+  "opciones": [
+   "Tasas.",
+   "Precios públicos.",
+   "Impuestos indirectos.",
+   "Contribuciones especiales."
+  ],
+  "respuesta": "d",
+  "explicacion": "El hecho imponible es la situación que hace nacer la obligación de pagar un tributo. En las contribuciones especiales, consiste en que una persona obtiene un beneficio, o sus bienes suben de valor, gracias a obras públicas o a servicios públicos nuevos o ampliados. Las tasas se pagan por otra cosa: usar de forma privativa o especial el dominio público o recibir ciertos servicios o actividades de la Administración. Los impuestos se exigen sin contraprestación. Los «precios públicos» no figuran entre las tres clases de tributos: tasas, contribuciones especiales e impuestos.",
+  "referencias": [
+   {
+    "norma": "LGT",
+    "articulo": "Art. 2.2.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a2",
+    "extracto": "Contribuciones especiales son los tributos cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-098",
+  "tema": "VI-07",
+  "enunciado": "El establecimiento de tasas, de acuerdo con la Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos, se hará:",
+  "opciones": [
+   "Por Ley.",
+   "Por Real Decreto.",
+   "Por Ley Orgánica.",
+   "Por Orden del Departamento ministerial del que dependa el órgano que ha de percibirlos y a propuesta de este, o directamente por los organismos públicos, previa autorización del Departamento ministerial del que dependan."
+  ],
+  "respuesta": "a",
+  "explicacion": "Una tasa es un tributo, y crearla exige una ley, la norma que aprueba el Parlamento. También deben regularse con arreglo a ley sus elementos esenciales. La opción «por Real Decreto» confunde porque un reglamento sí puede concretar las cuantías, pero solo si una ley lo autoriza; eso no es establecer la tasa. «Ley Orgánica» exige más de lo que pide el artículo, que habla solo de ley. La opción de la «Orden del Departamento ministerial» tampoco sirve, porque una orden no es una ley.",
+  "referencias": [
+   {
+    "norma": "LTPP",
+    "articulo": "Art. 10.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a10",
+    "extracto": "El establecimiento de las tasas, así como la regulación de los elementos esenciales de cada una de ellas, deberá realizarse con arreglo a Ley."
+   },
+   {
+    "norma": "LTPP",
+    "articulo": "Art. 10.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a10",
+    "extracto": "Cuando se autorice por Ley, […] se podrán concretar mediante norma reglamentaria las cuantías exigibles para cada tasa."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-099",
+  "tema": "VI-08",
+  "enunciado": "De acuerdo con lo dispuesto en el artículo 23 de la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública, ¿cuál es el complemento destinado a retribuir las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad?",
+  "opciones": [
+   "Complemento de destino.",
+   "Complemento de productividad.",
+   "Complemento específico.",
+   "Gratificación por servicios extraordinarios."
+  ],
+  "respuesta": "c",
+  "explicacion": "El complemento específico paga las condiciones particulares del puesto: especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad. Los otros conceptos retribuyen cosas distintas. El complemento de destino corresponde al nivel del puesto. El de productividad premia cómo trabaja la persona: su rendimiento, su actividad extraordinaria y su interés. Las gratificaciones pagan servicios extraordinarios fuera de la jornada normal. Para separarlos ayuda esta pregunta: ¿se paga el nivel del puesto, lo especial del puesto, el rendimiento de la persona o las horas de más?",
+  "referencias": [
+   {
+    "norma": "L30",
+    "articulo": "Art. 23.3.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres",
+    "extracto": "El complemento específico destinado a retribuir las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente",
+  "aviso": "El BOE advierte de que este artículo de la Ley 30/1984 fue derogado formalmente por el Estatuto Básico del Empleado Público, pero sigue aplicándose, en lo que no se oponga a él, hasta que se dicten las leyes de Función Pública y sus normas de desarrollo. La respuesta de la plantilla coincide con ese texto."
+ },
+ {
+  "id": "of-2026-05-100",
+  "tema": "VI-08",
+  "enunciado": "Las nóminas ordinarias del personal al servicio de la Administración General del Estado se cerrarán:",
+  "opciones": [
+   "El día 28 del mes de devengo.",
+   "El día 1 de cada mes.",
+   "El día 5 de cada mes.",
+   "El día 30 de cada mes, excepto en febrero, que será el 28."
+  ],
+  "respuesta": "c",
+  "explicacion": "La nómina ordinaria es la que se confecciona cada mes para pagar las retribuciones del personal. Las instrucciones oficiales para confeccionarla fijan una fecha de cierre, el día en que se da por terminada su preparación: el 5 del propio mes. Las opciones del 28 y del 30 resultan tentadoras porque suenan a final de mes, cuando se suele cobrar, pero la pregunta es por el cierre, no por el cobro. El día 1 tampoco coincide con lo que dicen las instrucciones.",
+  "referencias": [
+   {
+    "norma": "NOM",
+    "articulo": "Instrucción 6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A6",
+    "extracto": "Las nóminas ordinarias de cada mes se cerrarán el día 5 de dicho mes."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-R1",
+  "tema": "III-06",
+  "enunciado": "Según el artículo 4 del Real Decreto 345/2001, de 4 de abril, por el que se regula el Observatorio Permanente de la Inmigración, ¿cuántos vocales conforman dicho Observatorio?",
+  "opciones": [
+   "Quince.",
+   "Dieciséis.",
+   "Dieciocho.",
+   "Diecisiete."
+  ],
+  "respuesta": "b",
+  "explicacion": "El Observatorio Permanente de la Inmigración reúne y analiza datos sobre extranjería, inmigración y asilo. Según el real decreto, lo preside el Delegado del Gobierno para la Extranjería y la Inmigración y forman parte de él dieciséis vocales. La cifra se comprueba sumando los grupos del artículo: cuatro de ministerios, uno del Instituto Nacional de Estadística, uno del Centro de Investigaciones Sociológicas, dos propuestos por Policía y Guardia Civil, cuatro autonómicos, dos locales y dos universitarios. «Diecisiete» puede salir al contar también al presidente, pero la pregunta es solo por los vocales.",
+  "referencias": [
+   {
+    "norma": "RD345",
+    "articulo": "Art. 4.1",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-6822",
+    "extracto": "estará presidido por el Delegado del Gobierno para la Extranjería y la Inmigración y formarán parte del mismo dieciséis vocales"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-R2",
+  "tema": "II-06",
+  "enunciado": "Señale la respuesta correcta en relación con el artículo 25.1 del Reglamento (UE) 2021/1139 del Parlamento Europeo y del Consejo de 7 de julio de 2021 por el que se establece el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA), y por el que se modifica el Reglamento (UE) 2017/1004:",
+  "opciones": [
+   "El FEMPA podrá apoyar acciones que contribuyan a la protección y la recuperación de la biodiversidad y los ecosistemas acuáticos, incluso en las aguas interiores.",
+   "El FEMPA podrá apoyar acciones que contribuyan a la protección y la recuperación de la biodiversidad y los ecosistemas acuáticos, salvo en las aguas interiores.",
+   "El FEMPA podrá apoyar acciones que contribuyan a la protección y la recuperación de la biodiversidad y los ecosistemas acuáticos, incluso en las aguas fluviales.",
+   "El FEMPA podrá apoyar acciones que contribuyan a la protección y la recuperación de la biodiversidad y los ecosistemas acuáticos, salvo en las aguas fluviales."
+  ],
+  "respuesta": "a",
+  "explicacion": "El FEMPA es el fondo europeo que apoya la política marítima, pesquera y de acuicultura. Puede financiar acciones para proteger y recuperar la biodiversidad (la variedad de seres vivos) y los ecosistemas acuáticos, «incluso en las aguas interiores». La palabra decisiva es «incluso»: las aguas interiores entran en la ayuda. La opción que dice «salvo en las aguas interiores» afirma justo lo contrario. Las dos que hablan de «aguas fluviales» cambian la expresión del reglamento, que en este apartado no la utiliza.",
+  "referencias": [
+   {
+    "norma": "32021R1139",
+    "articulo": "Art. 25.1 del Reglamento (UE) 2021/1139",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+    "extracto": "El FEMPA podrá apoyar acciones que contribuyan a la protección y la recuperación de la biodiversidad y los ecosistemas acuáticos, incluso en las aguas interiores."
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-R3",
+  "tema": "III-09",
+  "enunciado": "El Pacto de Estado contra la Violencia de Género, renovado y actualizado por el Congreso de los Diputados el 26 de febrero de 2025, amplía las medidas que incluía en 2017 de:",
+  "opciones": [
+   "251 a 725.",
+   "15 a 62.",
+   "290 a 461.",
+   "100 a 180."
+  ],
+  "respuesta": "c",
+  "explicacion": "La respuesta que figura en la plantilla oficial es «290 a 461». No se ha podido cotejar con un texto oficial accesible, así que aquí no se da una comprobación propia de esas cifras. Como orientación general, un pacto de Estado es un acuerdo político amplio que reúne medidas para actuar de forma coordinada en un asunto, en este caso la violencia de género. La pregunta pide solo el número de medidas antes y después de la renovación, por lo que las opciones se distinguen únicamente por las cifras.",
+  "referencias": [],
+  "comprobada": null,
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-R4",
+  "tema": "V-08",
+  "enunciado": "¿Qué organización sindical NO forma parte de la vigente Mesa General de Negociación de la Administración General del Estado prevista en el artículo 34.1 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado mediante Real Decreto Legislativo 5/2015, de 30 de octubre?",
+  "opciones": [
+   "Confederación Intersindical Galega (CIG).",
+   "Central Sindical Independiente y de Funcionarios (CSIF).",
+   "Eusko Langileen Alkartasuna - Solidaridad de los Trabajadores Vascos (ELA).",
+   "Unión Sindical Obrera (USO)."
+  ],
+  "respuesta": "d",
+  "explicacion": "La respuesta que figura en la plantilla oficial es la Unión Sindical Obrera (USO). No se ha podido cotejar con un documento oficial accesible que enumere las organizaciones presentes en esa mesa, así que se ofrece solo como la respuesta de la plantilla. Como orientación, una mesa general de negociación es el órgano donde la Administración y los sindicatos negocian condiciones de trabajo comunes. La pregunta se refiere a su composición en el momento del examen, un dato que puede cambiar con el tiempo.",
+  "referencias": [],
+  "comprobada": null,
+  "origen": "oficial",
+  "estado": "vigente"
+ },
+ {
+  "id": "of-2026-05-R5",
+  "tema": "V-09",
+  "enunciado": "De acuerdo con el texto refundido de la Ley sobre Seguridad Social de los funcionarios civiles del Estado, aprobado mediante el Real Decreto Legislativo 4/2000, de 23 de junio, ¿qué contiene el fondo especial?",
+  "opciones": [
+   "La asistencia sanitaria, la prestación de los servicios médicos, quirúrgicos y farmacéuticos conducentes a conservar o restablecer la salud de los beneficiarios de ese Régimen especial.",
+   "La totalidad de los bienes, derechos y acciones de las Mutualidades, Asociaciones y Montepíos aportados con su integración a la Mutualidad General de Funcionarios Civiles del Estado.",
+   "La totalidad de las cotizaciones de los mutualistas a la Mutualidad General de Funcionarios Civiles del Estado, con excepción de los mutualistas jubilados y de quienes se encuentren en la situación de excedencia voluntaria para atender al cuidado de hijos o familiares.",
+   "Los servicios y auxilios económicos que, en atención a estados y situaciones de necesidad, se consideren precisos."
+  ],
+  "respuesta": "b",
+  "explicacion": "Varias mutualidades, asociaciones y montepíos (antiguas entidades de previsión) se integraron en MUFACE, la mutualidad de los funcionarios civiles del Estado. Todos los bienes, derechos y acciones que aportaron al integrarse forman el Fondo especial, al que se suman las cuotas de los mutualistas afectados y recursos públicos. La opción de «la totalidad de las cotizaciones» confunde porque el fondo sí recibe cuotas, pero solo las de esos mutualistas. Las que hablan de asistencia sanitaria o de auxilios económicos describen prestaciones, no el contenido de este fondo.",
+  "referencias": [
+   {
+    "norma": "MUF",
+    "articulo": "Disp. adicional 6.ª.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#dasexta",
+    "extracto": "La totalidad de los bienes, derechos y acciones de las Mutualidades, Asociaciones y Montepíos aportados con su integración a la Mutualidad General de Funcionarios Civiles del Estado constituye un Fondo especial al que se incorporan asimismo las cuotas de los mutualistas afectados"
+   }
+  ],
+  "comprobada": "2026-12-27",
+  "origen": "oficial",
+  "estado": "vigente"
+ }
+]

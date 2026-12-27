@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --color-fondo: var(--fondo);
+  --color-panel: var(--panel);
+  --color-linea: var(--linea);
+  --color-tinta: var(--tinta);
+  --color-suave: var(--suave);
+  --color-petroleo: var(--petroleo);
+  --color-sobre: var(--sobre);
+  --color-tenue: var(--tenue);
+  --color-bien: var(--bien);
+  --color-bien-fondo: var(--bien-fondo);
+  --color-mal: var(--mal);
+  --color-mal-fondo: var(--mal-fondo);
+  --color-aviso: var(--aviso);
+  --color-aviso-fondo: var(--aviso-fondo);
+}
+
+:root {
+  color-scheme: light;
+  --fondo: #f4f6f7; --panel: #ffffff; --linea: #d3dbde; --tinta: #17242a; --suave: #50626a;
+  --petroleo: #1d4e5f; --sobre: #ffffff; --tenue: #e3ecef;
+  --bien: #1c6543; --bien-fondo: #e2f1e9; --mal: #9c2f2a; --mal-fondo: #f9e7e5; --aviso: #7a5200; --aviso-fondo: #fdf1d3;
+}
+:root.dark {
+  color-scheme: dark;
+  --fondo: #10191d; --panel: #18242a; --linea: #33444c; --tinta: #e6edef; --suave: #a5b6bd;
+  --petroleo: #8cc7da; --sobre: #0d2129; --tenue: #21333b;
+  --bien: #87d3a9; --bien-fondo: #173327; --mal: #f2a49d; --mal-fondo: #3b2120; --aviso: #ffc861; --aviso-fondo: #38301a;
+}
+
+@layer base {
+  html { font-size: 17px; }
+  body { background: var(--fondo); color: var(--tinta); line-height: 1.55; min-width: 960px; }
+  h1, h2, h3 { text-wrap: balance; }
+  button:not(:disabled), summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--petroleo); outline-offset: 2px; }
+}
