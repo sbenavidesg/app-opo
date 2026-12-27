@@ -1,8 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
-import { Link } from 'react-router'
+import { cuenta } from '../datos/cuenta'
 import { db } from '../datos/db'
-import { leerClave, leerModelo, preguntarAGemini } from '../datos/gemini'
+import { leerModelo, preguntarAGemini } from '../datos/gemini'
 import { PETICIONES, type Peticion } from '../dominio/consulta'
 import { Aviso, Boton } from './base'
 
@@ -12,7 +12,8 @@ export function Gemini({ origen, tema, peticiones, redactar }: { origen: string;
   const [duda, setDuda] = useState('')
   const [fallo, setFallo] = useState('')
   const [pensando, setPensando] = useState(false)
-  if (!leerClave()) return <p className="text-suave">Para preguntar dudas a Gemini, <Link to="/ajustes" className="text-petroleo underline underline-offset-4">añade tu clave en Ajustes</Link>.</p>
+  // Sin cuenta no hay servidor que guarde la clave.
+  if (!cuenta) return null
 
   const preguntar = async (visible: string, peticion: string) => {
     setPensando(true)

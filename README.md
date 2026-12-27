@@ -37,14 +37,17 @@ El plan gratuito basta. En [dash.cloudflare.com](https://dash.cloudflare.com), e
 
 1. Crea una aplicación importando este repositorio. Nombre: `app-opo`. Orden de compilación: `npm run build`. Orden de publicación: `npx wrangler deploy`. Desactiva las publicaciones de otras ramas.
 2. En Settings > Variables and Secrets, añade un secreto llamado `USUARIOS` con las cuentas separadas por espacios, cada una como `usuario:clave:rol`. El rol es `alumna` o `admin`. Las claves no pueden llevar espacios.
+3. En el mismo sitio, añade otro secreto llamado `GEMINI_API_KEY` con la clave de [Google AI Studio](https://aistudio.google.com/apikey). Sin él, todo funciona menos las consultas a Gemini.
+
+Los dos secretos van en las variables de ejecución (Runtime), no en las de compilación (Build): desde Build no llegan a la app.
 
 La base de datos se crea sola en la primera publicación. Después, cada cambio en `main` se publica solo. Cambiar una clave en `USUARIOS` cierra los accesos abiertos con la anterior.
 
-Para probarlo en local, crea un archivo `.dev.vars` (no se sube) con `USUARIOS="ana:prueba:alumna jefa:prueba:admin"`.
+Para probarlo en local, crea un archivo `.dev.vars` (no se sube) con `USUARIOS="ana:prueba:alumna jefa:prueba:admin"` y, si quieres probar Gemini, `GEMINI_API_KEY="tu-clave"`.
 
 ## Cómo se guardan los datos
 
 - Todo se escribe primero en el dispositivo (IndexedDB) y después se copia al servidor. Si no hay conexión, se sube al volver.
 - Si dos dispositivos cambian lo mismo sin conexión, queda lo último que se sube. Las notas distintas se conservan las dos.
 - Administración ve la actividad, los test y el calendario. No recibe el texto de las notas ni de las dudas a Gemini.
-- La clave de Gemini se queda en el dispositivo. No va al servidor ni a la copia de seguridad.
+- La clave de Gemini está solo en Cloudflare. El servidor hace las consultas y la clave nunca llega al navegador.

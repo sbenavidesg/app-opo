@@ -2,8 +2,11 @@
 /**
  * API mínima: acceso con clave y copia de los registros de cada cuenta.
  * Las cuentas no están en el código. Van en el secreto USUARIOS, separadas por espacios: usuario:clave:rol (alumna o admin).
+ * La clave de Gemini va en el secreto GEMINI_API_KEY.
  */
-export interface Entorno { DB: D1Database; ASSETS: { fetch(r: Request): Promise<Response> }; USUARIOS?: string }
+import { preguntar } from './gemini'
+
+export interface Entorno { DB: D1Database; ASSETS: { fetch(r: Request): Promise<Response> }; USUARIOS?: string; GEMINI_API_KEY?: string }
 interface Cuenta { usuario: string; clave: string; rol: 'alumna' | 'admin' }
 interface Cambio { tabla: string; clave: string; datos: string | null }
 
@@ -133,6 +136,13 @@ async function api(r: Request, e: Entorno): Promise<Response> {
     return json({}, 200, { 'set-cookie': galleta('', 0) })
   }
   if (ruta === 'POST /api/sincronizar') return cambiar(r, e.DB, yo.usuario)
+
+  if (ruta === 'POST /api/gemini') {
+    const { texto, modelo } = (await r.json()) as { texto?: unknown; modelo?: unknown }
+    if (typeof texto !== 'string' || !texto || texto.length > 200_000 || typeof modelo !== 'string') return error(400, 'datos')
+    const x = await preguntar(e.GEMINI_API_KEY, modelo, texto)
+    return 'fallo' in x ? error(502, x.fallo) : json(x)
+  }
 
   if (pathname.startsWith('/api/admin/')) {
     if (yo.rol !== 'admin') return error(403, 'permiso')

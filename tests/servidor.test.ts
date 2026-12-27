@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { DatabaseSync } from 'node:sqlite'
-import { beforeEach, expect, it } from 'vitest'
+import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import servidor, { type Entorno, leerCuentas } from '../servidor/index'
 import { crearSesion, db, guardarEstado, reiniciarBloque, terminarSesion } from '../src/datos/db'
 import { type Enviar, pendientes, sincronizar } from '../src/datos/sincronizar'
@@ -34,6 +34,8 @@ beforeEach(async () => {
   entorno = { DB: d1() as unknown as D1Database, ASSETS: { fetch: async () => new Response('web') }, USUARIOS: 'ana:una:clave:alumna jefa:otra:admin' }
   await vaciar()
 })
+
+afterEach(() => { vi.unstubAllGlobals() })
 
 it('lee las cuentas y descarta las mal escritas', () => {
   expect(leerCuentas('Ana:a:b:alumna\r\n\nmal x::admin  y:z:otro')).toEqual([{ usuario: 'ana', clave: 'a:b', rol: 'alumna' }])
@@ -172,4 +174,34 @@ it('reiniciar un bloque borra lo suyo y deja lo demás', async () => {
   expect(await db.sesiones.get(mixto)).toBeDefined()
   expect((await db.resultados.toArray()).every((i) => i.tema.startsWith('II-'))).toBe(true)
   expect(await db.resultados.count()).toBe(2)
+})
+
+it('Gemini se consulta desde el servidor, solo con cuenta, y la clave no sale de él', async () => {
+  const consulta = { texto: 'duda', modelo: 'gemini-3.1-flash-lite' }
+  const c = await entrar('ana', 'una:clave')
+  expect(await (await llamar('gemini', consulta, c)).json()).toEqual({ error: 'gemini-sin-clave' })
+  entorno.GEMINI_API_KEY = 'secreta'
+  const google = vi.fn(async (_url: string, _o: RequestInit) => Response.json({ candidates: [{ content: { parts: [{ text: 'pienso', thought: true }, { text: 'Hola' }] } }] }))
+  vi.stubGlobal('fetch', google)
+  expect((await llamar('gemini', consulta)).status).toBe(401)
+  expect(await (await llamar('gemini', { ...consulta, modelo: 'otro/../x' }, c)).json()).toEqual({ error: 'gemini-modelo' })
+  expect(google).not.toHaveBeenCalled()
+  expect(await (await llamar('gemini', consulta, c)).json()).toEqual({ respuesta: 'Hola' })
+  expect(google.mock.calls[0]![1].headers).toMatchObject({ 'x-goog-api-key': 'secreta' })
+})
+
+it('distingue por qué falla Gemini, sin enseñar la clave', async () => {
+  entorno.GEMINI_API_KEY = 'secreta'
+  const c = await entrar('ana', 'una:clave')
+  const casos: [number, object, string][] = [
+    [400, { error: { message: 'secreta', details: [{ reason: 'API_KEY_INVALID' }] } }, 'gemini-clave'],
+    [400, { error: { message: 'User location is not supported for the API use.' } }, 'gemini-region'],
+    [429, { error: {} }, 'gemini-limite'],
+    [500, { error: {} }, 'gemini-conexion'],
+    [200, {}, 'gemini-vacia'],
+  ]
+  for (const [status, cuerpo, codigo] of casos) {
+    vi.stubGlobal('fetch', async () => Response.json(cuerpo, { status }))
+    expect(await (await llamar('gemini', { texto: 'duda', modelo: 'gemini-3.1-flash-lite' }, c)).json()).toEqual({ error: codigo })
+  }
 })
