@@ -3,7 +3,9 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { Boton, claseBoton, ESTADOS, Titulo } from '../componentes/base'
 import { bloquePorId, normas, preguntas, temaPorId, temas } from '../datos/contenido'
-import { crearSesion, db, guardarProgreso } from '../datos/db'
+import { Gemini } from '../componentes/Gemini'
+import { sobreTema } from '../dominio/consulta'
+import { crearSesion, db, guardarEstado } from '../datos/db'
 import { porcentaje, porTema } from '../dominio/avance'
 import { barajar, disponibles } from '../dominio/seleccion'
 import type { Tema } from '../dominio/tipos'
@@ -15,8 +17,14 @@ function Notas({ tema, inicial }: { tema: string; inicial: string }) {
   const guardar = () => {
     if (actual.current === guardado.current) return
     guardado.current = actual.current
-    void guardarProgreso(tema, { notas: actual.current })
+    void db.notas.put({ tema, texto: actual.current })
   }
+  // Si llega un texto más nuevo de otro dispositivo y aquí no hay nada a medio escribir, se enseña ese.
+  useEffect(() => {
+    if (actual.current !== guardado.current || inicial === actual.current) return
+    guardado.current = actual.current = inicial
+    setTexto(inicial)
+  }, [inicial])
   useEffect(() => {
     const t = setTimeout(guardar, 600)
     return () => clearTimeout(t)
@@ -28,7 +36,7 @@ function Notas({ tema, inicial }: { tema: string; inicial: string }) {
   }, [])
   return (
     <textarea
-      aria-label="Tus notas" rows={8} value={texto} placeholder="Escribe aquí lo que quieras recordar. Se guarda solo."
+      aria-label="Tus notas" rows={8} maxLength={50_000} value={texto} placeholder="Escribe aquí lo que quieras recordar. Se guarda solo."
       onChange={(e) => { actual.current = e.target.value; setTexto(e.target.value) }}
       className="w-full rounded-lg border border-linea bg-panel px-4 py-3"
     />
@@ -39,7 +47,8 @@ function Contenido({ tema }: { tema: Tema }) {
   const ir = useNavigate()
   const datos = useLiveQuery(async () => ({
     progreso: await db.progreso.get(tema.id),
-    intentos: await db.intentos.where('tema').equals(tema.id).toArray(),
+    nota: await db.notas.get(tema.id),
+    intentos: await db.resultados.where('tema').equals(tema.id).toArray(),
     reportadas: new Set(await db.reportes.toCollection().primaryKeys()),
   }), [tema.id])
   if (!datos) return null
@@ -49,7 +58,7 @@ function Contenido({ tema }: { tema: Tema }) {
   const i = temas.indexOf(tema)
   const [antes, despues] = [temas[i - 1], temas[i + 1]]
   const practicar = async () => {
-    if (estado === 'sin-empezar') await guardarProgreso(tema.id, { estado: 'en-curso' })
+    if (estado === 'sin-empezar') await guardarEstado(tema.id, 'en-curso')
     ir(`/sesion/${await crearSesion({ tipo: 'test', titulo: `Tema ${tema.bloque}.${tema.numero}`, preguntas: barajar(suyas).map((p) => p.id), limiteMin: null, examen: null })}`)
   }
   return (
@@ -60,12 +69,12 @@ function Contenido({ tema }: { tema: Tema }) {
         <legend className="mb-2 font-semibold">¿Cómo lo llevas?</legend>
         <div className="inline-flex overflow-hidden rounded-lg border border-linea bg-panel">
           {ESTADOS.map((e) => (
-            <button key={e.id} type="button" aria-pressed={estado === e.id} onClick={() => void guardarProgreso(tema.id, { estado: e.id })}
-              className={`border-l border-linea px-5 py-2.5 first:border-l-0 ${estado === e.id ? 'bg-petroleo font-semibold text-sobre' : 'hover:bg-tenue'}`}>{e.nombre}</button>
+            <button key={e.id} type="button" aria-pressed={estado === e.id} onClick={() => void guardarEstado(tema.id, e.id)}
+              className={`border-l border-linea px-4 py-3 first:border-l-0 ${estado === e.id ? 'bg-petroleo font-semibold text-sobre' : 'hover:bg-tenue'}`}>{e.nombre}</button>
           ))}
         </div>
       </fieldset>
-      <div className="grid grid-cols-[1fr_20rem] items-start gap-10">
+      <div className="grid items-start gap-10 xl:grid-cols-[1fr_20rem]">
         <div className="grid gap-10">
           <section>
             <h2 className="text-xl font-semibold">Qué leer</h2>
@@ -81,10 +90,11 @@ function Contenido({ tema }: { tema: Tema }) {
           </section>
           <section>
             <h2 className="mb-3 text-xl font-semibold">Tus notas</h2>
-            <Notas key={tema.id} tema={tema.id} inicial={datos.progreso?.notas ?? ''} />
+            <Notas key={tema.id} tema={tema.id} inicial={datos.nota?.texto ?? ''} />
           </section>
+          <Gemini origen={tema.id} tema={tema.id} peticiones={['esquema', 'facil', 'ejemplo']} redactar={(peticion) => sobreTema({ tema, preguntas, normas, peticion })} />
         </div>
-        <aside className="rounded-xl bg-tenue p-6">
+        <aside className="row-start-1 rounded-xl bg-tenue p-6 xl:col-start-2">
           <h2 className="text-xl font-semibold">Practicar</h2>
           <p className="mt-2">{suyas.length === 1 ? 'Hay 1 pregunta oficial' : `Hay ${suyas.length} preguntas oficiales`} de este tema.</p>
           {marcador && <p className="mt-2">Llevas {marcador.aciertos} de {marcador.contestadas} bien ({porcentaje(marcador)} %).</p>}

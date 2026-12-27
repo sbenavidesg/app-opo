@@ -1,28 +1,30 @@
-import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { claseBoton, deISO, fechaLarga, Titulo } from '../componentes/base'
-import { bloquePorId, temas } from '../datos/contenido'
-import { AJUSTES_INICIALES, db } from '../datos/db'
+import { juntar, ListaTareas, nombreDe, rutaDe } from '../componentes/Tareas'
+import { bloquePorId, temaPorId, temas } from '../datos/contenido'
+import { useDatos, useHoy, usePlan } from '../datos/plan'
 import { diasHasta, porcentaje, siguienteTema, temasFlojos } from '../dominio/avance'
 
 export function Hoy() {
-  const datos = useLiveQuery(async () => ({
-    progreso: await db.progreso.toArray(),
-    intentos: await db.intentos.toArray(),
-    pendientes: await db.sesiones.filter((s) => s.fin === null).toArray(),
-    ajustes: (await db.ajustes.get('unico')) ?? AJUSTES_INICIALES,
-  }))
-  if (!datos) return null
+  const datos = useDatos()
+  const hoy = useHoy()
+  const plan = usePlan(datos, hoy)
+  if (!datos || !plan) return null
   const { progreso, intentos, ajustes } = datos
-  const pendiente = datos.pendientes.sort((a, b) => b.inicio - a.inicio)[0]
-  const { tema, motivo } = siguienteTema(temas, progreso, intentos)
+  const pendiente = datos.sesiones.find((s) => s.fin === null)
+  const tareas = plan.dias[0]?.tareas ?? []
+  const hechas = datos.hechas.filter((h) => h.fecha === hoy)
+  const primera = tareas[0]
+  const siguiente = siguienteTema(temas, progreso, intentos)
+  const tema = primera?.tema ? temaPorId.get(primera.tema)! : siguiente.tema
+  const motivo = primera ? `Lo primero de hoy, ${primera.minutos} min` : hechas.length ? 'Lo de hoy está hecho. Si te apetece seguir' : siguiente.motivo
   const flojos = temasFlojos(temas, intentos).filter((f) => f.tema.id !== tema.id).slice(0, 3)
-  const dias = diasHasta(ajustes.fechaExamen, new Date())
+  const dias = diasHasta(ajustes.fechaExamen, deISO(hoy))
 
   return (
     <>
       <Titulo>Hoy</Titulo>
-      <div className="grid grid-cols-[1fr_17rem] items-start gap-8">
+      <div className="grid items-start gap-8 lg:grid-cols-[1fr_15rem]">
         <section className="rounded-xl border border-linea bg-panel p-8">
           {pendiente ? (
             <>
@@ -35,9 +37,9 @@ export function Hoy() {
           ) : (
             <>
               <p className="text-suave">{motivo}</p>
-              <h2 className="mt-1 max-w-[45ch] text-2xl font-semibold">{tema.titulo}</h2>
-              <p className="mt-2 text-suave">Bloque {tema.bloque}, tema {tema.numero}. {bloquePorId.get(tema.bloque)!.titulo}</p>
-              <Link to={`/temario/${tema.id}`} className={`${claseBoton('principal')} mt-6 text-lg`}>Empezar</Link>
+              <h2 className="mt-1 max-w-[45ch] text-2xl font-semibold">{primera && !primera.tema ? nombreDe(primera) : tema.titulo}</h2>
+              {(!primera || primera.tema) && <p className="mt-2 text-suave">Bloque {tema.bloque}, tema {tema.numero}. {bloquePorId.get(tema.bloque)!.titulo}</p>}
+              <Link to={primera ? rutaDe(primera) : `/temario/${tema.id}`} className={`${claseBoton('principal')} mt-6 text-lg`}>Empezar</Link>
             </>
           )}
         </section>
@@ -52,6 +54,12 @@ export function Hoy() {
           <Link to="/ajustes" className="mt-3 inline-block text-sm text-petroleo underline underline-offset-4">Cambiar fecha</Link>
         </aside>
       </div>
+      {tareas.length + hechas.length > 0 && (
+        <section className="mt-10">
+          <div className="flex items-baseline justify-between gap-6"><h2 className="text-xl font-semibold">Plan de hoy</h2><Link to="/calendario" className="text-petroleo underline underline-offset-4">Ver el calendario</Link></div>
+          <div className="mt-2 border-y border-linea"><ListaTareas fecha={hoy} filas={juntar(tareas, hechas)} editable /></div>
+        </section>
+      )}
       {flojos.length > 0 && (
         <section className="mt-10">
           <h2 className="text-xl font-semibold">Para reforzar</h2>

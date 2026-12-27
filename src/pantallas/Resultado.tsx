@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { Aviso, claseBoton, duracion, Titulo } from '../componentes/base'
 import { Explicacion } from '../componentes/Explicacion'
 import { bloques, preguntaPorId } from '../datos/contenido'
+import { ordenOpciones } from '../dominio/opciones'
 import { acierta, formatearPuntos, indiceCorrecto, puntuar } from '../dominio/puntuacion'
 import type { Sesion } from '../dominio/tipos'
 
@@ -26,7 +27,7 @@ export function Resultado({ s }: { s: Sesion }) {
     <>
       <Titulo>{s.titulo}: resultado</Titulo>
       {agotado && <div className="mb-6"><Aviso>Se acabó el tiempo y se ha corregido lo que tenías contestado.</Aviso></div>}
-      <section className="grid grid-cols-[19rem_1fr] items-start gap-10">
+      <section className="grid lg:grid-cols-[17rem_1fr] items-start gap-10">
         <div className="rounded-xl bg-tenue p-6">
           <p className="font-semibold">Puntuación directa</p>
           <p className="mt-1 text-5xl font-bold tabular-nums">{formatearPuntos(r.directa)}</p>
@@ -67,7 +68,7 @@ export function Resultado({ s }: { s: Sesion }) {
                   <div className="mt-4 grid gap-4 pl-6">
                     {a === false && <p><span className="font-semibold text-mal">Tu respuesta: </span>{p.opciones[suya!]}</p>}
                     <p><span className="font-semibold text-bien">Correcta: </span>{p.opciones[indiceCorrecto(p)]}</p>
-                    <Explicacion p={p} />
+                    <Explicacion p={p} orden={ordenOpciones(s, p.id)} elegida={suya} />
                   </div>
                 </details>
               </li>
