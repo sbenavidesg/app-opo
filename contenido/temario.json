@@ -1,0 +1,2009 @@
+{
+ "bloques": [
+  {
+   "id": "I",
+   "titulo": "Organización del Estado y de la Administración Pública"
+  },
+  {
+   "id": "II",
+   "titulo": "Unión Europea"
+  },
+  {
+   "id": "III",
+   "titulo": "Políticas públicas"
+  },
+  {
+   "id": "IV",
+   "titulo": "Derecho administrativo general"
+  },
+  {
+   "id": "V",
+   "titulo": "Administración de recursos humanos"
+  },
+  {
+   "id": "VI",
+   "titulo": "Gestión financiera y Seguridad Social"
+  }
+ ],
+ "temas": [
+  {
+   "id": "I-01",
+   "bloque": "I",
+   "numero": 1,
+   "titulo": "La Constitución Española de 1978: estructura y contenido. La reforma de la Constitución.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título Preliminar (arts. 1 a 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tpreliminar"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título X. De la reforma constitucional (arts. 166 a 169)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tx"
+    },
+    {
+     "norma": "RCD",
+     "articulo": "Artículos 146 y 147. Procedimiento de reforma constitucional en el Congreso",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art146"
+    }
+   ]
+  },
+  {
+   "id": "I-02",
+   "bloque": "I",
+   "numero": 2,
+   "titulo": "Derechos y deberes fundamentales. Su garantía y suspensión. El Defensor del Pueblo.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título I, capítulo segundo. Derechos y libertades (arts. 14 a 38)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título I, capítulo cuarto. De las garantías de las libertades y derechos fundamentales (arts. 53 y 54)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ccuarto"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título I, capítulo quinto. De la suspensión de los derechos y libertades (art. 55)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cquinto"
+    },
+    {
+     "norma": "DP",
+     "articulo": "Título primero. Nombramiento, cese y condiciones (arts. 1 a 8)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#tprimero"
+    },
+    {
+     "norma": "DP",
+     "articulo": "Título segundo. Del procedimiento (arts. 9 a 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#tsegundo"
+    },
+    {
+     "norma": "DP",
+     "articulo": "Título tercero. De las resoluciones (arts. 28 a 33)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#ttercero"
+    }
+   ]
+  },
+  {
+   "id": "I-03",
+   "bloque": "I",
+   "numero": 3,
+   "titulo": "El Tribunal Constitucional. Organización, composición y atribuciones.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título IX. Del Tribunal Constitucional (arts. 159 a 165)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix"
+    },
+    {
+     "norma": "TC",
+     "articulo": "Título I. Del Tribunal Constitucional (arts. 1 a 26)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#ti"
+    },
+    {
+     "norma": "TC",
+     "articulo": "Título II. De los procedimientos de declaración de inconstitucionalidad (arts. 27 a 40)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tii"
+    },
+    {
+     "norma": "TC",
+     "articulo": "Título III. Del recurso de amparo constitucional (arts. 41 a 58)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tiii"
+    },
+    {
+     "norma": "TC",
+     "articulo": "Título IV. De los conflictos constitucionales (arts. 59 a 75)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tiv"
+    }
+   ]
+  },
+  {
+   "id": "I-04",
+   "bloque": "I",
+   "numero": 4,
+   "titulo": "La Corona. Funciones constitucionales del Rey. Sucesión y regencia. El refrendo.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título II. De la Corona (arts. 56 a 65)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tii"
+    }
+   ]
+  },
+  {
+   "id": "I-05",
+   "bloque": "I",
+   "numero": 5,
+   "titulo": "El poder legislativo. Las Cortes Generales. Composición y atribuciones del Congreso de los Diputados y del Senado.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título III, capítulo primero. De las Cámaras (arts. 66 a 80)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cprimero-2"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título III, capítulo segundo. De la elaboración de las leyes (arts. 81 a 92)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo-2"
+    },
+    {
+     "norma": "RCD",
+     "articulo": "Título II. De los Grupos Parlamentarios (arts. 23 a 29)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#tii"
+    },
+    {
+     "norma": "RCD",
+     "articulo": "Título III. De la organización del Congreso (arts. 30 a 60)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#tiii"
+    },
+    {
+     "norma": "RSEN",
+     "articulo": "Título II. De los Senadores y de los Grupos parlamentarios (arts. 20 a 34)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#tii"
+    },
+    {
+     "norma": "RSEN",
+     "articulo": "Título III. De la organización y funcionamiento del Senado (arts. 35 a 103)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#tiii"
+    }
+   ]
+  },
+  {
+   "id": "I-06",
+   "bloque": "I",
+   "numero": 6,
+   "titulo": "El poder ejecutivo. El Presidente del Gobierno y el Consejo de Ministros. Relaciones entre el Gobierno y las Cortes Generales. Designación, causas de cese y responsabilidad del Gobierno. El Consejo de Estado.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título IV. Del Gobierno y de la Administración (arts. 97 a 107)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tiv"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título V. De las relaciones entre el Gobierno y las Cortes Generales (arts. 108 a 116)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tv"
+    },
+    {
+     "norma": "LG",
+     "articulo": "Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo (arts. 1 a 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#ti"
+    },
+    {
+     "norma": "LG",
+     "articulo": "Título IV. Del Gobierno en funciones (art. 21)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#tiv"
+    },
+    {
+     "norma": "CEst",
+     "articulo": "Título primero. Disposiciones generales (arts. 1 y 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#tprimero"
+    },
+    {
+     "norma": "CEst",
+     "articulo": "Título tercero. Competencia (arts. 20 a 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#ttercero"
+    }
+   ]
+  },
+  {
+   "id": "I-07",
+   "bloque": "I",
+   "numero": 7,
+   "titulo": "El Poder Judicial. El principio de unidad jurisdiccional. El Consejo General del Poder Judicial. La organización judicial española.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título VI. Del Poder Judicial (arts. 117 a 127)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tvi"
+    },
+    {
+     "norma": "LOPJ",
+     "articulo": "Título Preliminar. Del Poder Judicial y del ejercicio de la potestad jurisdiccional (arts. 1 a 20)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#tpreliminar"
+    },
+    {
+     "norma": "LOPJ",
+     "articulo": "Libro I, título II. De la planta y organización territorial (arts. 26 a 37)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#tii"
+    },
+    {
+     "norma": "LOPJ",
+     "articulo": "Libro I, título IV. De la composición y atribuciones de los órganos jurisdiccionales (arts. 53 a 103)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#tiv"
+    },
+    {
+     "norma": "LOPJ",
+     "articulo": "Libro VIII. Del Consejo General del Poder Judicial (arts. 558 a 642)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#lviii"
+    }
+   ]
+  },
+  {
+   "id": "I-08",
+   "bloque": "I",
+   "numero": 8,
+   "titulo": "La Administración General del Estado. Principios de organización y funcionamiento. Órganos centrales. Órganos superiores y órganos directivos: creación, nombramiento, cese y funciones. Los servicios comunes de los ministerios. Órganos territoriales. La Administración del Estado en el Exterior.",
+   "lecturas": [
+    {
+     "norma": "L40",
+     "articulo": "Título Preliminar, capítulo I. Disposiciones generales (arts. 1 a 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ci"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título I, capítulo I. Organización administrativa (arts. 54 a 56)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ci-2"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título I, capítulo II. Los Ministerios y su estructura interna (arts. 57 a 68)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#cii-2"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título I, capítulo III. Órganos territoriales (arts. 69 a 79)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ciii-2"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título I, capítulo IV. De la Administración General del Estado en el exterior (art. 80)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#civ-2"
+    },
+    {
+     "norma": "L2AE",
+     "articulo": "Título III. De la Administración General del Estado en el exterior: El Servicio Exterior del Estado (arts. 41 a 60)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3248#tiii"
+    }
+   ]
+  },
+  {
+   "id": "I-09",
+   "bloque": "I",
+   "numero": 9,
+   "titulo": "El sector público institucional: entidades que lo integran y régimen jurídico.",
+   "lecturas": [
+    {
+     "norma": "L40",
+     "articulo": "Título II, capítulo I. Del sector público institucional (arts. 81 a 83)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ci-3"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título II, capítulo II. Organización y funcionamiento del sector público institucional estatal (arts. 84 a 87)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#cii-3"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título II, capítulo III. De los organismos públicos estatales (arts. 88 a 108 sexies)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ciii-3"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título II, capítulo IV. Las autoridades administrativas independientes de ámbito estatal (arts. 109 y 110)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#civ-3"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Artículos 111 a 139. Sociedades mercantiles estatales, consorcios, fundaciones del sector público estatal y fondos sin personalidad jurídica",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a111"
+    }
+   ]
+  },
+  {
+   "id": "I-10",
+   "bloque": "I",
+   "numero": 10,
+   "titulo": "Organización territorial (I): las Comunidades Autónomas. Los Estatutos de Autonomía. Organización política y administrativa. La delimitación de competencias entre el Estado y las Comunidades Autónomas en la Constitución y en los Estatutos de Autonomía.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título VIII, capítulo primero. Principios generales (arts. 137 a 139)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cprimero-3"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículos 143 a 147. Acceso a la autonomía y Estatutos de Autonomía",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículos 148 a 150. Distribución de competencias entre el Estado y las Comunidades Autónomas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículos 151 a 153. Organización institucional autonómica y control",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a151"
+    }
+   ]
+  },
+  {
+   "id": "I-11",
+   "bloque": "I",
+   "numero": 11,
+   "titulo": "Organización territorial (II): la Administración local: entidades que la integran. La autonomía local. El municipio: organización y competencias. La provincia: organización y competencias.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Título VIII, capítulo segundo. De la Administración Local (arts. 140 a 142)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo-3"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título I. Disposiciones generales (arts. 1 a 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#ti"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título II, capítulo II. Organización (arts. 19 a 24 bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#cii"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título II, capítulo III. Competencias (arts. 25 a 28)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#ciii"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título III, capítulo I. Organización (arts. 32 a 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#ci-3"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título III, capítulo II. Competencias (arts. 36 a 38)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#cii-2"
+    }
+   ]
+  },
+  {
+   "id": "II-01",
+   "bloque": "II",
+   "numero": 1,
+   "titulo": "La Unión Europea: antecedentes. Objetivos y naturaleza jurídica. Los Tratados originarios y modificativos. El Tratado de la Unión Europea y el Tratado de Funcionamiento de la Unión Europea. El proceso de ampliación. Las cooperaciones reforzadas.",
+   "lecturas": [
+    {
+     "norma": "TUE",
+     "articulo": "Título I. Disposiciones comunes (arts. 1 a 8)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M001"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 20. Cooperaciones reforzadas",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M020"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Cooperaciones reforzadas (arts. 326 a 334)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E326"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 47. Personalidad jurídica de la Unión",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M047"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 48. Revisión de los Tratados",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M048"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 49. Adhesión de nuevos Estados",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M049"
+    }
+   ]
+  },
+  {
+   "id": "II-02",
+   "bloque": "II",
+   "numero": 2,
+   "titulo": "La organización de la Unión Europea (I): el Consejo Europeo, el Consejo y la Comisión Europea. Composición y funciones. El procedimiento decisorio. La participación de los Estados miembros en las diferentes fases del proceso.",
+   "lecturas": [
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 15. El Consejo Europeo",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M015"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 16. El Consejo",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M016"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 17. La Comisión",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M017"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Consejo Europeo, Consejo y Comisión (arts. 235 a 250)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E235"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Procedimientos de adopción de los actos (arts. 293 a 299)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E293"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 12. Participación de los Parlamentos nacionales",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M012"
+    }
+   ]
+  },
+  {
+   "id": "II-03",
+   "bloque": "II",
+   "numero": 3,
+   "titulo": "La organización de la Unión Europea (II): el Parlamento Europeo. El Tribunal de Justicia de la Unión Europea. El Tribunal de Cuentas. El Banco Central Europeo.",
+   "lecturas": [
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 14. El Parlamento Europeo",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M014"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "El Parlamento Europeo (arts. 223 a 234)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E223"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 19. El Tribunal de Justicia de la Unión Europea",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M019"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "El Tribunal de Justicia de la Unión Europea (arts. 251 a 281)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E251"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "El Banco Central Europeo (arts. 282 a 284)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E282"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "El Tribunal de Cuentas (arts. 285 a 287)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E285"
+    }
+   ]
+  },
+  {
+   "id": "II-04",
+   "bloque": "II",
+   "numero": 4,
+   "titulo": "Las fuentes del derecho de la Unión Europea. Derecho originario. Derecho derivado: reglamentos, directivas y decisiones. Otras fuentes. Las relaciones entre el Derecho de la Unión Europea y el ordenamiento jurídico de los Estados miembros.",
+   "lecturas": [
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 4. Atribución de competencias y cooperación leal",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M004"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Artículo 6. Carta de los Derechos Fundamentales y principios generales",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M006"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Actos jurídicos de la Unión (arts. 288 a 292)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E288"
+    },
+    {
+     "norma": "61962CJ0026",
+     "articulo": "Sentencia Van Gend & Loos (efecto directo)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:61962CJ0026"
+    },
+    {
+     "norma": "61964CJ0006",
+     "articulo": "Sentencia Costa/ENEL (primacía)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:61964CJ0006"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 93. Atribución de competencias a organizaciones internacionales",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93"
+    }
+   ]
+  },
+  {
+   "id": "II-05",
+   "bloque": "II",
+   "numero": 5,
+   "titulo": "El presupuesto comunitario. Los fondos europeos. La cohesión económica y social.",
+   "lecturas": [
+    {
+     "norma": "TFUE",
+     "articulo": "Disposiciones financieras (arts. 310 a 325)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E310"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Cohesión económica, social y territorial (arts. 174 a 178)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E174"
+    },
+    {
+     "norma": "32020R2093",
+     "articulo": "Marco financiero plurianual 2021-2027",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32020R2093"
+    },
+    {
+     "norma": "32020D2053",
+     "articulo": "Sistema de recursos propios de la Unión",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32020D2053"
+    },
+    {
+     "norma": "32021R1060",
+     "articulo": "Disposiciones comunes de los fondos europeos 2021-2027",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1060"
+    }
+   ]
+  },
+  {
+   "id": "II-06",
+   "bloque": "II",
+   "numero": 6,
+   "titulo": "Políticas de la Unión Europea: mercado interior. Política económica y monetaria. Política exterior y de seguridad común. El espacio de seguridad, libertad y justicia. Defensa de la competencia. Política agrícola y pesquera.",
+   "lecturas": [
+    {
+     "norma": "TFUE",
+     "articulo": "Mercado interior (arts. 26 y 27)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E026"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Política económica y monetaria (arts. 119 a 144)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E119"
+    },
+    {
+     "norma": "TUE",
+     "articulo": "Política exterior y de seguridad común (arts. 23 a 46)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M023"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Espacio de libertad, seguridad y justicia (arts. 67 a 89)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E067"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Normas sobre competencia (arts. 101 a 109)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E101"
+    },
+    {
+     "norma": "TFUE",
+     "articulo": "Agricultura y pesca (arts. 38 a 44)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E038"
+    }
+   ]
+  },
+  {
+   "id": "III-01",
+   "bloque": "III",
+   "numero": 1,
+   "titulo": "Políticas de modernización de la Administración General del Estado. La Agenda Digital para España. La calidad de los servicios públicos y de atención al ciudadano. Mejora Regulatoria y Análisis de Impacto Normativo.",
+   "lecturas": [
+    {
+     "norma": "RD951",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836"
+    },
+    {
+     "norma": "RD203",
+     "articulo": "Título Preliminar. Disposiciones generales (arts. 1 a 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#tp"
+    },
+    {
+     "norma": "L27",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21677"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título VI. De la iniciativa legislativa y de la potestad para dictar reglamentos y otras disposiciones (arts. 127 a 133)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#tvi"
+    },
+    {
+     "norma": "LG",
+     "articulo": "Artículos 25 a 28. Plan Anual Normativo, elaboración de normas e informe anual de evaluación",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a25"
+    },
+    {
+     "norma": "RD931",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065"
+    }
+   ]
+  },
+  {
+   "id": "III-02",
+   "bloque": "III",
+   "numero": 2,
+   "titulo": "Política económica actual. Política presupuestaria. Evolución y distribución actual del gasto público. Política fiscal. La unidad de mercado.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículos 134 y 135. Presupuestos Generales del Estado y estabilidad presupuestaria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    {
+     "norma": "LOEP",
+     "articulo": "Capítulo III. Estabilidad presupuestaria y sostenibilidad financiera (arts. 11 a 17)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#ciii"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo II. Programación presupuestaria y objetivo de estabilidad (arts. 28 a 31)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#cii-2"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 31. Sistema tributario y gasto público",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31"
+    },
+    {
+     "norma": "L20",
+     "articulo": "Capítulo I. Disposiciones generales (arts. 1 y 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#ci"
+    },
+    {
+     "norma": "L20",
+     "articulo": "Capítulo II. Principios de garantía de la libertad de establecimiento y la libertad de circulación (arts. 3 a 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#cii"
+    }
+   ]
+  },
+  {
+   "id": "III-03",
+   "bloque": "III",
+   "numero": 3,
+   "titulo": "Política ambiental. Distribución de competencias. Conservación de la biodiversidad. Prevención de la contaminación y el cambio climático.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 45. Derecho al medio ambiente",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículos 148 y 149. Distribución de competencias (medio ambiente: arts. 148.1.9.ª y 149.1.23.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148"
+    },
+    {
+     "norma": "L42",
+     "articulo": "Título Preliminar (arts. 1 a 8)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490#tpreliminar"
+    },
+    {
+     "norma": "L42",
+     "articulo": "Título III. Conservación de la biodiversidad (arts. 54 a 64 quáter)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490#tiii-2"
+    },
+    {
+     "norma": "IPPC",
+     "articulo": "Título III. Régimen jurídico de la autorización ambiental integrada (arts. 9 a 29)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-12601#ti-3"
+    },
+    {
+     "norma": "CLIMA",
+     "articulo": "Título I. Objetivos y planificación de la transición energética (arts. 3 a 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447#ti"
+    }
+   ]
+  },
+  {
+   "id": "III-04",
+   "bloque": "III",
+   "numero": 4,
+   "titulo": "La Seguridad Social: estructura y financiación. Problemas actuales y líneas de actuación. El régimen general y los regímenes especiales. La acción protectora de la Seguridad Social. Tipos y características de las prestaciones.",
+   "lecturas": [
+    {
+     "norma": "LGSS",
+     "articulo": "Título I, capítulo II. Campo de aplicación y estructura del sistema de la Seguridad Social (arts. 7 a 14)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#cii"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título I, capítulo VII, sección 2.ª Recursos y sistemas financieros de la Seguridad Social (arts. 109 a 111)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#s2-6"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título I, capítulo IV. Acción protectora (arts. 42 a 65)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#civ"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título II. Régimen General de la Seguridad Social (arts. 136 a 261)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#tii"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título IV. Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos (arts. 305 a 326)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#tiv"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título VI. Prestaciones no contributivas (arts. 351 a 373)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#tvi"
+    }
+   ]
+  },
+  {
+   "id": "III-05",
+   "bloque": "III",
+   "numero": 5,
+   "titulo": "La evolución del empleo en España. Los servicios públicos de empleo: régimen de prestaciones y políticas de empleo.",
+   "lecturas": [
+    {
+     "norma": "EMP",
+     "articulo": "Título I. La política de empleo (arts. 1 a 17)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#ti"
+    },
+    {
+     "norma": "EMP",
+     "articulo": "Título II. Agencia Española de Empleo y servicios de empleo (arts. 18 a 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#ti-2"
+    },
+    {
+     "norma": "EMP",
+     "articulo": "Título III. Políticas activas de empleo (arts. 31 a 54)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#ti-3"
+    },
+    {
+     "norma": "EMP",
+     "articulo": "Título IV. Servicios garantizados, compromisos y cartera de servicios (arts. 55 a 61)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#ti-4"
+    },
+    {
+     "norma": "LGSS",
+     "articulo": "Título III. Protección por desempleo (arts. 262 a 304)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#tiii"
+    },
+    {
+     "norma": "RD633",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-14693"
+    }
+   ]
+  },
+  {
+   "id": "III-06",
+   "bloque": "III",
+   "numero": 6,
+   "titulo": "Política de inmigración. Régimen de los extranjeros en España. Derecho de asilo y condición de refugiado.",
+   "lecturas": [
+    {
+     "norma": "LOEX",
+     "articulo": "Título I. Derechos y libertades de los extranjeros (arts. 3 a 22)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#ti"
+    },
+    {
+     "norma": "LOEX",
+     "articulo": "Título II. Régimen jurídico de los extranjeros (arts. 25 a 45)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#tii-2"
+    },
+    {
+     "norma": "LOEX",
+     "articulo": "Título IV. Coordinación de los poderes públicos (arts. 67 a 72)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#tiv-2"
+    },
+    {
+     "norma": "ASILO",
+     "articulo": "Título I. De la protección internacional (arts. 6 a 15)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242#ti"
+    },
+    {
+     "norma": "ASILO",
+     "articulo": "Título II. De las reglas procedimentales para el reconocimiento de la protección internacional (arts. 16 a 38)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242#tii"
+    },
+    {
+     "norma": "RD345",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-6822"
+    }
+   ]
+  },
+  {
+   "id": "III-07",
+   "bloque": "III",
+   "numero": 7,
+   "titulo": "El Gobierno Abierto: concepto, principios informadores y planes de acción de España. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.",
+   "lecturas": [
+    {
+     "norma": "LTAIBG",
+     "articulo": "Título Preliminar (art. 1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#tpreliminar"
+    },
+    {
+     "norma": "LTAIBG",
+     "articulo": "Título I. Transparencia de la actividad pública (arts. 2 a 24)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#ti"
+    },
+    {
+     "norma": "LTAIBG",
+     "articulo": "Título II. Buen gobierno (arts. 25 a 32)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#tii"
+    },
+    {
+     "norma": "LTAIBG",
+     "articulo": "Título III. Consejo de Transparencia y Buen Gobierno (arts. 33 a 40)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#tiii"
+    },
+    {
+     "norma": "FGA",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-9880"
+    }
+   ]
+  },
+  {
+   "id": "III-08",
+   "bloque": "III",
+   "numero": 8,
+   "titulo": "La protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales.",
+   "lecturas": [
+    {
+     "norma": "32016R0679",
+     "articulo": "Principios, derechos, responsable, encargado y delegado (capítulos II a IV, arts. 5 a 43)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679"
+    },
+    {
+     "norma": "LOPD",
+     "articulo": "Título II. Principios de protección de datos (arts. 4 a 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#ti-2"
+    },
+    {
+     "norma": "LOPD",
+     "articulo": "Título III. Derechos de las personas (arts. 11 a 18)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#ti-3"
+    },
+    {
+     "norma": "LOPD",
+     "articulo": "Título V. Responsable y encargado del tratamiento (arts. 28 a 39)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#tv"
+    },
+    {
+     "norma": "LOPD",
+     "articulo": "Título VII. Autoridades de protección de datos (arts. 44 a 62)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#tv-3"
+    },
+    {
+     "norma": "LOPD",
+     "articulo": "Título X. Garantía de los derechos digitales (arts. 79 a 97)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#tx"
+    }
+   ]
+  },
+  {
+   "id": "III-09",
+   "bloque": "III",
+   "numero": 9,
+   "titulo": "Políticas de igualdad y contra la violencia de género: régimen jurídico. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.",
+   "lecturas": [
+    {
+     "norma": "LOI",
+     "articulo": "Título I. El principio de igualdad y la tutela contra la discriminación (arts. 3 a 13)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#ti"
+    },
+    {
+     "norma": "LOI",
+     "articulo": "Título II. Políticas públicas para la igualdad (arts. 14 a 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#tii"
+    },
+    {
+     "norma": "LOVG",
+     "articulo": "Título II. Derechos de las mujeres víctimas de violencia de género (arts. 17 a 28 ter)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#tii"
+    },
+    {
+     "norma": "L4",
+     "articulo": "Título I. Actuación de los poderes públicos (arts. 4 a 42)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366#ti"
+    },
+    {
+     "norma": "LGD",
+     "articulo": "Título I. Derechos y obligaciones (arts. 7 a 62)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#ti"
+    },
+    {
+     "norma": "LDEP",
+     "articulo": "Título I. El Sistema para la Autonomía y Atención a la Dependencia (arts. 6 a 33)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#ti"
+    }
+   ]
+  },
+  {
+   "id": "III-10",
+   "bloque": "III",
+   "numero": 10,
+   "titulo": "Otras políticas públicas. El sistema sanitario: distribución de competencias, gestión y financiación. Política exterior y de cooperación al desarrollo. Régimen de telecomunicaciones y desarrollo de la sociedad de la información. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.",
+   "lecturas": [
+    {
+     "norma": "LGSAN",
+     "articulo": "Título II. De las competencias de las Administraciones Públicas (arts. 38 a 43)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#tii"
+    },
+    {
+     "norma": "LGSAN",
+     "articulo": "Título III. De la estructura del sistema sanitario público (arts. 44 a 87)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#tiii"
+    },
+    {
+     "norma": "L2AE",
+     "articulo": "Título Preliminar (arts. 1 a 3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3248#tpreliminar"
+    },
+    {
+     "norma": "L1COOP",
+     "articulo": "Capítulo I. La política española de cooperación para el desarrollo sostenible y la solidaridad global (arts. 1 a 5)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512#ci"
+    },
+    {
+     "norma": "LGTEL",
+     "articulo": "Título I. Disposiciones generales (arts. 1 a 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10757#ti"
+    },
+    {
+     "norma": "LSSI",
+     "articulo": "Título II. Prestación de servicios de la sociedad de la información (arts. 6 a 18)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#tii"
+    }
+   ]
+  },
+  {
+   "id": "IV-01",
+   "bloque": "IV",
+   "numero": 1,
+   "titulo": "Las fuentes del derecho administrativo: concepto y clases. La jerarquía de las fuentes. La ley. Tipos de leyes. Reserva de ley. Disposiciones del Gobierno con fuerza de ley: decreto-ley y decreto legislativo.",
+   "lecturas": [
+    {
+     "norma": "CC",
+     "articulo": "Artículo 1. Las fuentes del ordenamiento jurídico español",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 9. Jerarquía normativa y principio de legalidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 53. Reserva de ley en materia de derechos",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículos 81 a 85. Leyes orgánicas, delegación legislativa y decretos legislativos",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 86. Decretos-leyes",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+    },
+    {
+     "norma": "LG",
+     "articulo": "Artículo 24. Forma y jerarquía de las disposiciones del Gobierno",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24"
+    }
+   ]
+  },
+  {
+   "id": "IV-02",
+   "bloque": "IV",
+   "numero": 2,
+   "titulo": "El reglamento: concepto, clases y límites. Los principios generales del Derecho. Los tratados internacionales.",
+   "lecturas": [
+    {
+     "norma": "L39",
+     "articulo": "Título VI. De la iniciativa legislativa y de la potestad para dictar reglamentos y otras disposiciones (arts. 127 a 133)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#tvi"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículo 47. Nulidad de pleno derecho (disposiciones: apartado 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47"
+    },
+    {
+     "norma": "LG",
+     "articulo": "Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno (arts. 22 a 28)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#tv"
+    },
+    {
+     "norma": "CC",
+     "articulo": "Artículo 1. Fuentes: ley, costumbre y principios generales del Derecho",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Título III, capítulo tercero. De los Tratados Internacionales (arts. 93 a 96)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero-2"
+    },
+    {
+     "norma": "L25T",
+     "articulo": "Título II. De los tratados internacionales (arts. 8 a 37)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#tii"
+    }
+   ]
+  },
+  {
+   "id": "IV-03",
+   "bloque": "IV",
+   "numero": 3,
+   "titulo": "El acto administrativo: concepto, clases y elementos. Eficacia y validez de los actos administrativos. Su motivación y notificación.",
+   "lecturas": [
+    {
+     "norma": "L39",
+     "articulo": "Título III, capítulo I. Requisitos de los actos administrativos (arts. 34 a 36)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ci-3"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título III, capítulo II. Eficacia de los actos (arts. 37 a 46)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#cii-3"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título III, capítulo III. Nulidad y anulabilidad (arts. 47 a 52)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ciii"
+    }
+   ]
+  },
+  {
+   "id": "IV-04",
+   "bloque": "IV",
+   "numero": 4,
+   "titulo": "Los contratos del sector público (I): concepto, clases y elementos. Preparación, adjudicación, efectos, cumplimiento y extinción. La revisión de precios y otras alteraciones contractuales. Régimen de invalidez y recursos.",
+   "lecturas": [
+    {
+     "norma": "LCSP",
+     "articulo": "Título Preliminar, capítulo II, sección 3.ª Contratos administrativos y contratos privados (arts. 24 a 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#s3"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro primero, título II. Partes en el contrato (arts. 61 a 98)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ti-2"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título I, capítulo I. De las actuaciones relativas a la contratación de las Administraciones Públicas (arts. 115 a 217)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-14"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro primero, título III, capítulo II. Revisión de precios en los contratos de las entidades del Sector Público (arts. 103 a 105)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-11"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro primero, título I, capítulo IV. Régimen de invalidez (arts. 38 a 43)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-6"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro primero, título I, capítulo V. Del recurso especial (arts. 44 a 60)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#cv"
+    }
+   ]
+  },
+  {
+   "id": "IV-05",
+   "bloque": "IV",
+   "numero": 5,
+   "titulo": "Los contratos regulados por la Ley de Contratos del Sector Público (II). Tipos. Características generales.",
+   "lecturas": [
+    {
+     "norma": "LCSP",
+     "articulo": "Título Preliminar, capítulo II, sección 1.ª Delimitación de los tipos contractuales (arts. 12 a 18)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#s1-2"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo I. Del contrato de obras (arts. 231 a 246)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-16"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo II. Del contrato de concesión de obras (arts. 247 a 283)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-17"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo III. Del contrato de concesión de servicios (arts. 284 a 297)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-18"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo IV. Del contrato de suministro (arts. 298 a 307)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-19"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo V. Del contrato de servicios (arts. 308 a 315)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#cv-2"
+    }
+   ]
+  },
+  {
+   "id": "IV-06",
+   "bloque": "IV",
+   "numero": 6,
+   "titulo": "Procedimientos y formas de la actividad administrativa. La actividad de intervención, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas: régimen jurídico.",
+   "lecturas": [
+    {
+     "norma": "L40",
+     "articulo": "Artículo 4. Principios de intervención de las Administraciones Públicas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4"
+    },
+    {
+     "norma": "LBRL",
+     "articulo": "Título VI, capítulo II. Actividades y servicios (arts. 84 a 87)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#cii-4"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Libro segundo, título II, capítulo III. Del contrato de concesión de servicios (arts. 284 a 297)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#ci-18"
+    },
+    {
+     "norma": "LGS",
+     "articulo": "Título Preliminar. Disposiciones generales (arts. 1 a 21)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#tpreliminar"
+    },
+    {
+     "norma": "LGS",
+     "articulo": "Título I. Procedimientos de concesión y gestión de las subvenciones (arts. 22 a 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#ti"
+    },
+    {
+     "norma": "LGS",
+     "articulo": "Título II. Del reintegro de subvenciones (arts. 36 a 43)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#tii"
+    }
+   ]
+  },
+  {
+   "id": "IV-07",
+   "bloque": "IV",
+   "numero": 7,
+   "titulo": "La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos de expropiación. Garantías jurisdiccionales.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 33. Propiedad privada y expropiación",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33"
+    },
+    {
+     "norma": "LEF",
+     "articulo": "Título I. Principios generales (arts. 1 a 8)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#ti"
+    },
+    {
+     "norma": "LEF",
+     "articulo": "Título II. Procedimiento general (arts. 9 a 58)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#tii"
+    },
+    {
+     "norma": "LEF",
+     "articulo": "Título III. Procedimientos especiales (arts. 59 a 107)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#tiii"
+    },
+    {
+     "norma": "LEF",
+     "articulo": "Título V. Garantías jurisdiccionales (arts. 124 a 128)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#tv"
+    }
+   ]
+  },
+  {
+   "id": "IV-08",
+   "bloque": "IV",
+   "numero": 8,
+   "titulo": "El régimen patrimonial de las Administraciones públicas. El dominio público. Los bienes patrimoniales del Estado. El Patrimonio Nacional. Los bienes comunales.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 132. Dominio público, bienes comunales y Patrimonio Nacional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a132"
+    },
+    {
+     "norma": "LPAP",
+     "articulo": "Título Preliminar. Disposiciones generales (arts. 1 a 14)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#tpreliminar"
+    },
+    {
+     "norma": "LPAP",
+     "articulo": "Título III. De los bienes y derechos públicos (arts. 65 a 83)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#tiii"
+    },
+    {
+     "norma": "LPAP",
+     "articulo": "Título IV. Uso y explotación de los bienes y derechos (arts. 84 a 109)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#tiv"
+    },
+    {
+     "norma": "PATNAC",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-15230"
+    },
+    {
+     "norma": "RD1372",
+     "articulo": "Título primero, capítulo IV, sección 3.ª Del aprovechamiento y disfrute de los bienes comunales (arts. 94 a 108)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958#s3-2"
+    }
+   ]
+  },
+  {
+   "id": "IV-09",
+   "bloque": "IV",
+   "numero": 9,
+   "titulo": "La responsabilidad patrimonial de las Administraciones públicas. Procedimiento de responsabilidad patrimonial.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 106. Control judicial y derecho a indemnización",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a106"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título Preliminar, capítulo IV. De la responsabilidad patrimonial de las Administraciones Públicas (arts. 32 a 37)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#civ"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículo 65. Inicio de oficio de los procedimientos de responsabilidad patrimonial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a65"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículo 67. Solicitudes de iniciación en responsabilidad patrimonial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a67"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículo 81. Informes y dictámenes en responsabilidad patrimonial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a81"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículos 91 y 92. Resolución y competencia en responsabilidad patrimonial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a91"
+    }
+   ]
+  },
+  {
+   "id": "IV-10",
+   "bloque": "IV",
+   "numero": 10,
+   "titulo": "Las Leyes del Procedimiento Administrativo Común de las Administraciones Públicas y del Régimen Jurídico del Sector Público. Procedimiento administrativo común y su alcance: iniciación, ordenación, instrucción y terminación. La obligación de resolver. El silencio administrativo.",
+   "lecturas": [
+    {
+     "norma": "L39",
+     "articulo": "Título Preliminar. Disposiciones generales (arts. 1 y 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#tpreliminar"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título Preliminar, capítulo I. Disposiciones generales (arts. 1 a 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ci"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículos 21 a 25. Obligación de resolver, silencio administrativo y caducidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título IV. De las disposiciones sobre el procedimiento administrativo común (arts. 53 a 105)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#tiv"
+    }
+   ]
+  },
+  {
+   "id": "IV-11",
+   "bloque": "IV",
+   "numero": 11,
+   "titulo": "Los derechos de los ciudadanos en el procedimiento administrativo. Las garantías en el desarrollo del procedimiento. La revisión de los actos en vía administrativa: revisión de oficio y recursos administrativos.",
+   "lecturas": [
+    {
+     "norma": "L39",
+     "articulo": "Artículo 13. Derechos de las personas en sus relaciones con las Administraciones Públicas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a13"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Artículo 53. Derechos del interesado en el procedimiento administrativo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título V, capítulo I. Revisión de oficio (arts. 106 a 111)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ci-5"
+    },
+    {
+     "norma": "L39",
+     "articulo": "Título V, capítulo II. Recursos administrativos (arts. 112 a 126)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#cii-5"
+    }
+   ]
+  },
+  {
+   "id": "IV-12",
+   "bloque": "IV",
+   "numero": 12,
+   "titulo": "La Administración electrónica. Acceso electrónico de los ciudadanos a los servicios públicos. Asistentes de inteligencia artificial en el puesto de trabajo. Uso responsable y riesgos.",
+   "lecturas": [
+    {
+     "norma": "L39",
+     "articulo": "Artículos 12 a 14. Asistencia en medios electrónicos, derechos y obligación de relacionarse electrónicamente",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a12"
+    },
+    {
+     "norma": "L40",
+     "articulo": "Título Preliminar, capítulo V. Funcionamiento electrónico del sector público (arts. 38 a 46 bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#cv"
+    },
+    {
+     "norma": "RD203",
+     "articulo": "Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas (arts. 5 a 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#ti"
+    },
+    {
+     "norma": "RD203",
+     "articulo": "Título II. Procedimiento administrativo por medios electrónicos (arts. 13 a 45)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#ti-2"
+    },
+    {
+     "norma": "32024R1689",
+     "articulo": "Alfabetización en IA, supervisión humana, obligaciones de quien usa los sistemas y transparencia (arts. 4, 14, 26 y 50)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:02024R1689-20260727"
+    }
+   ]
+  },
+  {
+   "id": "IV-13",
+   "bloque": "IV",
+   "numero": 13,
+   "titulo": "La jurisdicción contencioso-administrativa: funciones, órganos y competencias. El recurso contencioso-administrativo. Actividad administrativa impugnable. Las partes: capacidad, legitimación, representación y defensa.",
+   "lecturas": [
+    {
+     "norma": "LJCA",
+     "articulo": "Título I, capítulo I. Ámbito (arts. 1 a 5)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#ci"
+    },
+    {
+     "norma": "LJCA",
+     "articulo": "Título I, capítulo II. Órganos y competencias (arts. 6 a 13)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#cii"
+    },
+    {
+     "norma": "LJCA",
+     "articulo": "Título II. Las partes (arts. 18 a 24)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#tii"
+    },
+    {
+     "norma": "LJCA",
+     "articulo": "Título III, capítulo I. Actividad administrativa impugnable (arts. 25 a 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#ci-3"
+    },
+    {
+     "norma": "LJCA",
+     "articulo": "Título IV, capítulo I. Procedimiento en primera o única instancia (arts. 43 a 77)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#ci-4"
+    }
+   ]
+  },
+  {
+   "id": "V-01",
+   "bloque": "V",
+   "numero": 1,
+   "titulo": "El personal al servicio de las Administraciones públicas: concepto y clases. Adquisición y pérdida de la relación de servicio. Régimen jurídico.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 103. Principios de la Administración y estatuto de los funcionarios",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título I. Objeto y ámbito de aplicación (arts. 1 a 7)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ti"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título II. Personal al servicio de las Administraciones Públicas (arts. 8 a 13)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#tii"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título IV. Adquisición y pérdida de la relación de servicio (arts. 55 a 68)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#tiv"
+    }
+   ]
+  },
+  {
+   "id": "V-02",
+   "bloque": "V",
+   "numero": 2,
+   "titulo": "Derechos y deberes del personal al servicio de las Administraciones Públicas. Régimen disciplinario.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo I. Derechos de los empleados públicos (arts. 14 y 15)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ci-2"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones (arts. 47 a 51)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#cv"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo VI. Deberes de los empleados públicos. Código de Conducta (arts. 52 a 54)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#cvi"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título VII. Régimen disciplinario (arts. 93 a 98)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#tvii"
+    },
+    {
+     "norma": "RD33",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-1216"
+    }
+   ]
+  },
+  {
+   "id": "V-03",
+   "bloque": "V",
+   "numero": 3,
+   "titulo": "Planificación de recursos humanos. Ofertas de empleo público. Selección de personal. Las competencias en materia de personal.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Título V, capítulo I. Planificación de recursos humanos (arts. 69 a 71)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ci-4"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título IV, capítulo I. Acceso al empleo público y adquisición de la relación de servicio (arts. 55 a 62)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ci-3"
+    },
+    {
+     "norma": "RDL6",
+     "articulo": "Libro segundo, título I. Planificación estratégica de los recursos humanos (arts. 106 a 111)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#ti-5"
+    },
+    {
+     "norma": "RDL6",
+     "articulo": "Libro segundo, título II. Acceso al empleo público (arts. 112 a 115)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#ti-6"
+    },
+    {
+     "norma": "RD364",
+     "articulo": "Título I. Ingreso en Cuerpos o Escalas de funcionarios (arts. 3 a 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#ti"
+    },
+    {
+     "norma": "L30",
+     "articulo": "Artículos 3 a 5. Competencias del Gobierno y de los Ministros en materia de personal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#atres"
+    }
+   ]
+  },
+  {
+   "id": "V-04",
+   "bloque": "V",
+   "numero": 4,
+   "titulo": "Formas de provisión de puestos de trabajo y movilidad en la Administración del Estado. Promoción interna y carrera profesional.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño (arts. 16 a 20)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#cii-2"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título V, capítulo III. Provisión de puestos de trabajo y movilidad (arts. 78 a 84)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ciii-2"
+    },
+    {
+     "norma": "RDL6",
+     "articulo": "Libro segundo, título III. Evaluación del desempeño y carrera profesional (arts. 116 a 122)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#ti-7"
+    },
+    {
+     "norma": "RD364",
+     "articulo": "Título III. Provisión de puestos de trabajo (arts. 36 a 69)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#tiii"
+    },
+    {
+     "norma": "RD364",
+     "articulo": "Título IV. Carrera profesional (arts. 70 a 72)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#tiv"
+    },
+    {
+     "norma": "RD364",
+     "articulo": "Título V. Promoción interna (arts. 73 a 80)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#tv"
+    }
+   ]
+  },
+  {
+   "id": "V-05",
+   "bloque": "V",
+   "numero": 5,
+   "titulo": "Situaciones administrativas del personal al servicio de las administraciones públicas. Incompatibilidades.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Título VI. Situaciones administrativas (arts. 85 a 92)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#tvi"
+    },
+    {
+     "norma": "RD365",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8730"
+    },
+    {
+     "norma": "L53",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151"
+    }
+   ]
+  },
+  {
+   "id": "V-06",
+   "bloque": "V",
+   "numero": 6,
+   "titulo": "El sistema de retribuciones de los funcionarios. Retribuciones básicas y retribuciones complementarias. Las indemnizaciones por razón del servicio.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo III. Derechos retributivos (arts. 21 a 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ciii"
+    },
+    {
+     "norma": "L30",
+     "articulo": "Artículos 23 y 24. Conceptos retributivos y determinación de su cuantía",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    {
+     "norma": "RD462",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337"
+    }
+   ]
+  },
+  {
+   "id": "V-07",
+   "bloque": "V",
+   "numero": 7,
+   "titulo": "El personal laboral al servicio de las Administraciones públicas: su régimen jurídico. El IV Convenio colectivo único para el personal laboral de la Administración General del Estado: ámbito de aplicación y sistema de clasificación.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Artículo 7. Normativa aplicable al personal laboral",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a7"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Artículo 11. Personal laboral",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11"
+    },
+    {
+     "norma": "ET",
+     "articulo": "Título I. De la relación individual de trabajo (arts. 1 a 60)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#ti"
+    },
+    {
+     "norma": "CONV",
+     "articulo": "Título I. Ámbito de aplicación y vigencia (arts. 1 a 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#ti"
+    },
+    {
+     "norma": "CONV",
+     "articulo": "Título III. Clasificación profesional (arts. 7 a 11)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#ti-3"
+    }
+   ]
+  },
+  {
+   "id": "V-08",
+   "bloque": "V",
+   "numero": 8,
+   "titulo": "Negociación colectiva, representación y participación institucional de los empleados públicos. El derecho de huelga y su ejercicio.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Artículo 15. Derechos individuales ejercidos colectivamente",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a15"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión (arts. 31 a 46)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#civ"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 28. Libertad sindical y derecho de huelga",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28"
+    },
+    {
+     "norma": "RDLH",
+     "articulo": "Artículos 1 a 11. El derecho de huelga",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-6061#auno"
+    }
+   ]
+  },
+  {
+   "id": "V-09",
+   "bloque": "V",
+   "numero": 9,
+   "titulo": "El régimen especial de la Seguridad Social de los funcionarios civiles del Estado. MUFACE y las clases pasivas: acción protectora. Concepto y clases de prestaciones. Derechos pasivos.",
+   "lecturas": [
+    {
+     "norma": "MUF",
+     "articulo": "Capítulo I. Disposiciones generales (arts. 1 a 3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#ci"
+    },
+    {
+     "norma": "MUF",
+     "articulo": "Capítulo II. Mutualidad General de Funcionarios Civiles del Estado (arts. 4 a 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#cii"
+    },
+    {
+     "norma": "MUF",
+     "articulo": "Capítulo IV. Contingencias y prestaciones en general (arts. 11 y 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#civ"
+    },
+    {
+     "norma": "MUF",
+     "articulo": "Capítulo V. Prestaciones en particular (arts. 13 a 32)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#cv"
+    },
+    {
+     "norma": "CLASES",
+     "articulo": "Título I, subtítulo I. Disposiciones generales (arts. 5 a 17)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#subti"
+    },
+    {
+     "norma": "CLASES",
+     "articulo": "Título I, subtítulo II. Prestaciones del Régimen de Clases Pasivas del Estado en favor del personal comprendido en el artículo 3.º, número 1, de este texto (arts. 18 a 53)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#subtsegundo"
+    }
+   ]
+  },
+  {
+   "id": "V-10",
+   "bloque": "V",
+   "numero": 10,
+   "titulo": "Acceso al empleo público y provisión de puestos de trabajo de las personas con discapacidad.",
+   "lecturas": [
+    {
+     "norma": "EBEP",
+     "articulo": "Artículo 59. Personas con discapacidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59"
+    },
+    {
+     "norma": "RD2271",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221"
+    },
+    {
+     "norma": "RDL6",
+     "articulo": "Artículo 113. Acceso al empleo público de personas con discapacidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-25"
+    },
+    {
+     "norma": "PJC804",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15426"
+    }
+   ]
+  },
+  {
+   "id": "VI-01",
+   "bloque": "VI",
+   "numero": 1,
+   "titulo": "El presupuesto. Concepto y clases. La Ley General Presupuestaria: principios generales y estructura. Las leyes de estabilidad presupuestaria.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículos 134 y 135. Presupuestos Generales del Estado y estabilidad presupuestaria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título I. Del ámbito de aplicación y de la Hacienda Pública estatal (arts. 1 a 25)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#ti"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo I. Principios y reglas de programación y de gestión presupuestaria (arts. 26 y 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#ci-2"
+    },
+    {
+     "norma": "LOEP",
+     "articulo": "Capítulo II. Principios generales (arts. 3 a 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#cii"
+    },
+    {
+     "norma": "LOEP",
+     "articulo": "Capítulo III. Estabilidad presupuestaria y sostenibilidad financiera (arts. 11 a 17)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#ciii"
+    },
+    {
+     "norma": "LOEP",
+     "articulo": "Capítulo IV. Medidas preventivas, correctivas y coercitivas (arts. 18 a 26)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#civ"
+    }
+   ]
+  },
+  {
+   "id": "VI-02",
+   "bloque": "VI",
+   "numero": 2,
+   "titulo": "Las leyes anuales de presupuestos. Su contenido. El presupuesto del Estado. Principios de programación y de gestión. Contenido, elaboración y estructura. Desglose de aplicaciones presupuestarias.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 134. Los Presupuestos Generales del Estado",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo I. Principios y reglas de programación y de gestión presupuestaria (arts. 26 y 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#ci-2"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo II. Programación presupuestaria y objetivo de estabilidad (arts. 28 a 31)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#cii-2"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo III. Contenido, elaboración y estructura (arts. 32 a 41)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#ciii"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Artículos 42 a 44. Especialidad y especificación de los créditos",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a42"
+    },
+    {
+     "norma": "ORD96",
+     "articulo": "Reglas 9 y 10. Creación y desglose de aplicaciones presupuestarias",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla9"
+    }
+   ]
+  },
+  {
+   "id": "VI-03",
+   "bloque": "VI",
+   "numero": 3,
+   "titulo": "Gastos plurianuales. Modificaciones de los créditos iniciales. Transferencias de crédito. Créditos extraordinarios. Suplementos de crédito. Ampliaciones de créditos. Incorporaciones de créditos. Generaciones de créditos.",
+   "lecturas": [
+    {
+     "norma": "LGP",
+     "articulo": "Artículos 47 a 49. Compromisos de gasto plurianuales y temporalidad de los créditos",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo IV, sección 2.ª De las modificaciones de créditos (arts. 51 a 60)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#s2-3"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título II, capítulo IV, sección 3.ª De las competencias en materia de modificaciones de crédito (arts. 61 a 63)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#s3-3"
+    },
+    {
+     "norma": "ORD96",
+     "articulo": "Capítulo I, sección 2.ª De las modificaciones de los créditos (reglas 5 a 8)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#s2"
+    }
+   ]
+  },
+  {
+   "id": "VI-04",
+   "bloque": "VI",
+   "numero": 4,
+   "titulo": "Control del gasto público en España. La Intervención General de la Administración del Estado. Función interventora, control financiero permanente y auditoría pública. El Tribunal de Cuentas.",
+   "lecturas": [
+    {
+     "norma": "LGP",
+     "articulo": "Título VI. Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado (arts. 140 a 175)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#tvi"
+    },
+    {
+     "norma": "RD2188",
+     "articulo": "Título II. De la función interventora (arts. 6 a 32)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-1578#tii"
+    },
+    {
+     "norma": "CE",
+     "articulo": "Artículo 136. El Tribunal de Cuentas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136"
+    },
+    {
+     "norma": "LTCU",
+     "articulo": "Título I. Fiscalización económico-financiera y jurisdicción contable (arts. 1 a 18)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#tprimero"
+    },
+    {
+     "norma": "L7TCU",
+     "articulo": "Título IV. De la función fiscalizadora del Tribunal y de sus procedimientos (arts. 27 a 48)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678#tiv"
+    }
+   ]
+  },
+  {
+   "id": "VI-05",
+   "bloque": "VI",
+   "numero": 5,
+   "titulo": "El procedimiento administrativo de ejecución del presupuesto de gasto. Órganos competentes. Fases del procedimiento y su relación con la actuación administrativa. Especial referencia a la contratación administrativa y la gestión de subvenciones. Documentos contables que intervienen en la ejecución de los gastos y de los pagos. Gestión de la tesorería del Estado.",
+   "lecturas": [
+    {
+     "norma": "LGP",
+     "articulo": "Artículos 73 a 75. Fases, competencias y ordenación de pagos",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título IV, capítulo III. De la Gestión de la Tesorería del Estado (arts. 106 a 110)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#ciii-3"
+    },
+    {
+     "norma": "LCSP",
+     "articulo": "Artículos 116 y 117. Expediente de contratación: iniciación, contenido y aprobación",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-28"
+    },
+    {
+     "norma": "LGS",
+     "articulo": "Título I, capítulo V. Del procedimiento de gestión presupuestaria (arts. 34 y 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#cv"
+    },
+    {
+     "norma": "ORD96",
+     "articulo": "Capítulo II. Del procedimiento general de ejecución del gasto público (reglas 20 a 64)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#cii"
+    },
+    {
+     "norma": "DOC96",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2749"
+    }
+   ]
+  },
+  {
+   "id": "VI-06",
+   "bloque": "VI",
+   "numero": 6,
+   "titulo": "Gastos para la compra de bienes y servicios. Gastos de inversión. Gastos de transferencias: corrientes y de capital. Anticipos de caja fija. Pagos «a justificar». Justificación de libramientos.",
+   "lecturas": [
+    {
+     "norma": "RES2014",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Artículos 78 y 79. Anticipos de caja fija y pagos a justificar",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a78"
+    },
+    {
+     "norma": "RD725",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441"
+    },
+    {
+     "norma": "RD640",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12158"
+    }
+   ]
+  },
+  {
+   "id": "VI-07",
+   "bloque": "VI",
+   "numero": 7,
+   "titulo": "Los ingresos públicos: concepto y clasificación. El sistema tributario español: régimen actual. Especial referencia al régimen de tasas y precios públicos.",
+   "lecturas": [
+    {
+     "norma": "CE",
+     "articulo": "Artículo 133. Potestad tributaria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a133"
+    },
+    {
+     "norma": "LGT",
+     "articulo": "Título I, capítulo I. Principios generales (arts. 1 a 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#ci"
+    },
+    {
+     "norma": "LTPP",
+     "articulo": "Título I. Disposiciones generales (arts. 1 a 5)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#tprimero"
+    },
+    {
+     "norma": "LTPP",
+     "articulo": "Título II. Tasas (arts. 6 a 23)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#tii"
+    },
+    {
+     "norma": "LTPP",
+     "articulo": "Título III. Precios públicos (arts. 24 a 27)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#tiii"
+    },
+    {
+     "norma": "LGP",
+     "articulo": "Título I, capítulo II, sección 1.ª Derechos de la Hacienda Pública estatal (arts. 5 a 8)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#s1"
+    }
+   ]
+  },
+  {
+   "id": "VI-08",
+   "bloque": "VI",
+   "numero": 8,
+   "titulo": "Retribuciones de los funcionarios públicos. Nóminas: estructura y normas de confección. Altas y bajas: su justificación. Ingresos en formalización. Devengo y liquidación de derechos económicos.",
+   "lecturas": [
+    {
+     "norma": "NOM",
+     "articulo": "Texto íntegro",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493"
+    },
+    {
+     "norma": "EBEP",
+     "articulo": "Título III, capítulo III. Derechos retributivos (arts. 21 a 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#ciii"
+    },
+    {
+     "norma": "L30",
+     "articulo": "Artículos 23 y 24. Conceptos retributivos y determinación de su cuantía",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    {
+     "norma": "ORD96",
+     "articulo": "Reglas 66 a 69. Retribuciones del personal en activo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla66"
+    }
+   ]
+  }
+ ]
+}
