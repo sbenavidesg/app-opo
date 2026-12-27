@@ -21,7 +21,7 @@ export function Practicar() {
   const [alcance, setAlcance] = useState('todo')
   const [cuantas, setCuantas] = useState(20)
   const datos = useLiveQuery(async () => ({
-    intentos: await db.intentos.toArray(),
+    intentos: await db.resultados.toArray(),
     reportadas: new Set(await db.reportes.toCollection().primaryKeys()),
     abiertas: (await db.sesiones.filter((s) => s.fin === null).toArray()).sort((a, b) => b.inicio - a.inicio),
   }))
@@ -59,12 +59,12 @@ export function Practicar() {
           </ul>
         </section>
       )}
-      <div className="rounded-xl border border-linea bg-panel px-8">
+      <div className="rounded-xl border border-linea bg-panel px-6 xl:px-8">
         <Fila titulo="Test" accion={<Boton variante="principal" disabled={!elegibles.length} onClick={() => void test(nombre, elegibles)}>Empezar test</Boton>}>
           <p>Verás la explicación y el artículo después de cada respuesta. Salen antes las que no has visto.</p>
-          <div className="mt-4 flex gap-4 text-tinta">
+          <div className="mt-4 flex flex-wrap gap-4 text-tinta">
             <label className="grid gap-1 text-sm">Sobre
-              <select value={alcance} onChange={(e) => setAlcance(e.target.value)} className={`${campo} w-96`}>
+              <select value={alcance} onChange={(e) => setAlcance(e.target.value)} className={`${campo} w-72 xl:w-96`}>
                 <option value="todo">Todo el temario, al azar</option>
                 <optgroup label="Un bloque">{bloques.map((b) => <option key={b.id} value={b.id}>{b.id}. {b.titulo}</option>)}</optgroup>
                 {bloques.map((b) => (

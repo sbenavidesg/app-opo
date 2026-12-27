@@ -1,9 +1,11 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
-import { normas } from '../datos/contenido'
+import { normas, temaPorId } from '../datos/contenido'
 import { db } from '../datos/db'
 import type { Pregunta, Referencia } from '../dominio/tipos'
+import { sobrePregunta } from '../dominio/consulta'
 import { Aviso, Boton, deISO, fechaLarga } from './base'
+import { Gemini } from './Gemini'
 
 const Cita = ({ r }: { r: Referencia }) => (
   <li className="border-l-4 border-linea pl-4">
@@ -37,7 +39,7 @@ function Reportar({ id }: { id: string }) {
   )
 }
 
-export function Explicacion({ p }: { p: Pregunta }) {
+export function Explicacion({ p, orden, elegida }: { p: Pregunta; orden: number[]; elegida: number | undefined }) {
   return (
     <div className="grid gap-4">
       {p.aviso && <Aviso>{p.aviso}</Aviso>}
@@ -49,6 +51,9 @@ export function Explicacion({ p }: { p: Pregunta }) {
           {p.comprobada ? `Cotejada con el texto oficial el ${fechaLarga(deISO(p.comprobada))}.` : 'Respuesta de la plantilla oficial, sin cotejar con un texto oficial.'}
         </p>
         <Reportar id={p.id} />
+      </div>
+      <div className="border-t border-linea pt-4">
+        <Gemini origen={p.id} tema={p.tema} peticiones={['facil', 'otras', 'ejemplo', 'recordar']} redactar={(peticion) => sobrePregunta({ pregunta: p, tema: temaPorId.get(p.tema)!, normas, orden, elegida, peticion })} />
       </div>
     </div>
   )

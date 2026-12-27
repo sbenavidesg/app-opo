@@ -25,8 +25,25 @@ function EnMarcha({ inicial, alTerminar }: { inicial: TSesion; alTerminar: () =>
   const viva = useRef(s)
   viva.current = s
   const cerrada = useRef(false)
+  const escrita = useRef(JSON.stringify(inicial))
 
-  const guardar = useCallback(() => { if (!cerrada.current) void db.sesiones.put(viva.current) }, [])
+  const guardar = useCallback(() => { 
+    if (cerrada.current) return
+    void db.transaction('rw', db.sesiones, async () => {
+      const guardada = await db.sesiones.get(viva.current.id)
+      // Si se terminó o se borró desde otro dispositivo, aquí ya no se toca.
+      if (guardada?.fin !== null) { cerrada.current = true; alTerminar(); return }
+      if (JSON.stringify(guardada) !== escrita.current) {
+        // Se ha avanzado en otro dispositivo: se juntan las respuestas de los dos.
+        const v = viva.current
+        viva.current = { ...guardada, respuestas: { ...guardada.respuestas, ...v.respuestas }, marcadas: [...new Set([...guardada.marcadas, ...v.marcadas])], transcurrido: Math.max(guardada.transcurrido, v.transcurrido) }
+        if (viva.current.indice !== v.indice) setElegida(null)
+        setS(viva.current)
+      }
+      escrita.current = JSON.stringify(viva.current)
+      await db.sesiones.put(viva.current)
+    })
+  }, [alTerminar])
   const cambiar = (c: Partial<TSesion>) => {
     viva.current = { ...viva.current, ...c }
     setS(viva.current)
@@ -44,6 +61,8 @@ function EnMarcha({ inicial, alTerminar }: { inicial: TSesion; alTerminar: () =>
     let n = 0
     const t = setInterval(() => {
       const ahora = Date.now()
+      // Un test olvidado en otra pestaña no suma tiempo. En un simulacro el reloj no para.
+      if (document.hidden && !viva.current.limiteMin) { antes = ahora; return }
       const transcurrido = viva.current.transcurrido + Math.min(ahora - antes, SALTO_MAXIMO)
       antes = ahora
       viva.current = { ...viva.current, transcurrido }
@@ -152,7 +171,7 @@ function EnMarcha({ inicial, alTerminar }: { inicial: TSesion; alTerminar: () =>
         })}
       </div>
 
-      {corregida && <div className="mt-6 rounded-xl border border-linea bg-panel p-6"><Explicacion key={id} p={p} /></div>}
+      {corregida && <div className="mt-6 rounded-xl border border-linea bg-panel p-6"><Explicacion key={id} p={p} orden={orden} elegida={respondida} /></div>}
 
       <footer className="mt-8 flex items-center justify-between gap-4">
         <div className="flex gap-3">
@@ -163,17 +182,17 @@ function EnMarcha({ inicial, alTerminar }: { inicial: TSesion; alTerminar: () =>
           ? <Boton variante="principal" onClick={comprobar}>Comprobar</Boton>
           : <Boton variante={corregida || !esTest ? 'principal' : 'secundario'} onClick={seguir}>{ultima ? 'Terminar' : actual === undefined ? 'Dejar en blanco' : 'Siguiente'}</Boton>}
       </footer>
-      <p className="mt-4 text-sm text-suave">Teclado: A a D para elegir, Intro para {esTest ? 'comprobar y seguir' : 'seguir'}, flechas para moverte y M para marcar.</p>
+      <p className="mt-4 text-sm text-suave pointer-coarse:hidden">Teclado: A a D para elegir, Intro para {esTest ? 'comprobar y seguir' : 'seguir'}, flechas para moverte y M para marcar.</p>
 
       {!esTest && (
-        <nav aria-label="Ir a una pregunta" className="mt-8 grid grid-cols-20 gap-1.5">
+        <nav aria-label="Ir a una pregunta" className="mt-8 grid grid-cols-[repeat(auto-fill,minmax(2.6rem,1fr))] gap-1.5">
           {s.preguntas.map((x, i) => {
             const hecha = s.respuestas[x] !== undefined
             const m = s.marcadas.includes(x)
             return (
               <button key={x} type="button" onClick={() => ira(i)} aria-current={i === s.indice ? 'step' : undefined}
                 aria-label={`Pregunta ${i + 1}, ${hecha ? 'contestada' : 'en blanco'}${m ? ', marcada' : ''}`}
-                className={`rounded border py-1 text-sm tabular-nums ${hecha ? 'border-petroleo bg-petroleo text-sobre' : 'border-linea bg-panel'} ${m ? 'ring-3 ring-[#ffc861]' : ''} ${i === s.indice ? 'font-bold underline' : ''}`}>{i + 1}</button>
+                className={`rounded border py-2 text-sm tabular-nums ${hecha ? 'border-petroleo bg-petroleo text-sobre' : 'border-linea bg-panel'} ${m ? 'ring-3 ring-[#ffc861]' : ''} ${i === s.indice ? 'font-bold underline' : ''}`}>{i + 1}</button>
             )
           })}
         </nav>

@@ -48,7 +48,7 @@ describe('avance', () => {
   })
   it('empieza por el bloque IV y después por lo que está en curso', () => {
     expect(siguienteTema(temas, [], []).tema.id).toBe('IV-01')
-    expect(siguienteTema(temas, [{ tema: 'II-02', estado: 'en-curso', notas: '', actualizado: 1 }], []).tema.id).toBe('II-02')
+    expect(siguienteTema(temas, [{ tema: 'II-02', estado: 'en-curso', actualizado: 1 }], []).tema.id).toBe('II-02')
   })
   it('cuenta días naturales, también con cambio de hora', () => {
     expect(diasHasta('2027-05-22', new Date(2026, 11, 27, 23, 59))).toBe(146)
